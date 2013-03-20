@@ -1,0 +1,246 @@
+<h3 id="wiki-index">index</h3>
+
+* [Order](#Order)
+* [Stencil mask](#Stencil-mask)
+* [Build](#Build)
+* [Upload Arduino sketch](#Upload-Arduino-sketch)
+* [Calibrate](#Calibrate)
+* [Upload mbed program](#Upload-mbed-program)
+* [Setup XBee Wi-Fi](#Setup-XBee-Wi-Fi)
+* [Prepare cables](#Prepare-cables)
+* [Connect all devices](#Connect-all-devices)
+
+<h2 id="wiki-Order">Order</h2>
+
+1. See [Parts list](https://github.com/YCAMInterlab/Motioner/wiki/Parts-list)
+    * If it's possible, it's better to buy extra parts for the IMUs because fabrication with the reflow hotplate is a little difficult at first.
+2. Download [these Eagle files]() and order PCBs from your favorite PCB service.
+
+* For example, [FusionPCB](http://www.seeedstudio.com/depot/fusion-pcb-service-p-835.html)
+    1. Download [Eagle Design Rule](http://www.seeedstudio.com/depot/datasheet/Fusion%20eagle.zip)
+    2. Open `MotionerIMU.brd` with Eagle.
+    
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/eagle4.png)
+    3. Select "File > CAM Processor" then select "File > Open > Job..." and open `Fusion Eagle/Seeed_Gerber_Generater_v0r95_DrillAlign.cam`
+    
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/eagle1.png)
+    
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/eagle2.png)
+    4. Press the "Process Job" button.
+    
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/eagle3.png)
+    5. FusionPCB needs the following files, so collect them into one folder and archive them as .zip: `*.GTL` `*.GBL` `*.GTS` `*.GBS` `*.GTO` `*.GBO` `*.TXT`
+    6. Go to the [FusionPCB site](http://www.seeedstudio.com/depot/fusion-pcb-service-p-835.html) and click "Choose File". Then attach the zip file from the previous step.
+    7. Set PCB Thickness to 0.8 mm, the PCB Dimension is 5x5 cm, and Quantity to at least 20.
+    
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/fusion0.png)
+    8. Click "Add to Cart".
+    
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/fusion2.png)
+    9. Next, create gerber files for `MotionerController.brd`
+    10. PCB Thickness should be 1.0~1.2 mm, the PCB Dimension is 10x10c m, and the Quantity is 10 (even though we only need one).
+    11. Click "Add to Cart" to place the order.
+    12. It normally takes about 2 weeks for the PCBs to arrive.
+
+[Back to top](#index)
+
+<h2 id="wiki-Stencil%20mask">Stencil mask</h2>
+
+* Make the stencil mask for solder paste.
+
+1. Open `circuit/eagle/v051/imu/MotionerIMU.brd`
+    
+    ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/eagle4.png)
+2. Press the "ULP" button in Eagle.
+    
+    ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/eagle5.png)
+3. Open `circuit/stencil/cream-dxf.ulp`
+    
+4. Press the "Run" button. This creates a `.dxf` file in the `circuit/eagle/v051/imu/` directory.
+    
+    ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/eagle0.png)
+5. We will only use the file `MotionerNode-tcream.dxf`. Open it with Adobe Illustrator or another application to print on your [cutting machine](http://silhouettejapan.jp/).
+    
+6. Cut paper with the cutting machine. ->Ask Naomi
+    
+<h2 id="wiki-Build">Build</h2>
+    
+1. Paint solder paste on the PCB boards.
+  1. Place some boards of the same thickness around the PCB to fix it in place.
+  2. Tape the surrounding boards in place.->details
+  3. Make sure all the silver paint can be seen through the holes in the stencil.
+  4. Keep a squeegee nearby and apply solder slowly, applying as much as possible with each pass.->detals
+  5. Remove unused solder paste with the squeegee, oriented vertically.
+      * Don't apply too much pressure with the squeegee because it can remove almost all the solder paste and soldering will fail.->detals
+2. Place all the parts precisely on their pins.->detals 
+    * Place all capacitors, resistors, LEDs, resonators, crystals and ICs.
+    * It's good to place smaller parts first. For example, 0.1uF capacitors.
+    * Don't forget that LEDs and ICs have a direction that they must face.
+    * After putting parts on the pattern, press them softly to fix them in place.
+    * If chips or ICs have moved out of place, pick them up and put them back again.
+    * When you put ICs on the PCB, make sure to adjust the position to line up with the pins. 
+    
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/pcb/separate0.JPG)
+    
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/pcb/put0.JPG)
+    
+3. Reflow PCB using the hot plate.
+    1. Put your MotionerIMU PCB on the hot plate.
+     
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/pcb/heat2.JPG)
+
+    2. Pre-heat the PCB at 180C for 3 minute.
+    3. Turn up the temperature to 230C.
+    
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/pcb/heat0.JPG)
+
+    4. Watch the solder paste.
+    
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/pcb/heat1.JPG)
+        
+    5. After a few seconds, the solder paste will begin melting.
+    6. When all solder paste has melted, wait 30 more seconds and then turn the hot plate off.
+    7. Either wait until the hot plate cools down to remove it, or wait at least 30 seconds and be very careful not to burn yourself or anything else.
+4. Check to make sure there are no solder bridges connecting pins that shouldn't be connected.
+    * Using a tester is the easiest way to find bridges.
+     
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/pcb/check0.JPG)
+    * If you find a bridge, remove it with the desoldering braid.
+
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/pcb/check1.JPG)
+5. Solder pin sockets
+    * 1x6pins
+    * 2x3pins
+    * 1x2pins
+    * 
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/pcb/solder0.JPG)
+
+
+[Back to top](#index)
+
+<h2 id="wiki-Upload%20Arduino%20sketch">Upload Arduino sketch</h2>
+
+### Prepare
+
+1. Download and install [Arduino software](http://arduino.cc/en/Main/Software). See [Getting Started with  Arduino](http://arduino.cc/en/Guide/HomePage) for more details.
+2. Download [MOTIONER Arduino sketch]().
+3. Copy folders inside of MOTIONER/Arduino/Libraries/ to under the your_Arduino_sketch_folder/Libraries/ folder.
+
+### Burn bootloader to ATMega328P AU
+
+1. Make "Arduino ISP" with Arduino Duemilanove.
+    1. Plug jumper wires into Arduino Duemilanove like the follwing image.
+    2. Plug 120Ω resistor into Arduino Duemilanove like the follwing image.
+  
+        ![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/isp0.png)
+    3. Connect your Arduino Duemilanove to your Mac/PC.
+    4. Choose Tools > Board > "Arduino Duemilanove w/ ATMega328".
+    5. Select correct serial port from Tools > Board. 
+    6. Open File > Examples > Arduino ISP.
+    7. Upload Arduino ISP from File > Upload.
+2. Burn bootloader.
+    1. Connect MotionerIMU 2x3pins socket to your Arduino ISP.
+        * Brown cable in the above image is top left side on MotionerIMU.
+    2. Choose Tools > Board > "Arduino Pro or Pro Mini (5V, 16MHz) w/ ATMega328".
+    3. Select your Arduino ISP serial port.
+    4. Select Tools > Programmer > "Arduino as ISP".
+    5. Select Tools > "Burn Bootloader".
+        * This may takes while a minute.
+
+### First test (MotionerIMU as Arduino compatible)
+
+1. Open Arduino/LEDandSerialDebug/LEDandSerialDebug.ino with Arduino.
+2. Choose "Arduino Pro or Pro Mini (5V, 16MHz) w/ ATMega328" from Tools > Board >.
+3. Select correct serial port from Tools > Serial Port >.
+4. Plug your MotionerIMU and Mac/PC with USB mini B cable, [FTDI Basic Breakout 5V](https://www.sparkfun.com/products/9716) and jumper wires. Then one LED on your MotionerIMU turn on.
+5. Upload sketch on your MotionerIMU from File > Upload.
+6. When finished to upload, second LED on your MotionerIMU start blinking.
+7. Try to open Arduino Serial Monitor and set baudrate as 57600. Then you can see some texts like a "-- MotionerIMU LED and serial debug --".
+8. Now your MotionerIMU is working as Arduino compatible board.
+
+### Second test (Controller Area Network)
+
+1. Upload Arduino/CANDebug/CANDebug.ino on your MotionerIMU.
+2. Open Serial Monitor in Arduino software.
+3. If you can see some text like a "0x55 0xAA 0x00 0xFF...", Controller Area Network(CAN) is working fine.
+
+### Third test (IMU)
+
+1. Upload Arduino/IMUDebug/IMUDebug.ino on your MotionerIMU.
+2. Open Serial Monitor in Arduino software.
+3. If you can see "setup finished!" from bottom of some texts, now your MotionerIMU is working as IMU correctly. 
+4. Then go to Calibrate section.
+
+### Upload MotionerIMU firmware
+
+1. Open Arduino/MotionerIMU/MotionerIMU.ino and upload.
+2. Now your MotionerIMU is ready.
+
+[Back to top](#index)
+
+<h2 id="wiki-Calibrate">Calibrate</h2>
+
+1. Connect your MotionerIMU to your Mac/PC.
+2. Make sure to upload Arduino/IMUDebug/IMUDebug.ino sketch on your MotionerIMU.
+3. Open Processing/MagnCalibration/MagnCalibration.pde ->detail
+    1. Run sketch.
+    2. Rotate IMU 
+        * Our goal is to make the biggest sphere. This sketch is based on [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial). See link also.
+    3. If you got enough points, press ENTER/RETURN then calibrated data will be wrote in MotionerIMU internal EEPROM.
+4. Open Processing/AcceCalibration/AcceCalibration.pde ->detail
+    1. Run sketch.
+    2. Rotate IMU gently for each direction. Because we need to measure pure gravity for a accelerometer. Our goal is get minimum and maximum gravity for each axis. X axis is direction for 6 pin connectors, Y axis direction for 4 pin connectors and Z axis. If you think you shake IMU, press 'r' key to clear current data. Also refer the following screen shots for good and bad data.
+    3. Press ENTER/RETURN then calibrated data will be wrote in MotionerIMU internal EEPROM.
+5. Open Processing/GyroCalibration/GyroCalibration.pde ->detail
+    1. Run sketch.
+    2. Lay IMU on your desk and keep absolutely it come to rest.
+    3. Press 'r' key to get stable data.
+    4. Wait about 10 seconds.
+    5. Press ENTER/RETURN then calibrated data will be wrote in MotionerIMU internal EEPROM.
+
+[Back to top](#index)
+
+<h2 id="wiki-Upload%20mbed%20program">Upload mbed program</h2>
+
+1. Plug mbed to your Mac/PC and drag'n drop mbed/MotionerController_LPC1768.bin to your mbed which can see as flash memory from your computer.
+2. Press reset button on mbed.
+
+[Back to top](#index)
+
+<h2 id="wiki-Setup%20XBee%20Wi-Fi">Setup XBee Wi-Fi</h2>
+
+\* Windows only
+
+1. Make XBee Wi-Fi Explorer USB
+    * XBee Wi-Fi spend many power on start up. So normal usb bus can't supply these powers. We should add up to 470uF capacitor between VCC and GND pins for [sparkfun XBee Explorer USB](https://www.sparkfun.com/products/8687)
+2. Download latest X-CTU from Digi International web site. Support > Diagnostics, Utilities and MIBs > X-CTU(from list) > Select this product > XCTU ver x.x.x.x installer.
+3. Connect our XBee Wi-Fi Explorer USB into Windows. Then FTDI USB serial driver will automatically install.
+4. After installed driver, launch X-CTU.
+5. Make sure select correct com port in PC Settings tab. We can see our usb serial com port number with DeviceManager.->detail
+6. Set baudrate to 9600 and Press Test/Query.
+7. If modem connection success, then select ModemConfiguration tab.
+8. Press Read button and open MotionerXBeeWiFi.profile
+9. If you need, set your own modem IP address(Default is 192.168.20.5).
+10. Press Write button.
+    * If failure, check com port and baudrate in PC settings tab.
+    * After write settings once, we should set baudrate to 115200.
+
+[Back to top](#index)
+
+<h2 id="wiki-Prepare%20cables">Prepare cables</h2>
+Check [parts list](https://github.com/YCAMInterlab/Motioner/wiki/Parts-list) to check the length and the number of the cables. 
+
+Basically, to make cables, you need to do the following 18 times.
+
+1. cut 4 cables with a needed length.
+2. strip edges of the cables.
+3. crimp JST PH contacts on the edges of the cables with a crimping tool.
+4. put crimped edge into JST PH housing (note: please refer to a pin diagram below)
+
+pin diagram  
+![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/cable.png)
+
+
+<h2 id="wiki-Connect%20all%20devices">Connect all devices</h2>
+
+[Back to top](#index)

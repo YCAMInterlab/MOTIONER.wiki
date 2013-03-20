@@ -1,0 +1,166 @@
+## Setup Wi-Fi for your Mac or PC
+
+### Mac user
+
+1.Click Wi-Fi icon on menu bar.
+
+2.Choose Create Network...
+
+![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/wifi0.png)
+
+3.Type MotionerNet to Network Name. Set Security as None. Channel is anything.
+
+![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/wifi1.png)
+
+4.Press Create button. Then Wi-Fi icon will change the following icon.
+
+![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/wifi2.png)
+
+5.Open System Preferences.app in Applications folder.
+
+6.Select Network pane.
+
+7.Select Wi-Fi from side bar and press Advanced... button.
+
+![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/wifi3.png)
+
+8.Press TCP/IP tab.
+
+![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/wifi4.png)
+
+9.Press Configure IPv4 pull down menu and select Manually.
+
+![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/wifi5.png)
+
+10.Enter 192.168.2.1 to IPv4 Address.
+
+11.Enter 255.255.0.0 to Subnet Mask.
+
+![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/wifi6.png)
+
+### Windows user
+
+## Start using MOTIONER
+
+1.Turn on your MOTIONER device.(Make sure it is supplied up to 7V and under 12V from Battery or AC/DC adapter).
+
+2.Launch MOTIONER application.
+
+3.If you have been finished setup correctly, after 8~10 seconds, one Skeleton is available in 3D viewer into MOTIONER application.
+
+4.If not, make sure your Wi-Fi settings, XBee Wi-Fi settings and whether mbed program was uploaded correctly.
+
+5.Click the skeleton into app, then stand upright and face north and press CALIBRATE button at right side in MOTIONER app(Probably this needs 2 people).
+
+![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/mot0.png)
+
+6.If your pose was wrong or you didn't face north, we cann't get good result as motion capture.
+
+7.If one of MotionerIMUs didn't work, unplug and replug cable for the IMU.
+
+## Connect to other applications
+
+### RAM Dance Toolkit
+
+1.Setup OSC OUT for MOTIONER application
+    1. HOST is Mac or PC IP address which is running RAM Dance Toolkit
+    2. PORT is same value with int argument for ramInitialize(int);.
+  
+![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/mot1.png)
+    
+2.Setup RAM Dance Toolkit
+    1. Set int argument for ramInitialize(int); to same value with PORT in OSC OUT for MOTIONER application.
+  
+3.Try to draw actor
+
+### openFrameworks
+
+### Processing
+
+### cinder
+
+### MaxMSP
+
+### Unity
+
+### pd
+
+### vvvvv?
+
+### MMD?
+
+### Blender?
+
+### Cinema4D?
+
+## OSC
+
+Skeleton data is sent as a series of nodes in a single OSC message.
+
+The structure of each OSC message is:
+
+1. `s`: the actor name.
+2. `i`: the number of nodes in the message.
+3. Array of nodes.
+4. `f`: the message timestamp. The unit is seconds.
+
+The arguments for each node are:
+
+1. `s`: name of the node.
+2. `fff`: (x, y, z) position of the node.
+3. `ffff`: angle-axis orientation of the node, stored as (angle, x, y, z).
+
+Actual OSC message from MOTIONER is like the following.  
+### Address:  
+    /ram/skeleton  
+### Messages:  
+    <s "Cyril">,  
+    <i 23>,  
+    <s "JOINT_HIPS">,  
+    <f 23.774281>,  
+    <f 83.630417>,  
+    <f -21.791327>,  
+    <f 99.786324>,  
+    <f -0.071969>,  
+    <f 0.996277>,  
+    <f -0.047467>,  
+    <s "JOINT_ABDOMEN">,  
+    <f 22.586700>,  
+    <f 115.352150>,  
+    <f -25.831305>,  
+    <f 79.870132>,  
+    <f 0.024014>,  
+    <f 0.996834>,  
+    <f -0.075795>,  
+    <s "JOINT_CHEST">,  
+    <f 26.360348>,  
+    <f 155.143768>,  
+    <f -27.376368>,  
+    <f 80.399200>,  
+    <f 0.156322>,  
+    <f 0.979784>,  
+    <f -0.124845>,  
+    <s "JOINT_NECK">,  
+    <f 29.619625>,  
+    --  
+    --  
+    --  
+    <s "JOINT_RIGHT_HAND">,  
+    <f 17.659317>,  
+    <f 83.167526>,  
+    <f 1.005388>,  
+    <f 0.000020>,  
+    <f -0.105574>,  
+    <f -0.992392>,  
+    <f 0.063344>,  
+    <f 38.589321>  
+.  
+
+
+### Correspondance between joint names on OSC and body parts:
+
+![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/JointNames_osc.png)
+
+## General settings
+
+## Skeleton settings
