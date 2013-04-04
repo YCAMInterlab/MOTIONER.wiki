@@ -3,7 +3,7 @@ This is the parts list for the current setup of MOTIONER. please give us your fe
 ### MOTIONERIMU  
 18x MOTIONERIMU are needed to capture a whole body. 
 
-<table width="300px">
+<table width="100" style="table-layout: fixed;">
 <tr>
 <th>Parts</th><th>Type</th><th>Package</th><th>Amount</th><th>Index on PCB board</th><th>our supplyer</th><th>Notes</th>
 </tr>
@@ -132,4 +132,3 @@ Countersink bit for a drill press | 1 |To make countersunk hole|
 (*3) Needle and thread also work.
 
 (*4) Milling machine(like roland MDX series) also works.
-
