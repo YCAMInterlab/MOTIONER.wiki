@@ -1,7 +1,7 @@
 <h3 id="wiki-index">index</h3>
 
 * [Order](#Order)
-* [Stencil mask](#Stencil-mask)
+* [Solder Stencil mask](#Solder-Stencil-mask)
 * [Build](#Build)
 * [Upload Arduino sketch](#Upload-Arduino-sketch)
 * [Calibrate](#Calibrate)
@@ -44,7 +44,7 @@
 
 [Back to top](#index)
 
-<h2 id="wiki-Stencil%20mask">Stencil mask</h2>
+<h2 id="wiki-Solder%20Stencil%20mask">Solder Stencil mask</h2>
 
 * Make the stencil mask for solder paste.
 
