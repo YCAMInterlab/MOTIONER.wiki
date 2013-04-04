@@ -8,13 +8,13 @@
 
 <h2 id="wiki-Make%20covers">Make covers</h2>
 
-![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/vacuum0.JPG)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/vacuum0.JPG)
 
-![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/vacuum1.JPG)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/vacuum1.JPG)
 
-![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/vacuum2.JPG)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/vacuum2.JPG)
 
-![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-make/vacuum3.JPG)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/vacuum3.JPG)
 
 [Back to top](#index)
 

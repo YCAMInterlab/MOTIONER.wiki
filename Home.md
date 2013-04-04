@@ -1,6 +1,6 @@
 # MOTIONER  
 ## Low cost open source inertial motion capture system
-![](https://github.com/YCAMInterlab/Motioner/wiki/res/Home/MOTIONER.jpg)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/MOTIONER.jpg)
 
 MOTIONER is a low cost inertial motion capture system developed for the RAM project(Reactor for Awareness in Motion) at Yamaguchi Center for Arts in Media (YCAM). Using MOTIONER, you can capture, record and playback body movements, and send the data via OSC messages over a network. MOTIONER is designed to work with RAM Dance Toolkit using openFrameworks, and will work with creative coding environments that provide OSC. MOTIONER is developed in collaboration with Yoko Ando (The Forsythe Company) and other dancers. MOTIONER is a light weight, low-stress, and low latency system. Because it's an inertial system, the sensors can be attached either inside or on the outside of clothing.
 
@@ -8,29 +8,29 @@ MOTIONER is a low cost inertial motion capture system developed for the RAM proj
 The system includes 18 inertial measurement units (IMUs), one controller, a set of attachment straps, and the MOTIONER application on Mac or Windows , allowing users to capture whole body movement.
 
 ### IMU
-![](https://github.com/YCAMInterlab/Motioner/wiki/res/Home/IMU.JPG)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/IMU.JPG)
 
 ### Controller
-![](https://github.com/YCAMInterlab/Motioner/wiki/res/Home/Controller.jpg)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/Controller.jpg)
 
 ### Straps
-![](https://github.com/YCAMInterlab/Motioner/wiki/res/Home/Strap.jpg)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/Strap.jpg)
 
 ### MOTIONER application
-![](https://github.com/YCAMInterlab/Motioner/wiki/res/Home/MotionerApp.png)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/MOTIONERApp.png)
 
 ### System diagram
-![](https://github.com/YCAMInterlab/Motioner/wiki/res/Home/SytemChart.png)  
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/SytemChart.png)  
 You can choose where to send OSC motion data by setting the IP address and port number in the MOTIONER application.
 
 The IP address can be `localhost` or anywhere in the same network.
 
 ## Build / Use MOTIONER
-* [Parts / Materials list](https://github.com/YCAMInterlab/Motioner/wiki/Parts-list)
-* [Make MOTIONER IMU and Controller](https://github.com/YCAMInterlab/Motioner/wiki/How-to-make)
-* [Make case and strap](https://github.com/YCAMInterlab/Motioner/wiki/Make-case-and-strap)
-* [Wear MOTIONER](https://github.com/YCAMInterLab/Motioner/wiki/wear-motioner)
-* [Use MOTIONER](https://github.com/YCAMInterlab/Motioner/wiki/How-to-use)
+* [Parts / Materials list](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list)
+* [Make MOTIONER IMU and Controller](https://github.com/YCAMInterlab/MOTIONER/wiki/How-to-make)
+* [Make case and strap](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-case-and-strap)
+* [Wear MOTIONER](https://github.com/YCAMInterLab/MOTIONER/wiki/wear-MOTIONER)
+* [Use MOTIONER](https://github.com/YCAMInterlab/MOTIONER/wiki/How-to-use)
 
 ## Licenses
 
@@ -65,12 +65,12 @@ Copyright 2012-2013 YCAMInterLab and Yoshito Onishi
 
 ## Download
 ### Application
-For more details, please see [how to use](https://github.com/YCAMInterlab/Motioner/wiki/How-to-use)
+For more details, please see [how to use](https://github.com/YCAMInterlab/MOTIONER/wiki/How-to-use)
 * [MacOSX]() (10.6+)
 * [Windows]() (Vista and 7)
 
 ### Hardware
-For more details, please see [how to make](https://github.com/YCAMInterlab/Motioner/wiki/How-to-make)
+For more details, please see [how to make](https://github.com/YCAMInterlab/MOTIONER/wiki/How-to-make)
 * [XBee Wi-Fi settings]() (For the controller)
 * [mbed binary]() (For the controller)
 * [Arduino sketch]() (Tests, calibration and firmware for the IMUs)

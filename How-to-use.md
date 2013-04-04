@@ -6,15 +6,15 @@
 
 2.Choose Create Network...
 
-![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/wifi0.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-use/wifi0.png)
 
-3.Type MotionerNet to Network Name. Set Security as None. Channel is anything.
+3.Type MOTIONERNet to Network Name. Set Security as None. Channel is anything.
 
-![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/wifi1.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-use/wifi1.png)
 
 4.Press Create button. Then Wi-Fi icon will change the following icon.
 
-![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/wifi2.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-use/wifi2.png)
 
 5.Open System Preferences.app in Applications folder.
 
@@ -22,21 +22,21 @@
 
 7.Select Wi-Fi from side bar and press Advanced... button.
 
-![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/wifi3.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-use/wifi3.png)
 
 8.Press TCP/IP tab.
 
-![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/wifi4.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-use/wifi4.png)
 
 9.Press Configure IPv4 pull down menu and select Manually.
 
-![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/wifi5.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-use/wifi5.png)
 
 10.Enter 192.168.2.1 to IPv4 Address.
 
 11.Enter 255.255.0.0 to Subnet Mask.
 
-![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/wifi6.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-use/wifi6.png)
 
 ### Windows user
 
@@ -52,11 +52,11 @@
 
 5.Click the skeleton into app, then stand upright and face north and press CALIBRATE button at right side in MOTIONER app(Probably this needs 2 people).
 
-![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/mot0.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-use/mot0.png)
 
 6.If your pose was wrong or you didn't face north, we cann't get good result as motion capture.
 
-7.If one of MotionerIMUs didn't work, unplug and replug cable for the IMU.
+7.If one of MOTIONERIMUs didn't work, unplug and replug cable for the IMU.
 
 ## Connect to other applications
 
@@ -66,7 +66,7 @@
     1. HOST is Mac or PC IP address which is running RAM Dance Toolkit
     2. PORT is same value with int argument for ramInitialize(int);.
   
-![img](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/mot1.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-use/mot1.png)
     
 2.Setup RAM Dance Toolkit
     1. Set int argument for ramInitialize(int); to same value with PORT in OSC OUT for MOTIONER application.
@@ -159,7 +159,7 @@ Actual OSC message from MOTIONER is like the following.
 
 ### Correspondance between joint names on OSC and body parts:
 
-![](https://github.com/YCAMInterlab/Motioner/wiki/res/How-to-use/JointNames_osc.png)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-use/JointNames_osc.png)
 
 ## General settings
 

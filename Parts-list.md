@@ -1,7 +1,7 @@
 This is the parts list for the current setup of MOTIONER. please give us your feedbacks if you know better ways/parts to build it.
 
-### MotionerIMU  
-18x MotionerIMU are needed to capture a whole body. 
+### MOTIONERIMU  
+18x MOTIONERIMU are needed to capture a whole body. 
 
 |Parts                |Type                         |Package    |Amount      |Index on PCB board |our supplyer  |Notes      |
 |---------------------|-----------------------------|-----------|------------|-------------------|--------------|-----------|
@@ -31,8 +31,8 @@ This is the parts list for the current setup of MOTIONER. please give us your fe
 
 *Just for the reference outside Japan. We didn't buy/check them, but it seems they are the same parts(or can be alternative options).
 
-### MotionerController  
-1x MotionerController is needed to gather data from IMUs and send them via wifi.  
+### MOTIONERController  
+1x MOTIONERController is needed to gather data from IMUs and send them via wifi.  
 
 |Parts                  |Type                        |Package    |Amount    |Index on PCB board |our supplyer |Notes      |
 |-----------------------|----------------------------|-----------|----------|-------------------|-------------|-----------|
