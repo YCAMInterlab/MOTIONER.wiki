@@ -3,6 +3,8 @@ This is the parts list for the current setup of MOTIONER. please give us your fe
 ### MOTIONERIMU  
 18x MOTIONERIMU are needed to capture a whole body. 
 
+<div markdown="1" style="width:300px">
+
 |Parts                |Type                         |Package    |Amount      |Index on PCB board |our supplyer  |Notes      |
 |---------------------|-----------------------------|-----------|------------|-------------------|--------------|-----------|
 |Microcontroller      |ATMega328P                   |AU         |18          |U1                 |[Digi-Key(JP)](http://www.digikey.jp/scripts/dksearch/dksus.dll?vendor=0&keywords=atmega328p+au)|[Digi-Key(US) ](http://www.digikey.com/product-search/en?x=-1043&y=-71&lang=en&site=us&KeyWords=atmega328p+au)|
