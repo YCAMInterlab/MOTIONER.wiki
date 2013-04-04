@@ -12,12 +12,12 @@
 ## MOTIONER Reference
 
 - [Overview](Overview)
-* [Make MOTIONER IMU and Controller](wiki/How-to-make)
-* [Make case and strap](wiki/Make-case-and-strap)
-* [Wear MOTIONER](wiki/wear-MOTIONER)
-* [Use MOTIONER](wiki/How-to-use)
-* [Parts / Materials list](wiki/Parts-list)
-* [Downloads](wiki/Downloads)
+* [Make MOTIONER IMU and Controller](How-to-make)
+* [Make case and strap](Make-case-and-strap)
+* [Wear MOTIONER](wear-MOTIONER)
+* [Use MOTIONER](How-to-use)
+* [Parts / Materials list](Parts-list)
+* [Downloads](Downloads)
 
 ## Project information base
 
