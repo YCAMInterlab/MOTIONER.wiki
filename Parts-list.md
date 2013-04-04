@@ -1,11 +1,13 @@
+<link href="/path/to/hoge.css" rel="stylesheet"></link>
+
 This is the parts list for the current setup of MOTIONER. please give us your feedbacks if you know better ways/parts to build it.
 
 ### MOTIONERIMU  
 18x MOTIONERIMU are needed to capture a whole body. 
 
 
-|Parts |Type |Package |Amount |Index on PCB board |our supplyer  |Notes |
-|------|-----|--------|-------|-------------------|--------------|------|
+|Parts                |Type                         |Package    |Amount      |Index on PCB board |our supplyer  |Notes   |
+|---------------------|-----------------------------|-----------|------------|-------------------|--------------|--------|
 |Microcontroller      |ATMega328P                   |AU         |18          |U1                 |[Digi-Key(JP)](http://www.digikey.jp/scripts/dksearch/dksus.dll?vendor=0&keywords=atmega328p+au)|[Digi-Key(US) ](http://www.digikey.com/product-search/en?x=-1043&y=-71&lang=en&site=us&KeyWords=atmega328p+au)|
 |Gyro + Accelerometer |MPU6050                      |-          |18          |U4                 |[InvenSense(JP)　デバイス購入](http://www.invensense.com/jp/mems/gyro/sixaxis.html)|[InvenSense(EN) buy device](http://www.invensense.com/mems/gyro/mpu6050.html)|
 |3Axis digital compass|HMC5883L                     |-          |18          |U5                 |[Digi-Key(JP)](http://www.digikey.jp/product-search/ja/sensors-transducers/magnetic-sensors-hall-effect-digital-switch-linear-compass-ics/1967232?k=HMC5883L)|[Digi-Key(US) ](http://www.digikey.com/product-search/en/sensors-transducers/magnetic-sensors-hall-effect-digital-switch-linear-compass-ics/1967232?k=hmc5883l)|      
