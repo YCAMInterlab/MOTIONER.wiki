@@ -152,6 +152,7 @@ blockquote {
     margin-bottom: 0; }
  
 table {
+  width: 200px;
   padding: 0; }
   table tr {
     border-top: 1px solid #cccccc;
