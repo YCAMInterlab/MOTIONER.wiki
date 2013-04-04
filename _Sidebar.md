@@ -11,13 +11,13 @@
 
 ## MOTIONER Reference
 
-- [Overview](Overview)
-* [Make MOTIONER IMU and Controller](How-to-make)
-* [Make case and strap](Make-case-and-strap)
-* [Wear MOTIONER](wear-MOTIONER)
-* [Use MOTIONER](How-to-use)
-* [Parts / Materials list](Parts-list)
-* [Downloads](Downloads)
+- [Overview](https://github.com/YCAMInterlab/MOTIONER/wiki/Overview)
+* [Make MOTIONER IMU and Controller](https://github.com/YCAMInterlab/MOTIONER/wiki/How-to-make)
+* [Make case and strap](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-case-and-strap)
+* [Wear MOTIONER](https://github.com/YCAMInterlab/MOTIONER/wiki/wear-MOTIONER)
+* [Use MOTIONER](https://github.com/YCAMInterlab/MOTIONER/wiki/How-to-use)
+* [Parts / Materials list](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list)
+* [Downloads](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads)
 
 ## Project information base
 
