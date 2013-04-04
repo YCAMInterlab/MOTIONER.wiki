@@ -23,4 +23,4 @@
 
 - [RAMDanceToolkit - YCAM InterLab](http://interlab.ycam.jp/en/)
 
-[Edit sidebar](https://github.com/YCAMInterlab/RAMDanceToolkit/wiki/_Sidebar/_edit)
+[Edit sidebar](https://github.com/YCAMInterlab/MOTIONER/wiki/_Sidebar/_edit)
