@@ -3,7 +3,7 @@ This is the parts list for the current setup of MOTIONER. please give us your fe
 ### MOTIONERIMU  
 18x MOTIONERIMU are needed to capture a whole body. 
 
-<table width="100" style="table-layout: fixed;">
+<table width="100" style="table-layout: fixed; width: 200px;">
 <tr>
 <th>Parts</th><th>Type</th><th>Package</th><th>Amount</th><th>Index on PCB board</th><th>our supplyer</th><th>Notes</th>
 </tr>
