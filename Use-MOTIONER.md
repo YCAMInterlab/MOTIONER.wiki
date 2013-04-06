@@ -1,4 +1,14 @@
-## Setup Wi-Fi for your Mac or PC
+<h3 id="wiki-index">index</h3>
+
+* [Setup Wi-Fi for your Mac or PC](#Setup-WiFi-for-your-Mac-or-PC)
+* [Start using MOTIONER](#Start-using-MOTIONER)
+* [Connect to other applications](#Connect-to-other-applications)
+* [OSC(OpenSoundControl) format](#OSC-format)
+* [Preferances](#Preferances)
+* [Skeleton settings](#Skeleton-settings)
+
+<h2 id="Setup-WiFi-for-your-Mac-or-PC">Setup Wi-Fi for your Mac or PC</h2>
+
 
 ### Mac user
 
@@ -40,7 +50,9 @@
 
 ### Windows user
 
-## Start using MOTIONER
+[Back to top](#index)
+
+<h2 id="Start-using-MOTIONER">Start using MOTIONER</h2>
 
 1.Turn on your MOTIONER device.(Make sure it is supplied up to 7V and under 12V from Battery or AC/DC adapter).
 
@@ -58,7 +70,9 @@
 
 7.If one of MOTIONERIMUs didn't work, unplug and replug cable for the IMU.
 
-## Connect to other applications
+[Back to top](#index)
+
+<h2 id="Connect-to-other-applications">Connect to other applications</h2>
 
 ### RAM Dance Toolkit
 
@@ -75,6 +89,7 @@
 
 ### openFrameworks
 
+<!--
 ### Processing
 
 ### cinder
@@ -92,8 +107,9 @@
 ### Blender?
 
 ### Cinema4D?
+-->
 
-## OSC
+<h2 id="OSC-format">OSC(OpenSoundControl) format</h2>
 
 Skeleton data is sent as a series of nodes in a single OSC message.
 
@@ -156,11 +172,25 @@ Actual OSC message from MOTIONER is like the following.
     <f 38.589321>  
 .  
 
+[Back to top](#index)
 
 ### Correspondance between joint names on OSC and body parts:
 
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/JointNames_osc.png)
 
-## General settings
+[Back to top](#index)
 
-## Skeleton settings
+
+<h2 id="Preferances">Preferances</h2>
+## Preferances
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui0.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui1.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui2.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui3.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui4.png)
+
+[Back to top](#index)
+
+<h2 id="Skeleton-settings">Skeleton settings</h2>
+
+[Back to top](#index)
