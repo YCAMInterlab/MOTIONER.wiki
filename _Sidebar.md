@@ -1,6 +1,4 @@
-<font size="6">test</font>
-<font size="8">test</font>
-<font size="12">test</font>
+<font size="6">
 
 - [English]()
 - [日本語]()
@@ -20,3 +18,5 @@
 - [RAMDanceToolkit - YCAM InterLab](http://interlab.ycam.jp/en/)
 
 [Edit sidebar](https://github.com/YCAMInterlab/MOTIONER/wiki/_Sidebar/_edit)
+
+</font>
