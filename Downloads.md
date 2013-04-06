@@ -12,3 +12,5 @@ For more details, please see [how to make](https://github.com/YCAMInterlab/MOTIO
 * [Processing sketch]() (Calibration and visualization for the IMUs)
 * [Schematics(pdf)]()
 * [Eagle files]() (To make or order your own PCBs)
+
+### Full source code package
