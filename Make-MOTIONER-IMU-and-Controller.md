@@ -17,7 +17,7 @@
 2. Download [these Eagle files]() and order PCBs from your favorite PCB service.
 
 * For example, [FusionPCB](http://www.seeedstudio.com/depot/fusion-pcb-service-p-835.html)
-    1. Download [Eagle Design Rule](http://www.seeedstudio.com/depot/datasheet/Fusion%20eagle.zip)
+    1. Download [Eagle Design Rule](http://www.seeedstudio.com/depot/datasheet/Fusion-eagle.zip)
     2. Open `MOTIONERIMU.brd` with Eagle.
     
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle4.png)
@@ -44,7 +44,7 @@
 
 [Back to top](#index)
 
-<h2 id="wiki-Solder%20Stencil%20mask">Solder Stencil mask</h2>
+<h2 id="wiki-Solder-Stencil-mask">Solder Stencil mask</h2>
 
 * Make the stencil mask for solder paste.
 
@@ -118,7 +118,7 @@
 
 [Back to top](#index)
 
-<h2 id="wiki-Upload%20Arduino%20sketch">Upload Arduino sketch</h2>
+<h2 id="wiki-Upload-Arduino-sketch">Upload Arduino sketch</h2>
 
 ### Prepare
 
@@ -200,14 +200,14 @@
 
 [Back to top](#index)
 
-<h2 id="wiki-Upload%20mbed%20program">Upload mbed program</h2>
+<h2 id="wiki-Upload-mbed-program">Upload mbed program</h2>
 
 1. Plug mbed to your Mac/PC and drag'n drop mbed/MOTIONERController_LPC1768.bin to your mbed which can see as flash memory from your computer.
 2. Press reset button on mbed.
 
 [Back to top](#index)
 
-<h2 id="wiki-Setup%20XBee%20Wi-Fi">Setup XBee Wi-Fi</h2>
+<h2 id="wiki-Setup-XBee-Wi-Fi">Setup XBee Wi-Fi</h2>
 
 \* Windows only
 
@@ -227,7 +227,7 @@
 
 [Back to top](#index)
 
-<h2 id="wiki-Prepare%20cables">Prepare cables</h2>
+<h2 id="wiki-Prepare-cables">Prepare cables</h2>
 Check [parts list](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list) to check the length and the number of the cables. 
 
 Basically, to make cables, you need to do the following 18 times.
@@ -241,7 +241,7 @@ pin diagram
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/cable.png)
 
 
-<h2 id="wiki-Connect%20all%20devices">Connect all devices</h2>
+<h2 id="wiki-Connect-all-devices">Connect all devices</h2>
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/CAN-bus-diagram.png)
 
 [Back to top](#index)
