@@ -1,6 +1,6 @@
 <font size="6">test</font>
 <font size="8">test</font>
-<font size="16">test</font>
+<font size="12">test</font>
 
 - [English]()
 - [日本語]()
