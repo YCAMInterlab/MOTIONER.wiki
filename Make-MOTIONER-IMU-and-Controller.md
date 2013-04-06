@@ -20,23 +20,23 @@
     1. Download [Eagle Design Rule](http://www.seeedstudio.com/depot/datasheet/Fusion%20eagle.zip)
     2. Open `MOTIONERIMU.brd` with Eagle.
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/eagle4.png)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle4.png)
     3. Select "File > CAM Processor" then select "File > Open > Job..." and open `Fusion Eagle/Seeed_Gerber_Generater_v0r95_DrillAlign.cam`
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/eagle1.png)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle1.png)
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/eagle2.png)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle2.png)
     4. Press the "Process Job" button.
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/eagle3.png)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle3.png)
     5. FusionPCB needs the following files, so collect them into one folder and archive them as .zip: `*.GTL` `*.GBL` `*.GTS` `*.GBS` `*.GTO` `*.GBO` `*.TXT`
     6. Go to the [FusionPCB site](http://www.seeedstudio.com/depot/fusion-pcb-service-p-835.html) and click "Choose File". Then attach the zip file from the previous step.
     7. Set PCB Thickness to 0.8 mm, the PCB Dimension is 5x5 cm, and Quantity to at least 20.
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/fusion0.png)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/fusion0.png)
     8. Click "Add to Cart".
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/fusion2.png)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/fusion2.png)
     9. Next, create gerber files for `MOTIONERController.brd`
     10. PCB Thickness should be 1.0~1.2 mm, the PCB Dimension is 10x10c m, and the Quantity is 10 (even though we only need one).
     11. Click "Add to Cart" to place the order.
@@ -50,15 +50,15 @@
 
 1. Open `circuit/eagle/v051/imu/MOTIONERIMU.brd`
     
-    ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/eagle4.png)
+    ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle4.png)
 2. Press the "ULP" button in Eagle.
     
-    ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/eagle5.png)
+    ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle5.png)
 3. Open `circuit/stencil/cream-dxf.ulp`
     
 4. Press the "Run" button. This creates a `.dxf` file in the `circuit/eagle/v051/imu/` directory.
     
-    ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/eagle0.png)
+    ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle0.png)
 5. We will only use the file `MOTIONERNode-tcream.dxf`. Open it with Adobe Illustrator or another application to print on your [cutting machine](http://silhouettejapan.jp/).
     
 6. Cut paper with the cutting machine. ->Ask Naomi
@@ -80,23 +80,23 @@
     * If chips or ICs have moved out of place, pick them up and put them back again.
     * When you put ICs on the PCB, make sure to adjust the position to line up with the pins. 
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/pcb/separate0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/separate0.JPG)
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/pcb/put0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/put0.JPG)
     
 3. Reflow PCB using the hot plate.
     1. Put your MOTIONERIMU PCB on the hot plate.
      
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/pcb/heat2.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat2.JPG)
 
     2. Pre-heat the PCB at 180C for 3 minute.
     3. Turn up the temperature to 230C.
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/pcb/heat0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat0.JPG)
 
     4. Watch the solder paste.
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/pcb/heat1.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat1.JPG)
         
     5. After a few seconds, the solder paste will begin melting.
     6. When all solder paste has melted, wait 30 more seconds and then turn the hot plate off.
@@ -104,16 +104,16 @@
 4. Check to make sure there are no solder bridges connecting pins that shouldn't be connected.
     * Using a tester is the easiest way to find bridges.
      
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/pcb/check0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/check0.JPG)
     * If you find a bridge, remove it with the desoldering braid.
 
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/pcb/check1.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/check1.JPG)
 5. Solder pin sockets
     * 1x6pins
     * 2x3pins
     * 1x2pins
     * 
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/pcb/solder0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/solder0.JPG)
 
 
 [Back to top](#index)
@@ -132,7 +132,7 @@
     1. Plug jumper wires into Arduino Duemilanove like the follwing image.
     2. Plug 120Ω resistor into Arduino Duemilanove like the follwing image.
   
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/isp0.png)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
     3. Connect your Arduino Duemilanove to your Mac/PC.
     4. Choose Tools > Board > "Arduino Duemilanove w/ ATMega328".
     5. Select correct serial port from Tools > Board. 
@@ -238,9 +238,10 @@ Basically, to make cables, you need to do the following 18 times.
 4. put crimped edge into JST PH housing (note: please refer to a pin diagram below)
 
 pin diagram  
-![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/How-to-make/cable.png)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/cable.png)
 
 
 <h2 id="wiki-Connect%20all%20devices">Connect all devices</h2>
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/CAN-bus-diagram.png)
 
 [Back to top](#index)
