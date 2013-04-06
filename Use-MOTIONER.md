@@ -184,7 +184,7 @@ Actual OSC message from MOTIONER is like the following.
 
 
 <h2 id="Preferances">Preferances</h2>
-## Preferances
+
 <!-- ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui0.png) -->
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui1.png)
