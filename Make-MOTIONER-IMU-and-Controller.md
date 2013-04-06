@@ -240,8 +240,12 @@ Basically, to make cables, you need to do the following 18 times.
 pin diagram  
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/cable.png)
 
+[Back to top](#index)
 
 <h2 id="wiki-Connect-all-devices">Connect all devices</h2>
+
+- Connect all IMUs like the following diagram.
+
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/CAN-bus-diagram.png)
 
 [Back to top](#index)
