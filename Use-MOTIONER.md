@@ -109,6 +109,8 @@
 ### Cinema4D?
 -->
 
+[Back to top](#index)
+
 <h2 id="OSC-format">OSC(OpenSoundControl) format</h2>
 
 Skeleton data is sent as a series of nodes in a single OSC message.
@@ -174,7 +176,7 @@ Actual OSC message from MOTIONER is like the following.
 
 [Back to top](#index)
 
-### Correspondance between joint names on OSC and body parts:
+## Correspondance between joint names on OSC and body parts:
 
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/JointNames_osc.png)
 
@@ -183,8 +185,9 @@ Actual OSC message from MOTIONER is like the following.
 
 <h2 id="Preferances">Preferances</h2>
 ## Preferances
-![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui0.png)
+<!-- ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui0.png) -->
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui1.png)
+- PORT: Incoming port for UDP socket which is using MOTIONER Controller
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui2.png)
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui3.png)
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui4.png)
