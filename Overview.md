@@ -3,9 +3,11 @@ The system includes 18 inertial measurement units (IMUs), one controller, a set 
 
 ### IMU
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/IMU.JPG)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Overview/IMU-diagram.png)
 
 ### Controller
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/Controller.jpg)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Overview/Controller-diagram.png)
 
 ### Straps
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/Strap.jpg)
