@@ -186,11 +186,17 @@ Actual OSC message from MOTIONER is like the following.
 <h2 id="Preferances">Preferances</h2>
 ## Preferances
 <!-- ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui0.png) -->
+
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui1.png)
+
 - PORT: Incoming port for UDP socket which is using MOTIONER Controller
+- 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui2.png)
+
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui3.png)
+
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui4.png)
+
 
 [Back to top](#index)
 
