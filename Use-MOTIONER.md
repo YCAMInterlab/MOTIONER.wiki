@@ -77,13 +77,11 @@
 
 4.If not, make sure your Wi-Fi settings, XBee Wi-Fi settings and whether mbed program was uploaded correctly.
 
-5.Click the skeleton into app, then stand upright and face north and press CALIBRATE button at right side in MOTIONER app(Probably this needs 2 people).
+5.Click the skeleton into app, then stand **upright** and **face north** and press CALIBRATE button at right side in MOTIONER app(Probably this needs 2 people). **If your pose was wrong or you didn't face north, we cann't get good result as motion capture.**
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/mot0.png)
 
-6.If your pose was wrong or you didn't face north, we cann't get good result as motion capture.
-
-7.If one of MOTIONERIMUs didn't work, unplug and replug cable for the IMU.
+6.If one of MOTIONER IMUs didn't work, unplug and replug cable for the IMU.
 
 [Back to top](#index)
 
@@ -234,7 +232,7 @@ Actual OSC message from MOTIONER is like the following.
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui5.png)
 
 - `ENTER NAME`: Type skeleton's name as you like.
-- `CALIBRATE`: Calibrate current skeleton. NOTE:**The actor should face towards north and keep stand still when we click `CALIBRATE` button.**
+- `CALIBRATE`: Calibrate current skeleton. NOTE: **The actor should face towards north and keep stand still when we click CALIBRATE button.**
 - Left button: Load a skeleton's settings.
 -  Middle button: Save current skeleton's settings.
 -  Middle button: Save current skeleton's settings with another file name.
