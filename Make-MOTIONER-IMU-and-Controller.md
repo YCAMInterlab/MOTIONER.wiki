@@ -8,13 +8,14 @@
 * [Upload mbed program](#Upload-mbed-program)
 * [Setup XBee Wi-Fi](#Setup-XBee-Wi-Fi)
 * [Prepare cables](#Prepare-cables)
-* [Connect all devices](#Connect-all-devices)
+
+<!-- * [Connect all devices](#Connect-all-devices) -->
 
 <h2 id="wiki-Order">Order</h2>
 
 1. See [Parts list](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list)
     * If it's possible, it's better to buy extra parts for the IMUs because fabrication with the reflow hotplate is a little difficult at first.
-2. Download [these Eagle files]() and order PCBs from your favorite PCB service.
+2. Download [these Eagle files](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_v051_Eagle.zip) and order PCBs from your favorite PCB service.
 
 * For example, [FusionPCB](http://www.seeedstudio.com/depot/fusion-pcb-service-p-835.html)
     1. Download [Eagle Design Rule](http://www.seeedstudio.com/depot/datasheet/Fusion-eagle.zip)
@@ -210,6 +211,7 @@
 <h2 id="wiki-Setup-XBee-Wi-Fi">Setup XBee Wi-Fi</h2>
 
 \* Windows only
+\* If you are Mac user, you can setup your XBee Wi-Fi using Serial terminal software(e.g. [CoolTerm.app](http://freeware.the-meiers.org/)).->details
 
 1. Make XBee Wi-Fi Explorer USB
     * XBee Wi-Fi spend many power on start up. So normal usb bus can't supply these powers. We should add up to 470uF capacitor between VCC and GND pins for [sparkfun XBee Explorer USB](https://www.sparkfun.com/products/8687)
@@ -239,13 +241,5 @@ Basically, to make cables, you need to do the following 18 times.
 
 pin diagram  
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/cable.png)
-
-[Back to top](#index)
-
-<h2 id="wiki-Connect-all-devices">Connect all devices</h2>
-
-- Connect all IMUs like the following diagram.
-
-![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/CAN-bus-diagram.png)
 
 [Back to top](#index)

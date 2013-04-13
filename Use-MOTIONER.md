@@ -1,5 +1,6 @@
 <h3 id="wiki-index">index</h3>
 
+* [Connect all devices](#Connect-all-devices)
 * [Setup Wi-Fi for your Mac or PC](#Setup-WiFi-for-your-Mac-or-PC)
 * [Start using MOTIONER](#Start-using-MOTIONER)
 * [Connect to other applications](#Connect-to-other-applications)
@@ -49,6 +50,14 @@
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/wifi6.png)
 
 ### Windows user
+
+[Back to top](#index)
+
+<h2 id="wiki-Connect-all-devices">Connect all devices</h2>
+
+- Connect all IMUs and a controller like the following diagram.
+
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/CAN-bus-diagram.png)
 
 [Back to top](#index)
 
