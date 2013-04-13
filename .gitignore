@@ -33,7 +33,7 @@ obj
 *.pro
 gerber
 
-*.zip
+#*.zip #Downloads
 
 ignore
 
