@@ -16,7 +16,7 @@
 
 [Back to top](#index)
 
-###Correspondance-between-joint-names-on-OSC-and-body-parts">Correspondance between joint names on OSC and body parts:###
+###Correspondance between joint names on OSC and body parts:###
 
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/JointNames_osc.png)
 
