@@ -222,12 +222,39 @@ Actual OSC message from MOTIONER is like the following.
 
 <h2 id="Skeleton-settings">Skeleton settings</h2>
 
+###To select a skeleton###
+
+- Click a skeleton's bounding box into 3D viewer.
+
+### To selsct a joint###
+
+- Click a joint for a skeleton into 3D viewer.
+
+###Skeleton general settings###
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui5.png)
 
+- `ENTER NAME`: Type skeleton's name as you like.
+- `CALIBRATE`: Calibrate current skeleton. NOTE:**The actor should face towards north and keep stand still when we click `CALIBRATE` button.**
+- Left button: Load a skeleton's settings.
+-  Middle button: Save current skeleton's settings.
+-  Middle button: Save current skeleton's settings with another file name.
+
+###Joint settings####
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui6.png)
 
+1. Select a skeleton's joint.
+2. Type bone length.
+- `DISABLE JOINT`: Stop capture motion for selected joint.
+
+###Global position settings###
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui7.png)
 
+- `RESET`: Move current skeleton's position to the above slider's position.
+
+###Additional settings###
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui8.png)
+
+- `OSC OUT`: Toggle current skeleton's OSC output.
+- `DELETE`: Remove current skeleton.
 
 [Back to top](#index)
