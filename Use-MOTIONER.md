@@ -1,7 +1,6 @@
 <h3 id="wiki-index">index</h3>
 
 * [Connect all devices](#Connect-all-devices)
-* [Correspondance between joint names on OSC and body parts:](Correspondance-between-joint-names-on-OSC-and-body-parts)
 * [Setup Wi-Fi for your Mac or PC](#Setup-WiFi-for-your-Mac-or-PC)
 * [Start using MOTIONER](#Start-using-MOTIONER)
 * [Connect to other applications](#Connect-to-other-applications)
@@ -17,7 +16,7 @@
 
 [Back to top](#index)
 
-<h2 id="Correspondance-between-joint-names-on-OSC-and-body-parts">Correspondance between joint names on OSC and body parts:</h2>
+###Correspondance-between-joint-names-on-OSC-and-body-parts">Correspondance between joint names on OSC and body parts:###
 
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/JointNames_osc.png)
 
