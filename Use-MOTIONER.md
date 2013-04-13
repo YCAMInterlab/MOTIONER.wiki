@@ -10,11 +10,9 @@
 
 <h2 id="wiki-Connect-all-devices">Connect all devices</h2>
 
-- Connect all IMUs and a controller like the following diagram.
+###Connect all IMUs and a controller like the following diagram:###
 
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/CAN-bus-diagram.png)
-
-[Back to top](#index)
 
 ###Correspondance between joint names on OSC and body parts:###
 
