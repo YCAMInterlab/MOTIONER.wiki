@@ -63,7 +63,7 @@
 
 <h2 id="Start-using-MOTIONER">Start using MOTIONER</h2>
 
-1.Turn on your MOTIONER device.(Make sure it is supplied up to 7V and under 12V from Battery or AC/DC adapter).
+1.Turn on your MOTIONER device.(Make sure it is supplied **up to 7V and under 12V** from Battery or AC/DC adapter).
 
 2.Launch MOTIONER application.
 
@@ -86,19 +86,20 @@
 ### RAM Dance Toolkit
 
 1.Setup OSC OUT for MOTIONER application
-    1. HOST is Mac or PC IP address which is running RAM Dance Toolkit
-    2. PORT is same value with int argument for ramInitialize(int);.
+
+  1. HOST is Mac or PC IP address which is running RAM Dance Toolkit
+  2. PORT is same value with int argument for ramInitialize(int);.
   
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/mot1.png)
     
 2.Setup RAM Dance Toolkit
-    1. Set int argument for ramInitialize(int); to same value with PORT in OSC OUT for MOTIONER application.
+    1. Call `ramInitialize()` in your app's `setup()` method.  The argument is same value which typed into OSC OUT/PORT in  MOTIONER application.
   
-3.Try to draw actor
-
-### openFrameworks
+3.Try to draw actor with RAM Dance Tool Kit
 
 <!--
+### openFrameworks
+
 ### Processing
 
 ### cinder
@@ -127,15 +128,15 @@ Skeleton data is sent as a series of nodes in a single OSC message.
 The structure of each OSC message is:
 
 1. `s`: the actor name.
-2. `i`: the number of nodes in the message.
+2. `i`: the number of nodes(= joints) in the message.
 3. Array of nodes.
 4. `f`: the message timestamp. The unit is seconds.
 
 The arguments for each node are:
 
 1. `s`: name of the node.
-2. `fff`: (x, y, z) position of the node.
-3. `ffff`: angle-axis orientation of the node, stored as (angle, x, y, z).
+2. `fff`: (x, y, z) position of the node. The unit is centimeter.
+3. `ffff`: angle-axis orientation of the node, stored as (angle, x, y, z). The unit for the angle is degrees.
 
 Actual OSC message from MOTIONER is like the following.  
 ### Address:  
@@ -198,9 +199,11 @@ Actual OSC message from MOTIONER is like the following.
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui1.png)
 
-- PORT: Incoming port for UDP socket which is using MOTIONER Controller
+- PORT: Incoming port for UDP socket which is using MOTIONER Controller. Normally we need not to change this value.
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui2.png)
+
+- 
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui3.png)
 
