@@ -203,12 +203,21 @@ Actual OSC message from MOTIONER is like the following.
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui2.png)
 
-- 
+- `1`: Start recording.
+- `2`: Finish recording.
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui3.png)
 
+- `1`: Open file.
+- `2`: Play.
+- `3`: Pause.
+- `4`: Stop.
+- `5`: Toggle Loop.
+
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui4.png)
 
+- `1`: Toggle 3D Viewer. If we tern off 3D view, we can save some GPU resources.
+- `2`: Save preferances.
 
 [Back to top](#index)
 
