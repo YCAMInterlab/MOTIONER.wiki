@@ -70,15 +70,13 @@
 
 2.Launch MOTIONER application.
 
-3.If you have been finished setup correctly, after 8~10 seconds, one Skeleton is available in 3D viewer into MOTIONER application.
+3.If you have been finished setup correctly, after 8~10 seconds, one Skeleton is available in 3D viewer into MOTIONER application. If not, make sure your Wi-Fi settings, XBee Wi-Fi settings and whether mbed program was uploaded correctly.
 
-4.If not, make sure your Wi-Fi settings, XBee Wi-Fi settings and whether mbed program was uploaded correctly.
-
-5.Click the skeleton into app, then stand **upright** and **face north** and press CALIBRATE button at right side in MOTIONER app(Probably this needs 2 people). **If your pose was wrong or you didn't face north, we cann't get good result as motion capture.**
+4.Click the skeleton into app, then stand **upright** and **face north** and press `CALIBRATE` button at right side in MOTIONER app(Probably this needs 2 people). **If your pose was wrong or you didn't face north, we cann't get good result as motion capture.**
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/mot0.png)
 
-6.If one of MOTIONER IMUs didn't work, unplug and replug cable for the IMU.
+5.If one of MOTIONER IMUs didn't work, unplug and replug cable for the IMU.
 
 [Back to top](#index)
 
@@ -88,15 +86,15 @@
 
 1.Setup OSC OUT for MOTIONER application
 
-  1. HOST is Mac or PC IP address which is running RAM Dance Toolkit
-  2. PORT is same value with int argument for ramInitialize(int);.
+  1. `HOST` is Mac or PC IP address which is running RAM Dance Toolkit
+  2. `PORT` is same value with int argument for ramInitialize(int);.
   
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/mot1.png)
     
 2.Setup RAM Dance Toolkit
-    1. Call `ramInitialize()` in your app's `setup()` method.  The argument is same value which typed into OSC OUT/PORT in  MOTIONER application.
+    1. Call `ramInitialize()` in your app's `setup()` method.  The argument is same value which typed into `OSC OUT|PORT` in  MOTIONER application.
   
-3.Try to draw actor with RAM Dance Tool Kit
+3.Try to draw actor with RAM Dance Tool Kit.
 
 <!--
 ### openFrameworks
@@ -193,7 +191,7 @@ Actual OSC message from MOTIONER is like the following.
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui1.png)
 
-- PORT: Incoming port for UDP socket which is using MOTIONER Controller. Normally we need not to change this value.
+- `PORT`: Incoming port for UDP socket which is using MOTIONER Controller. Normally we need not to change this value.
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui2.png)
 
