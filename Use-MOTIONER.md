@@ -19,11 +19,11 @@
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/wifi0.png)
 
-3.Type MOTIONERNet to Network Name. Set Security as None. Channel is anything.
+3.Type `MotionerNet` to Network Name. Set Security as `None`. Channel is anything.
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/wifi1.png)
 
-4.Press Create button. Then Wi-Fi icon will change the following icon.
+4.Press `Create` button. Then Wi-Fi icon will change the following icon.
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/wifi2.png)
 
@@ -31,21 +31,21 @@
 
 6.Select Network pane.
 
-7.Select Wi-Fi from side bar and press Advanced... button.
+7.Select Wi-Fi from side bar and press `Advanced…` button.
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/wifi3.png)
 
-8.Press TCP/IP tab.
+8.Press `TCP/IP` tab.
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/wifi4.png)
 
-9.Press Configure IPv4 pull down menu and select Manually.
+9.Press Configure IPv4 pull down menu and select `Manually`.
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/wifi5.png)
 
-10.Enter 192.168.2.1 to IPv4 Address.
+10.Enter `192.168.2.1` to IPv4 Address.
 
-11.Enter 255.255.0.0 to Subnet Mask.
+11.Enter `255.255.0.0` to Subnet Mask.
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/wifi6.png)
 
