@@ -1,6 +1,7 @@
 <h3 id="wiki-index">index</h3>
 
 * [Connect all devices](#Connect-all-devices)
+* [Correspondance between joint names on OSC and body parts:](Correspondance-between-joint-names-on-OSC-and-body-parts)
 * [Setup Wi-Fi for your Mac or PC](#Setup-WiFi-for-your-Mac-or-PC)
 * [Start using MOTIONER](#Start-using-MOTIONER)
 * [Connect to other applications](#Connect-to-other-applications)
@@ -8,8 +9,21 @@
 * [Preferances](#Preferances)
 * [Skeleton settings](#Skeleton-settings)
 
-<h2 id="Setup-WiFi-for-your-Mac-or-PC">Setup Wi-Fi for your Mac or PC</h2>
+<h2 id="wiki-Connect-all-devices">Connect all devices</h2>
 
+- Connect all IMUs and a controller like the following diagram.
+
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/CAN-bus-diagram.png)
+
+[Back to top](#index)
+
+<h2 id="Correspondance-between-joint-names-on-OSC-and-body-parts">Correspondance between joint names on OSC and body parts:</h2>
+
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/JointNames_osc.png)
+
+[Back to top](#index)
+
+<h2 id="Setup-WiFi-for-your-Mac-or-PC">Setup Wi-Fi for your Mac or PC</h2>
 
 ### Mac user
 
@@ -50,14 +64,6 @@
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/wifi6.png)
 
 ### Windows user
-
-[Back to top](#index)
-
-<h2 id="wiki-Connect-all-devices">Connect all devices</h2>
-
-- Connect all IMUs and a controller like the following diagram.
-
-![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/CAN-bus-diagram.png)
 
 [Back to top](#index)
 
@@ -185,13 +191,6 @@ Actual OSC message from MOTIONER is like the following.
 .  
 
 [Back to top](#index)
-
-## Correspondance between joint names on OSC and body parts:
-
-![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/JointNames_osc.png)
-
-[Back to top](#index)
-
 
 <h2 id="Preferances">Preferances</h2>
 
