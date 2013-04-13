@@ -14,7 +14,9 @@
 * [Make case and strap](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-case-and-strap)
 * [Wear MOTIONER](https://github.com/YCAMInterlab/MOTIONER/wiki/wear-MOTIONER)
 * [Use MOTIONER](https://github.com/YCAMInterlab/MOTIONER/wiki/Use-MOTIONER)
+
 <!-- * [Build MOTIONER]() -->
+
 * [Parts / Materials list](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list)
 * [Downloads](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads)
 - [RAMDanceToolkit - YCAM InterLab](http://interlab.ycam.jp/en/)
