@@ -1,4 +1,4 @@
-## Download
+ 	## Download
 ### Application
 For more details, please see [Use MOTIONER](https://github.com/YCAMInterlab/MOTIONER/wiki/Use-MOTIONER)
 * [MacOSX](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_app_osx.zip) (10.6+)
@@ -14,4 +14,6 @@ For more details, please see [Make MOTIONER IMU and Controller](https://github.c
 * [Eagle files](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_v051_Eagle.zip) (To make or order your own PCBs)
 * [Solder stencil mask](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_v051_IMU_solder_stencil.zip) (To make MOTIONER IMU)
 
-### ~~Full source code package~~
+### Full source code package
+
+[Download](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_full_source_package.zip)
