@@ -60,7 +60,10 @@
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/wifi6.png)
 
+
+<!--
 ### Windows user
+-->
 
 [Back to top](#index)
 
@@ -96,9 +99,12 @@
   
 3.Try to draw actor with RAM Dance Tool Kit.
 
-<!--
+
 ### openFrameworks
 
+Just use [ofxMotioner](https://github.com/YoshitoONISHI/ofxMotioner).
+
+<!--
 ### Processing
 
 ### cinder
