@@ -33,11 +33,11 @@
 |コンデンサ           |0.22uF / GRM188B11C224KA01D  |0603(1608) |18          |C5                 |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0141108/)||
 |コンデンサ           |4.7uF / GRM188B31A475KE15D   |0603(1608) |54          |C1,2,4             |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/7482430/)||
 |コンデンサ           |10uF / TMK316BJ106KL-T       |1206(3216) |36          |C12,13             |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/6406814/)||
-|LEDs                 |-                            |0603(1608) |36          |LED1,2             |[秋月電子](http://akizukidenshi.com/catalog/g/gI-03982/)|[spec](http://akizukidenshi.com/download/OSBL1608C1A.pdf)|
+|LED                 |-                            |0603(1608) |36          |LED1,2             |[秋月電子](http://akizukidenshi.com/catalog/g/gI-03982/)|[spec](http://akizukidenshi.com/download/OSBL1608C1A.pdf)|
 |基板連結用ピンソケット|2.54mm machine pin           |-          |9(252pins)           |JP1,6,8            |[SparkFun](https://www.sparkfun.com/products/743)||
 |発振子 / 16MHz    |CERALOCK 16MHz / CSTCE16M0V53|3-SMD      |18          |Y1                 |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-resonators/0283949/)|*[Digi-key](http://www.digikey.com/product-search/en?x=-1087&y=-71&lang=en&site=us&KeyWords=CSTCE16M0V53)|
 |水晶発振子 / 16MHz      |FA-238 16MHz                 |4-SMD      |18          |Y2                 |[秋月電子](http://akizukidenshi.com/catalog/g/gP-02457/)|*[Digi-Key](http://www.digikey.com/product-search/en?mpart=FA-238%2016.0000MB-C3&vendor=114)|
-|Male pins 4pin       |S4B-PH-K-S                   |2mm pitch  |36           |JP1,7              |[Marutsu](http://www.marutsu.co.jp/shohin_54956/)|*[Digi-key](http://goo.gl/9Y1wc)|
+|オスコネクタ       |S4B-PH-K-S                   |2mm pitch  |36           |JP1,7              |[Marutsu](http://www.marutsu.co.jp/shohin_54956/)|*[Digi-key](http://goo.gl/9Y1wc)|
 *日本国外で購入する場合の参考です。これらのパーツではテストしていませんが、同じか互換性のある物です。
 
 ### MOTIONER Controller  

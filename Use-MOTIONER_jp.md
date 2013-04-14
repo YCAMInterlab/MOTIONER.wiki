@@ -62,13 +62,13 @@
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/wifi4.png)
 
-9.IPv4の構成は`手入力`を選択してください.
+9.IPv4の構成は`手入力`を選択してください。
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/wifi5.png)
 
-10.IPv4アドレスには`192.168.2.1`と入力してください.
+10.IPv4アドレスには`192.168.2.1`と入力してください。
 
-11.サブネットマスクには`255.255.0.0`と入力してください.
+11.サブネットマスクには`255.255.0.0`と入力してください。
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/wifi6.png)
 

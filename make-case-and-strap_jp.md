@@ -16,7 +16,7 @@
 * [土台を作成する](#Make-bases)
 * [装着用ストラップを作成する](#Make-attachment-straps)
 
-<h2 id="wiki-Make%20covers">カバーを作成する</h2>
+<h2 id="wiki-Make-covers">カバーを作成する</h2>
 
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/vacuum0.JPG)
 
@@ -28,8 +28,8 @@
 
 [Back to top](#index)
 
-<h2 id="wiki-Make%20bases">土台を作成する</h2>
+<h2 id="wiki-Make-bases">土台を作成する</h2>
 [Back to top](#index)
 
-<h2 id="wiki-Make%20attachment%20straps">装着用ストラップを作成する</h2>
+<h2 id="wiki-Make-attachment-straps">装着用ストラップを作成する</h2>
 [Back to top](#index)

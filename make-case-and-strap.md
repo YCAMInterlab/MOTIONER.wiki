@@ -18,7 +18,7 @@
 * [Make bases](#Make-bases)
 * [Make attachment straps](#Make-attachment-straps)
 
-<h2 id="wiki-Make%20covers">Make covers</h2>
+<h2 id="wiki-Make-covers">Make covers</h2>
 
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/vacuum0.JPG)
 
@@ -30,8 +30,8 @@
 
 [Back to top](#index)
 
-<h2 id="wiki-Make%20bases">Make bases</h2>
+<h2 id="wiki-Make-bases">Make bases</h2>
 [Back to top](#index)
 
-<h2 id="wiki-Make%20attachment%20straps">Make attachment straps</h2>
+<h2 id="wiki-Make-attachment-straps">Make attachment straps</h2>
 [Back to top](#index)
