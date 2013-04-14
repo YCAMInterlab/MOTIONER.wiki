@@ -18,6 +18,7 @@
 <h2 id="Top">Low cost open source inertial motion capture system</h2>
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/MOTIONER.jpg)
 
+<!--
 MOTIONERは、YCAM InterLabと大西義人により山口情報芸術センター(YCAM)でRAM(Reactor for Awareness in Motion)プロジェクトの為に開発されたオープンソースで低価格の慣性式モーションキャプチャシステムです。
 MOTIONERを利用する事で身体の動きをリアルタイムでキャプチャしたり、レコーディング、プレイバックすることが可能です。
 またキャプチャされたデータはOSC(OpenSoundControl)プロトコルでネットワーク越しに送信することが出来ます。
@@ -25,6 +26,7 @@ MOTIONERはopenFrameworksをベースに開発されたRAM Dance Toolkitで素�
 MOTIONERはThe Forsythe Company所属のダンサーである安藤洋子やその他のダンサーのフィードバックを受けて共同で開発されました。
 MOTIONERは軽く、低ストレスで、低レイテンシーです。
 また慣性式センサーであるため服の内側に装着する事が可能です。
+-->
 
 <!--
 MOTIONER is a low cost inertial motion capture system developed for the RAM project(Reactor for Awareness in Motion) at Yamaguchi Center for Arts in Media (YCAM) by Yoshito Onishi and YCAM InterLab. Using MOTIONER, you can capture in real time, record and playback body movements, and send the data via OSC messages over a network. MOTIONER is designed to work with RAM Dance Toolkit using openFrameworks, and will work with creative coding environments that provide OSC. MOTIONER is developed in collaboration with Yoko Ando (The Forsythe Company) and other dancers. MOTIONER is a light weight, low-stress, and low latency system. Because it's an inertial system, the sensors can be attached either inside or on the outside of clothing.
