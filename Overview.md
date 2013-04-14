@@ -10,40 +10,14 @@
 * [Downloads](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads)
 * [RAMDanceToolkit - YCAM InterLab](http://interlab.ycam.jp/en/)
 
-# MOTIONER
 
-#overview
+#Overview
 
 <h3 id="wiki-index">index</h3>
 
 * [Top](#Top)
 * [Licenses](#Licenses)
 * [System](#System)
-
-<h2 id="Top">Low cost open source inertial motion capture system</h2>
-![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/MOTIONER.jpg)
-
-MOTIONER is a low cost inertial motion capture system developed for the RAM project(Reactor for Awareness in Motion) at Yamaguchi Center for Arts in Media (YCAM). Using MOTIONER, you can capture, record and playback body movements, and send the data via OSC messages over a network. MOTIONER is designed to work with RAM Dance Toolkit using openFrameworks, and will work with creative coding environments that provide OSC. MOTIONER is developed in collaboration with Yoko Ando (The Forsythe Company) and other dancers. MOTIONER is a light weight, low-stress, and low latency system. Because it's an inertial system, the sensors can be attached either inside or on the outside of clothing.
-
-<h2 id="Licenses">Licenses</h2>
-
-### Software
-MOTIONER software by YCAM InterLab and Yoshito Onishi is licensed under the 
-[Apache License, Version2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
-
-    Copyright 2012-2013 YCAMInterLab and Yoshito Onishi
-
-    Licensed under the Apache License, Version 2.0 (the "License");
-    you may not use this file except in compliance with the License.
-    You may obtain a copy of the License at
-
-       http://www.apache.org/licenses/LICENSE-2.0
-
-    Unless required by applicable law or agreed to in writing, software
-    distributed under the License is distributed on an "AS IS" BASIS,
-    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-    See the License for the specific language governing permissions and
-    limitations under the License.
 
 ### Arduino, Processing sketch and mbed code
 Copyright 2012-2013 YCAMInterLab and Yoshito Onishi
@@ -81,3 +55,28 @@ The system includes 18 inertial measurement units (IMUs), one controller, a set 
 You can choose where to send OSC motion data by setting the IP address and port number in the MOTIONER application.
 
 The IP address can be `localhost` or anywhere in the same network.
+
+<h2 id="Top">Low cost open source inertial motion capture system</h2>
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/MOTIONER.jpg)
+
+MOTIONER is a low cost inertial motion capture system developed for the RAM project(Reactor for Awareness in Motion) at Yamaguchi Center for Arts in Media (YCAM). Using MOTIONER, you can capture, record and playback body movements, and send the data via OSC messages over a network. MOTIONER is designed to work with RAM Dance Toolkit using openFrameworks, and will work with creative coding environments that provide OSC. MOTIONER is developed in collaboration with Yoko Ando (The Forsythe Company) and other dancers. MOTIONER is a light weight, low-stress, and low latency system. Because it's an inertial system, the sensors can be attached either inside or on the outside of clothing.
+
+<h2 id="Licenses">Licenses</h2>
+
+### Software
+MOTIONER software by YCAM InterLab and Yoshito Onishi is licensed under the 
+[Apache License, Version2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+
+    Copyright 2012-2013 YCAMInterLab and Yoshito Onishi
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
