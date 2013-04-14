@@ -60,33 +60,35 @@
 
 <h2 id="wiki-Solder-Stencil-mask">はんだステンシルマスクを作成する</h2>
 
-* Make the stencil mask for solder paste.
+* 基板に塗布するクリームはんだのマスク用のステンシルを作成します。
 
-1. Open `circuit/eagle/v051/imu/MOTIONERIMU.brd`
+1. `circuit/eagle/v051/imu/MOTIONERIMU.brd`を開きます。
     
     ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle4.png)
-2. Press the "ULP" button in Eagle.
+2. Eagleで`ULP`ボタンを押します。
     
     ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle5.png)
-3. Open `circuit/stencil/cream-dxf.ulp`
+3. `circuit/stencil/cream-dxf.ulp`を開きます。
     
-4. Press the "Run" button. This creates a `.dxf` file in the `circuit/eagle/v051/imu/` directory.
+4. "Run"ボタンを押します。`.dxf`ファイルが`circuit/eagle/v051/imu/`フォルダに出力されます。
     
     ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle0.png)
-5. We will only use the file `MOTIONERNode-tcream.dxf`. Open it with Adobe Illustrator or another application to print on your [cutting machine](http://silhouettejapan.jp/).
-    
+5. `MOTIONERNode-tcream.dxf`のみを利用します。 Adobe Illustratorなどの、カッティングマシーンが対応しているアプリケーションでファイルを開いてプリント（カット）してください。[cutting machine](http://silhouettejapan.jp/).
+
+<!--    
 6. Cut paper with the cutting machine. ->Ask Naomi
+-->
     
 <h2 id="wiki-Build">実装</h2>
     
-1. Paint solder paste on the PCB boards.
+1. クリームはんだを基板に塗布します。
   1. Place some boards of the same thickness around the PCB to fix it in place.
   2. Tape the surrounding boards in place.->details
   3. Make sure all the silver paint can be seen through the holes in the stencil.
   4. Keep a squeegee nearby and apply solder slowly, applying as much as possible with each pass.->detals
   5. Remove unused solder paste with the squeegee, oriented vertically.
       * Don't apply too much pressure with the squeegee because it can remove almost all the solder paste and soldering will fail.->detals
-2. Place all the parts precisely on their pins.->detals 
+2. 全てのパーツを基板上に慎重に置いていきます。
     * Place all capacitors, resistors, LEDs, resonators, crystals and ICs.
     * It's good to place smaller parts first. For example, 0.1uF capacitors.
     * Don't forget that LEDs and ICs have a direction that they must face.
@@ -98,13 +100,13 @@
     
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/put0.JPG)
     
-3. Reflow PCB using the hot plate.
+3. ホットプレートで基板をリフローします。
     1. Put your MOTIONERIMU PCB on the hot plate.
      
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat2.JPG)
 
-    2. Pre-heat the PCB at 180C for 3 minute.
-    3. Turn up the temperature to 230C.
+    2. 180Cで3分間余熱（プレヒート）します。
+    3. 温度を230Cに設定します。
     
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat0.JPG)
 
@@ -115,14 +117,14 @@
     5. After a few seconds, the solder paste will begin melting.
     6. When all solder paste has melted, wait 30 more seconds and then turn the hot plate off.
     7. Either wait until the hot plate cools down to remove it, or wait at least 30 seconds and be very careful not to burn yourself or anything else.
-4. Check to make sure there are no solder bridges connecting pins that shouldn't be connected.
+4. 全てのピンにはんだのブリッジがない事を確認します。隣りあったピンとはんだで繋がっていないかチェックします。
     * Using a tester is the easiest way to find bridges.
      
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/check0.JPG)
     * If you find a bridge, remove it with the desoldering braid.
 
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/check1.JPG)
-5. Solder pin sockets
+5. ピンソケットを半田付けします。
     * 1x6pins
     * 2x3pins
     * 1x2pins
@@ -130,17 +132,17 @@
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/solder0.JPG)
 
 
-[Back to top](#index)
+[トップに戻る](#index)
 
 <h2 id="wiki-Upload-Arduino-sketch">Arduinoのスケッチをアップロードする</h2>
 
-### Prepare
+### 準備
 
 1. Download and install [Arduino software](http://arduino.cc/en/Main/Software). See [Getting Started with  Arduino](http://arduino.cc/en/Guide/HomePage) for more details.
 2. Download [MOTIONER Arduino sketch]().
 3. Copy folders inside of MOTIONER/Arduino/Libraries/ to under the your_Arduino_sketch_folder/Libraries/ folder.
 
-### Burn bootloader to ATMega328P AU
+### ATMega328P AUにブートローダーを書き込む
 
 1. Make "Arduino ISP" with Arduino Duemilanove.
     1. Plug jumper wires into Arduino Duemilanove like the follwing image.
@@ -161,7 +163,7 @@
     5. Select Tools > "Burn Bootloader".
         * This may takes while a minute.
 
-### First test (MOTIONERIMU as Arduino compatible)
+### テスト１(Arduinoとしての動作確認)
 
 1. Open Arduino/LEDandSerialDebug/LEDandSerialDebug.ino with Arduino.
 2. Choose "Arduino Pro or Pro Mini (5V, 16MHz) w/ ATMega328" from Tools > Board >.
@@ -172,29 +174,29 @@
 7. Try to open Arduino Serial Monitor and set baudrate as 57600. Then you can see some texts like a "-- MOTIONERIMU LED and serial debug --".
 8. Now your MOTIONERIMU is working as Arduino compatible board.
 
-### Second test (Controller Area Network)
+### テスト2(CAN(Controller Area Networkの動作確認)
 
 1. Upload Arduino/CANDebug/CANDebug.ino on your MOTIONERIMU.
 2. Open Serial Monitor in Arduino software.
 3. If you can see some text like a "0x55 0xAA 0x00 0xFF...", Controller Area Network(CAN) is working fine.
 
-### Third test (IMU)
+### テスト3(IMUの各センサの動作確認)
 
 1. Upload Arduino/IMUDebug/IMUDebug.ino on your MOTIONERIMU.
 2. Open Serial Monitor in Arduino software.
 3. If you can see "setup finished!" from bottom of some texts, now your MOTIONERIMU is working as IMU correctly. 
 4. Then go to Calibrate section.
 
-### Upload MOTIONERIMU firmware
+### MOTIONERIMUファームウェアをアップロードします。
 
 1. Open Arduino/MOTIONERIMU/MOTIONERIMU.ino and upload.
 2. Now your MOTIONERIMU is ready.
 
-[Back to top](#index)
+[トップに戻る](#index)
 
 <h2 id="wiki-Calibrate">キャリブレーションする</h2>
 
-1. Connect your MOTIONERIMU to your Mac/PC.
+1. MOTIONER IMUをMacまたはWindowsに接続します。
 2. Make sure to upload Arduino/IMUDebug/IMUDebug.ino sketch on your MOTIONERIMU.
 3. Open Processing/MagnCalibration/MagnCalibration.pde ->detail
     1. Run sketch.
@@ -212,21 +214,21 @@
     4. Wait about 10 seconds.
     5. Press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
 
-[Back to top](#index)
+[トップに戻る](#index)
 
 <h2 id="wiki-Upload-mbed-program">mbedのプログラムをアップロードする</h2>
 
 1. Plug mbed to your Mac/PC and drag'n drop mbed/MOTIONERController_LPC1768.bin to your mbed which can see as flash memory from your computer.
-2. Press reset button on mbed.
+2. mbedのリセットボタンを押します。
 
-[Back to top](#index)
+[トップに戻る](#index)
 
 <h2 id="wiki-Setup-XBee-Wi-Fi">XBee Wi-Fiをセットアップする</h2>
 
-\* Windows only
+\* Windowsのみ
 \* If you are Mac user, you can setup your XBee Wi-Fi using Serial terminal software(e.g. [CoolTerm.app](http://freeware.the-meiers.org/)).->details
 
-1. Make XBee Wi-Fi Explorer USB
+1. XBee Wi-Fi Explorer USBを作成します。
     * XBee Wi-Fi spend many power on start up. So normal usb bus can't supply these powers. We should add up to 470uF capacitor between VCC and GND pins for [sparkfun XBee Explorer USB](https://www.sparkfun.com/products/8687)
 2. Download latest X-CTU from Digi International web site. Support > Diagnostics, Utilities and MIBs > X-CTU(from list) > Select this product > XCTU ver x.x.x.x installer.
 3. Connect our XBee Wi-Fi Explorer USB into Windows. Then FTDI USB serial driver will automatically install.
@@ -240,7 +242,7 @@
     * If failure, check com port and baudrate in PC settings tab.
     * After write settings once, we should set baudrate to 115200.
 
-[Back to top](#index)
+[トップに戻る](#index)
 
 <h2 id="wiki-Prepare-cables">ケーブルを作成する</h2>
 [パーツリスト](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list)にケーブルの本数と長さが記載されています。
@@ -255,4 +257,4 @@
 ピン配列
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/cable.png)
 
-[Back to top](#index)
+[トップに戻る](#index)
