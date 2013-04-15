@@ -2,7 +2,7 @@
 |---------|---------|---------|---------|---------|---------|---------|---------|---------|
 
 
-# Parts / Material list
+# Buying list(Parts / Material)
 
 
 This is the parts list for the current setup of MOTIONER. please give us your feedbacks if you know better ways/parts to build it.
