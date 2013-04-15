@@ -1,8 +1,8 @@
-###Menu
 ||||
 |--|--|--|--|
 |[[Overview]]|[[System]]|[Make IMU and Controller](Make-MOTIONER-IMU-and-Controller)|[Make case and strap](Make-case-and-strap)|
-|[Wear MOTIONER](wear-MOTIONER)|[Use MOTIONER](Use-MOTIONER)|[Parts / Materials list](Parts-list)|[[Downloads]]|[RAMDanceToolkit - YCAM InterLab](http://interlab.ycam.jp/en/)||||
+|[Wear MOTIONER](wear-MOTIONER)|[Use MOTIONER](Use-MOTIONER)|[Parts / Materials list](Parts-list)|[[Downloads]]|
+|[RAMDanceToolkit - YCAM InterLab](http://interlab.ycam.jp/en/)|||
 
 
 #MOTIONER
