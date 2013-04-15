@@ -1,9 +1,7 @@
-|          |          |          |          |
-|----------|----------|----------|----------|
-|[Home](https://github.com/YCAMInterlab/MOTIONER/wiki/Home)|[概要](https://github.com/YCAMInterlab/MOTIONER/wiki/Overview_jp)|[IMUとControllerを作成する](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-MOTIONER-IMU-and-Controller_jp)|[ケースとストラップを作成する](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-case-and-strap_jp)|
-|[装着する](https://github.com/YCAMInterlab/MOTIONER/wiki/wear-MOTIONER_jp)|[使用する](https://github.com/YCAMInterlab/MOTIONER/wiki/Use-MOTIONER_jp)|[パーツリスト](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list_jp)|[ダウンロード](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads_jp)|[RAMDanceToolkit - YCAM InterLab](http://interlab.ycam.jp/)|
+|[概要](./Overview_jp)|[システム](System_jp)|[基板作成](./Make-MOTIONER-IMU-and-Controller_jp)|[ストラップ作成](./Make-case-and-strap_jp)|[装着](./wear-MOTIONER_jp)|[使用](./Use-MOTIONER_jp)|[購入リスト](./Parts-list_jp)|[ダウンロード](./Downloads_jp)|[RAMDanceToolkit](http://interlab.ycam.jp/)|
+|---------|---------|---------|---------|---------|---------|---------|---------|---------|
 
-#システム構成
+#システム
 MOTIONERシステムは全身の動きをキャプチャするために、18個の 慣性計測装置(IMU)と、ひとつのコントローラーデバイス、それらを身体に装着するためのストラップと、MacOSXとWindowsで動作するアプリケーションで構成されています。
 
 ### IMU
