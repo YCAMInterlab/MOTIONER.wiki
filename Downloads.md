@@ -6,12 +6,12 @@
 # Downloads
 
 ### Application
-For more details, please see [Use MOTIONER](https://github.com/YCAMInterlab/MOTIONER/wiki/Use-MOTIONER)
+For more details, please see [Use](https://github.com/YCAMInterlab/MOTIONER/wiki/Use-MOTIONER)
 * [MacOSX](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_app_osx.zip) (10.6+)
 * ~~[Windows]() (Vista and 7)~~
 
 ### Hardware
-For more details, please see [Make MOTIONER IMU and Controller](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-MOTIONER-IMU-and-Controller)
+For more details, please see [Make IMU and Controller](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-MOTIONER-IMU-and-Controller)
 * [XBee Wi-Fi settings](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_XBeeWiFi_settings.pro) (For the controller)
 * [mbed binary](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MotionerController_LPC1768.bin) (For the controller)
 * [Arduino sketch](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_Arduino_sketches.zip) (Tests, calibration and firmware for the IMUs)
