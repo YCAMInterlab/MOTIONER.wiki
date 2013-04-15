@@ -160,8 +160,8 @@
 
 1. Open Arduino/LEDandSerialDebug/LEDandSerialDebug.ino with Arduino.
 2. Choose "Arduino Pro or Pro Mini (5V, 16MHz) w/ ATMega328" from Tools > Board >.
-3. Select correct serial port from Tools > Serial Port >.
-4. Plug your MOTIONERIMU and Mac/PC with USB mini B cable, [FTDI Basic Breakout 5V](https://www.sparkfun.com/products/9716) and jumper wires. Then one LED on your MOTIONERIMU turn on.
+3. Plug your MOTIONERIMU and Mac/PC with USB mini B cable, [FTDI Basic Breakout 5V](https://www.sparkfun.com/products/9716) and jumper wires. Then one LED on your MOTIONERIMU turn on.
+4. Select correct serial port from Tools > Serial Port >.
 5. Upload sketch on your MOTIONERIMU from File > Upload.
 6. When finished to upload, second LED on your MOTIONERIMU start blinking.
 7. Try to open Arduino Serial Monitor and set baudrate as 57600. Then you can see some texts like a "-- MOTIONERIMU LED and serial debug --".
@@ -183,7 +183,9 @@
 ### Upload MOTIONERIMU firmware
 
 1. Open Arduino/MOTIONERIMU/MOTIONERIMU.ino and upload.
-2. Now your MOTIONERIMU is ready.
+2. Send `@n` command from Arduino Serial Monitor.
+3. Write Node(Joint) ID into your IMU. Send a letter from `a` to `r`. Node ID is from 0 to 17 so `a` mean 0, `b` mean 1 and `r` mean 17.
+4. Now your MOTIONERIMU is ready.
 
 [Back to top](#index)
 
