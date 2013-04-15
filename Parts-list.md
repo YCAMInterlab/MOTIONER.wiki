@@ -1,16 +1,9 @@
-###Menu
+|                                                          |                                                          |                                                          |                                                          |
+|----------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|
+|[Overview](https://github.com/YCAMInterlab/MOTIONER/wiki/Overview)|[Make MOTIONER IMU and Controller](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-MOTIONER-IMU-and-Controller)|[Make case and strap](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-case-and-strap)|[Wear MOTIONER](https://github.com/YCAMInterlab/MOTIONER/wiki/wear-MOTIONER)
+|[Use MOTIONER](https://github.com/YCAMInterlab/MOTIONER/wiki/Use-MOTIONER)|[Parts / Materials list](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list)|[Downloads](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads)|[RAMDanceToolkit - YCAM InterLab](http://interlab.ycam.jp/en/)|
 
-* [Home](https://github.com/YCAMInterlab/MOTIONER/wiki/Home)
-* [Overview](https://github.com/YCAMInterlab/MOTIONER/wiki/Overview)
-* [Make MOTIONER IMU and Controller](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-MOTIONER-IMU-and-Controller)
-* [Make case and strap](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-case-and-strap)
-* [Wear MOTIONER](https://github.com/YCAMInterlab/MOTIONER/wiki/wear-MOTIONER)
-* [Use MOTIONER](https://github.com/YCAMInterlab/MOTIONER/wiki/Use-MOTIONER)
-* [Parts / Materials list](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list)
-* [Downloads](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads)
-* [RAMDanceToolkit - YCAM InterLab](http://interlab.ycam.jp/en/)
-
-# Parts list
+# Parts / Material list
 
 
 This is the parts list for the current setup of MOTIONER. please give us your feedbacks if you know better ways/parts to build it.
