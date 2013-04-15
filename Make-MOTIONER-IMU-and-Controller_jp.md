@@ -69,7 +69,7 @@
 4. "Run"ボタンを押します。`.dxf`ファイルが`circuit/eagle/v051/imu/`フォルダに出力されます。
     
     ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle0.png)
-5. `MOTIONERNode-tcream.dxf`のみを利用します。 Adobe Illustratorなどの、カッティングマシーンが対応しているアプリケーションでファイルを開いてプリント（カット）してください。[cutting machine](http://silhouettejapan.jp/).
+5. `MOTIONERNode-tcream.dxf`のみを利用します。 Adobe Illustratorなどの、カッティングマシーンが対応しているアプリケーションでファイルを開いてプリント（カット）してください。[cutting machine](http://silhouettejapan.jp/)。
 
 <!--    
 6. Cut paper with the cutting machine. ->Ask Naomi
@@ -81,11 +81,11 @@
   1. クリームはんだを塗布する基板と同じ厚みの基板を四方に置き、しっかり中央の基板を挟み込んでから周囲の基板をテープで止めます。
   2. はんだマスクを基板の上に置いてテープで止めます。マスクの全ての穴から銀色のパターンが見える様に注意深く調節してください。
   4. スキージ等でクリームはんだを塗布します。多すぎず、少なすぎずなるべく一度に全てのパターンを塗りつぶします。
-  5. 余分なはんだをスキージを縦にした状態で掻き取ります。力強く遣り過ぎると必要なはんだまで無くなってしまい上手くいきません。
+  5. 余分なはんだをスキージを縦にした状態で掻き取ります。力強くやり過ぎると必要なはんだまで無くなってしまい上手くいきません。
 2. 全てのパーツを基板上に慎重に置いていきます。
     * Eagleの配線図とパーツリストを確認しながら全てのパーツを精密ピンセットで置いていきます。
     * 0.1uFのコンデンサなど、背が低く数の多いパーツから始めていく事をお勧めします。
-    * LEDの各種ICには向きがあるため正しい向きに置く様に注意してください。
+    * LEDと各種ICには向きがあるため正しい向きに置く様に注意してください。
     * パーツを置いたらピンセットでパーツの上から軽く押さえて固定します。
     * もしチップ部品やICがパターンからずれてしまった場合はピンセットで優しくずらして位置を合わせます。
     
@@ -107,7 +107,7 @@
     
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat1.JPG)
         
-    5. 何秒化するとクリームはんだが溶け始めます。
+    5. 何秒かするとクリームはんだが溶け始めます。
     6. すべてのはんだが溶け切ったら、30秒間待ってからホットプレートの電源を切り、冷えるまで待ちます。
     * 冷ます前に取り出す場合は、パーツがずれない様に注意してください。また、火傷に注意してください。
 4. 全てのピンにはんだのブリッジがない事を確認します。隣りあったピンとはんだで繋がっていないかチェックします。
@@ -138,14 +138,14 @@
 ### ATMega328P AUにブートローダーを書き込む
 
 1. "Arduino ISP"をArduino Duemilanoveを使って作成します。
-    1. Arduino Duemilanove下記イメージの様にジャンプワイヤーをArduinoに繋ぎます。
+    1. 下記イメージのとおりにジャンプワイヤーをArduino Duemilanoveに繋ぎます。
     2. 120Ωの抵抗を下記イメージの通りに差し込みます。
   
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
     3. 完成したArduino ISPをコンピュータに接続します。
     4. メニューの`Tools > Board >`から`Arduino Duemilanove w/ ATMega328`を選択します。
     5. 作成したArduino ISPのシリアルポートを`Tools > Board`から選択します。
-    6. メニューkara`File > Examples > Arduino ISP`を選択します。
+    6. メニューから`File > Examples > Arduino ISP`を選択します。
     7. Arduino ISPスケッチが開かれるので、`File > Upload`を選択してスケッチをアップロードします。
 2. ブートローダーを書き込みます。
     1. MOTIONER IMUの2x3列のピンソケットにArduino ISPのジャンプワイヤーを接続します。
@@ -184,7 +184,7 @@
 
 1. `Open Arduino/MOTIONERIMU/MOTIONERIMU.ino`をアップロードします。
 2. Arduinoのシリアルモニターを開き、`@n`コマンドをIMUに送信します。
-3. ノード(関節、ジョイントID)の受付画面になるので`a`~`r`までのいずれかの文字を送信してノードIDを設定します。IDは`a`から数えて順番に0-17に割り振られています。
+3. ノード(関節、ジョイント)IDの入力待機状態になるので`a`~`r`までのいずれかの文字を送信してノードIDを設定します。IDは`a`から数えて順番に0-17に割り振られています。
 2. MOTIONER IMUを使う準備ができました。
 
 [トップに戻る](#index)
@@ -200,10 +200,10 @@
 4. `Processing/AcceCalibration/AcceCalibration.pde`を開きます。
     1. 加速度センサのキャリブレーションをします。
     2. 純粋な重力をサンプリングするために、IMUを非常にゆっくりと全ての方向に回転させます。このキャリブレーションの目標はXYZ全ての軸で純粋な重力の最小値と最大値を取得する事です。
-    3.Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
+    3. Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
 5. `Processing/GyroCalibration/GyroCalibration.pde`を開きます。
     1. ジャイロセンサのキャリブレーションを行います。
-    2.I MUを固いテーブルの上などに寝かせて、絶対に動かない様にします。
+    2. MUを固いテーブルの上などに寝かせて、絶対に動かない様にします。
     3. もし動かしてしまった時は`r`キーでいつでもリセットできます。
     4. 10秒ほど待ちます。
     5. Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
@@ -212,7 +212,8 @@
 
 <h2 id="wiki-Upload-mbed-program">mbedのプログラムをアップロードする</h2>
 
-1. Plug mbed to your Mac/PC and drag'n drop mbed/MOTIONERController_LPC1768.bin to your mbed which can see as flash memory from your computer.
+1. mbedをコンピュータに接続します。`mbed/MOTIONERController_LPC1768.bin`をフラッシュメモリとして認識されたmbedに
+2. ドラッグアンドドロップします。
 2. mbedのリセットボタンを押します。
 
 [トップに戻る](#index)
@@ -223,17 +224,17 @@
 \* Macユーザーの方はシリアルターミナルソフトを使う事でXBeeWiFiの設定を行う事が出来ます。(e.g. [CoolTerm.app](http://freeware.the-meiers.org/))
 
 1. XBee Wi-Fi Explorer USBを作成します。
-    * XBee Wi-Fi spend many power on start up. So normal usb bus can't supply these powers. We should add up to 470uF capacitor between VCC and GND pins for [sparkfun XBee Explorer USB](https://www.sparkfun.com/products/8687)
+    * XBee Wi-Fiは起動時に大量の電力を消費します。その為モデムのリセットを防ぐ為に470uFのコンデンサを[sparkfun XBee Explorer USB](https://www.sparkfun.com/products/8687)のVCCとGNDピンの間に接続する必要があります。
 2. 最新版のX-CTUをDigi Internationalのwebサイトの`Support > Diagnostics``Utilities and MIBs > X-CTU(from list) > Select this product > XCTU ver x.x.x.x installer`からダウンロードします。
 3. 先ほど作成したXBee Wi-FiエクスプローラをWindowsに接続します。ドライバが自動的にインストールされます。
 4. X-CTUを起動します。
-5. Make sure select correct com port in PC Settings tab. We can see our usb serial com port number with DeviceManager.->detail
+5. 正しいcom portがPC Settingsタブで選択されているか確認します。Windowsのデバイスマネージャーから正しいCOMポートを確認する事が出来ます。
 6. baudrateから9600を選択して`Test/Query`ボタンをクリックします。
 7. モデムへの接続が確認出来たら、`ModemConfiguration`タブを選択します。
 8. `Read`ボタンをクリックして、`/MOTIONER/XBee/MOTIONER_XBeeWiFi_settings.pro`を読み込みます。
 9. 必要であればIPアドレスを変更します。(Default is 192.168.20.5).
 10. `Write`ボタンをクリックします。
-    *もし失敗したらcom portとbaudrateをPC settingsタブから確認します。
+    * もし失敗したらcom portとbaudrateをPC settingsタブから確認します。
     * 一度書き込み終わったら、次からはbaudrateから115200を選択する必要があります。
 
 [トップに戻る](#index)
