@@ -78,7 +78,7 @@
 
 2.MOTIONERアプリケーションを立ち上げます。
 
-- ![こちら](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads_jp)からダウンロードしてください。
+- [こちら](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads_jp)からダウンロードしてください。
 
 3.全てのセットアップが正しく出来ていた場合、デバイスに電源を投入してから約8~10秒後に、アプリケーション内の3Dビューにスケルトンが表示されます。
 
