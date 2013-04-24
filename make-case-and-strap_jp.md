@@ -18,7 +18,7 @@ top.jpg
 [Back to top](#index)
 <table border cellspacing="3">
 <tr>
-<td>1-01.jpg</td>
+<td>[](./)</td>
 <td>1-02.jpg</td>
 <td>1-03.jpg</td>
 </tr>
