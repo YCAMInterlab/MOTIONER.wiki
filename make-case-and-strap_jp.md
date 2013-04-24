@@ -16,6 +16,48 @@ top.jpg
 
 <h2 id="wiki-Make-prepare">0,用意するもの</h2>
 [Back to top](#index)
+<table border cellspacing="3">
+<tr>
+<td>1-01.jpg</td>
+<td>1-02.jpg</td>
+<td>1-03.jpg</td>
+</tr>
+<tr>
+<td>Tupperware</td>
+<td>BBQ mesh grill</td>
+<td>Double-sided tape</td>
+</tr>
+<tr>
+<td>0-04.jpg</td>
+<td>0-05.jpg</td>
+<td>0-06.jpg</td>
+</tr>
+<tr>
+<td>t5mm Medium-density fibreboard (MDF)</td>
+<td>t0.5mm PVC plate</td>
+<td>Cotton work gloves</td>
+</tr>
+<tr>
+<td>0-07.jpg</td>
+<td>0-08.jpg</td>
+<td>0-09.jpg</td>
+</tr>
+<tr>
+<td>Clips</td>
+<td>Urethane tape</td>
+<td>Wood pedestal x2</td>
+</tr>
+<tr>
+<td>0-10.jpg</td>
+<td>0-11.jpg</td>
+<td></td>
+</tr>
+<tr>
+<td>Electric Burner</td>
+<td>Vacuum cleaner</td>
+<td></td>
+</tr>
+</table>
 
 <h2 id="wiki-Make-box">1,バキュームボックスを作る。</h2>
 [Back to top](#index)
