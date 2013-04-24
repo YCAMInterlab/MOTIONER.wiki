@@ -14,13 +14,11 @@ top.jpg
 * [4,切り抜き](#Make-cut)
 * [5,組立](#Make-assembly)
 
-![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-01.jpg)
-
 <h2 id="wiki-Make-prepare">0,用意するもの</h2>
 [Back to top](#index)
 <table border cellspacing="3">
 <tr>
-<td>![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-01.jpg) 1-01.jpg</td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-01.jpg"> 1-01.jpg</td>
 <td>1-02.jpg</td>
 <td>1-03.jpg</td>
 </tr>
