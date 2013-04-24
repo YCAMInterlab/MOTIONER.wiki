@@ -18,7 +18,7 @@ top.jpg
 <a href = "https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/HowToMakeMotionerIMUCase-VF.pdf">Download PDF</a>
 
 
-<h2 id="wiki-Make-prepare">0,Things to prepare</h2>
+<h2 id="wiki-Make-prepare">0, Things to prepare</h2>
 <table border cellspacing="3">
 <tr>
 <td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-01.jpg"></td>
@@ -64,7 +64,7 @@ top.jpg
 
 [Back to top](#index)
 
-<h2 id="wiki-Make-box">1,Make the vacuum form box</h2>
+<h2 id="wiki-Make-box">1, Make the vacuum form box</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-01.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-02.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-03.jpg">
@@ -74,13 +74,13 @@ top.jpg
 
 [Back to top](#index)
 
-<h2 id="wiki-Make-frame">2,Make the vacuum forming frame</h2>
+<h2 id="wiki-Make-frame">2, Make the vacuum forming frame</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/2-01.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/2-02.jpg">
 
 [Back to top](#index)
 
-<h2 id="wiki-Make-vacuum">3,Vacuum forming</h2>
+<h2 id="wiki-Make-vacuum">3, Vacuum forming</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/3-01.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/3-02.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/3-03.jpg">
@@ -90,7 +90,7 @@ top.jpg
 
 [Back to top](#index)
 
-<h2 id="wiki-Make-cut">4,Cut out the PVC</h2>
+<h2 id="wiki-Make-cut">4, Cut out the PVC</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-01.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-02.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-03.jpg">
@@ -100,7 +100,7 @@ top.jpg
 
 [Back to top](#index)
 
-<h2 id="wiki-Make-assembly">5,Assembly.</h2>
+<h2 id="wiki-Make-assembly">5, Assembly</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-01.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-02.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-03.jpg">
