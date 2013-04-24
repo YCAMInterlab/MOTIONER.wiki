@@ -223,6 +223,9 @@
 
 1. XBee Wi-Fi Explorer USBを作成します。
     * XBee Wi-Fiは起動時に大量の電力を消費します。その為モデムのリセットを防ぐ為に470uFのコンデンサを[sparkfun XBee Explorer USB](https://www.sparkfun.com/products/8687)のVCCとGNDピンの間に接続する必要があります。
+
+    ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/xbee_explorer.png)
+
 2. 最新版のX-CTUをDigi Internationalのwebサイトの`Support > Diagnostics``Utilities and MIBs > X-CTU(from list) > Select this product > XCTU ver x.x.x.x installer`からダウンロードします。
 3. 先ほど作成したXBee Wi-FiエクスプローラをWindowsに接続します。ドライバが自動的にインストールされます。
 4. X-CTUを起動します。
