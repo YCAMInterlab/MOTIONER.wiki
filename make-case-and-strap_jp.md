@@ -29,8 +29,8 @@ top.jpg
 </tr>
 <tr>
 <td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-04.jpg"></td>
-<td>0-05.jpg</td>
-<td>0-06.jpg</td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-05.jpg"></td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-06.jpg"></td>
 </tr>
 <tr>
 <td>t5mm Medium-density fibreboard (MDF)</td>
@@ -38,9 +38,9 @@ top.jpg
 <td>Cotton work gloves</td>
 </tr>
 <tr>
-<td>0-07.jpg</td>
-<td>0-08.jpg</td>
-<td>0-09.jpg</td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-07.jpg"></td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-08.jpg"></td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-09.jpg"></td>
 </tr>
 <tr>
 <td>Clips</td>
@@ -48,8 +48,8 @@ top.jpg
 <td>Wood pedestal x2</td>
 </tr>
 <tr>
-<td>0-10.jpg</td>
-<td>0-11.jpg</td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-10.jpg"></td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-11.jpg"></td>
 <td></td>
 </tr>
 <tr>
