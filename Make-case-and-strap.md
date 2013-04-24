@@ -3,19 +3,20 @@
 
 
 
-How to make the of MOTIONER IMU by Vacuum forming.
--
+#How to make the of MOTIONER IMU by Vacuum forming.
 top.jpg
 
-0,Things to prepare.<br/>
-1,Make the vacuum form box.<br/>
-2,Make the vacuum forming frame.<br/>
-3,Vacuum forming.<br/>
-4,Cut out the PVC.<br/>
-5,Assembly.<br/>
+<h3 id="wiki-index">Contents</h3>
 
-0,Things to prepare
--
+* [0,Things to prepare](#Make-prepare)
+* [1,Make the vacuum form box.](#Make-box)
+* [2,Make the vacuum forming frame.](#Make-frame)
+* [3,Vacuum forming ](#Make-vacuum)
+* [4,Cut out the PVC ](#Make-cut)
+* [5,Assembly](#Make-assembly)
+
+<h2 id="wiki-Make-prepare">0,Things to prepare</h2>
+[Back to top](#index)
 <table border cellspacing="3">
 <tr>
 <td>1-01.jpg</td>
@@ -59,36 +60,18 @@ top.jpg
 </tr>
 </table>
 
-1,Make the vacuum form box.
--
-1-01.jpg
-1-02.jpg
-1-03.jpg
-1-04.jpg
-1-05.jpg
-1-06.jpg
-2,Make the vacuum forming frame.
--
-2-01.jpg
-2-02.jpg
-3,Vacuum forming.
--
-3-01.jpg
-3-02.jpg
-3-03.jpg
-3-04.jpg
-3-05.jpg
-3-06.jpg
-4,Cut out the PVC.
--
-4-01.jpg
-4-02.jpg
-4-03.jpg
-4-04.jpg
-4-05.jpg
-4-06.jpg
-5,Assembly.
--
-5-01.jpg
-5-02.jpg
-5-03.jpg
+<h2 id="wiki-Make-box">1,Make the vacuum form box。</h2>
+[Back to top](#index)
+
+<h2 id="wiki-Make-frame">2,Make the vacuum forming frame.</h2>
+[Back to top](#index)
+
+<h2 id="wiki-Make-vacuum">3,Vacuum forming.</h2>
+[Back to top](#index)
+
+<h2 id="wiki-Make-cut">4,Cut out the PVC.]</h2>
+[Back to top](#index)
+
+<h2 id="wiki-Make-assembly">5,Assembly.</h2>
+[Back to top](#index)
+
