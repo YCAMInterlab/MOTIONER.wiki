@@ -82,7 +82,7 @@ Battery charger 4xAA     |2      |[SparkFun](https://www.sparkfun.com/products/1
 * Sectional area of conductor : 0.05mm<sup>2</sup> - 0.22mm<sup>2</sup> (to use with the following connector contact)
 * Pins  : 4
 * Amount : 18
-* Length : 100mm - 1200mm for each joints
+* Length : Choice right length cables for your bone length. Generally it's between 100mm and 1200mm for each joints.
 * Connector housing : JST PHR-4, [sengoku](http://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=3DJ2-TDDY), *[Digi-key](http://www.digikey.com/product-detail/en/PHR-4/455-1164-ND/608606)
 * Connector contact : JST SPH-002T-P0.5S, [sengoku](http://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=4DP2-TDDX), *[Digi-key](http://www.digikey.com/product-detail/en/SPH-002T-P0.5S/455-1127-1-ND/527358)
  
