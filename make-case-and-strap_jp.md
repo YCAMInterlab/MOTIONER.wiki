@@ -18,9 +18,9 @@ top.jpg
 [Back to top](#index)
 <table border cellspacing="3">
 <tr>
-<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-01.jpg"> 1-01.jpg</td>
-<td>1-02.jpg</td>
-<td>1-03.jpg</td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-01.jpg"></td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-02.jpg"></td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-03.jpg"></td>
 </tr>
 <tr>
 <td>Tupperware</td>
@@ -28,7 +28,7 @@ top.jpg
 <td>Double-sided tape</td>
 </tr>
 <tr>
-<td>0-04.jpg</td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-04.jpg"></td>
 <td>0-05.jpg</td>
 <td>0-06.jpg</td>
 </tr>
