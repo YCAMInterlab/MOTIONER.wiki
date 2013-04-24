@@ -6,11 +6,10 @@ MOTIONERシステムは全身の動きをキャプチャするために、18個�
 
 ### IMU
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/IMU.JPG)
-![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Overview/IMU-diagram.png)
+
 
 ### Controller
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/Controller.jpg)
-![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Overview/Controller-diagram.png)
 
 ### ストラップ
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/Strap.jpg)
@@ -21,3 +20,9 @@ MOTIONERシステムは全身の動きをキャプチャするために、18個�
 ### システムダイアグラム
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/SytemChart.png)  
 MOTIONERアプリケーション上でOSCの送信先のIPアドレスとポートを設定する事で、ローカルホストや、その他のネットワーク上のどのコンピュータへでも動きのデータを送信する事が出来ます。
+
+### IMUの構成
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Overview/IMU-diagram.png)
+
+### Controllerの構成
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Overview/Controller-diagram.png)
