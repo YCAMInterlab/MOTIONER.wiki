@@ -6,7 +6,7 @@
 5,Assembly /組立
 -
 0,Things to prepare /用意するもの
-table border cellspacing="3">
+<table border cellspacing="3">
 <tr>
 <td>1-1</td>
 <td>1-2</td>
