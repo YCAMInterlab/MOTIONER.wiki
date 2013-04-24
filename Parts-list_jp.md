@@ -79,7 +79,7 @@ Battery charger 4xAA     |2      |[SparkFun](https://www.sparkfun.com/products/1
 * Sectional area of conductor : 0.05mm<sup>2</sup> - 0.22mm<sup>2</sup> (to use with the following connector contact)
 * 芯数 	: 4
 * 本数　	: 18
-* 長さ	: 各関節間の長さに合わせて100mm - 1200mmの間でそれぞれ適切な長さの物を用意します。
+* 長さ	: 各関節間の長さに合わせて適切な長さの物を用意します。一般的にはそれぞれの関節によって、100mmから1200mmの長さです。
 * コネクタ ハウジング : JST PHR-4, [千石電商](http://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=3DJ2-TDDY), *[Digi-key](http://www.digikey.com/product-detail/en/PHR-4/455-1164-ND/608606)
 * コネクタ コンタクト : JST SPH-002T-P0.5S, [千石電商](http://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=4DP2-TDDX), *[Digi-key](http://www.digikey.com/product-detail/en/SPH-002T-P0.5S/455-1127-1-ND/527358)
  
@@ -142,5 +142,4 @@ Countersink bit for a drill press | 1 |To make countersunk hole|
 (*3) 針と糸を使って手縫いでも可。
 
 (*4) フライス盤(roland MDXシリーズ等)でも作成可。
-
 
