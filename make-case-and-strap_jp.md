@@ -23,9 +23,9 @@ top.jpg
 <td>1-03.jpg</td>
 </tr>
 <tr>
-<td>Tupperware</td>
-<td>BBQ mesh grill</td>
-<td>Double-sided tape</td>
+<td>タッパウェアー</td>
+<td>餅網</td>
+<td>両面テープ</td>
 </tr>
 <tr>
 <td>0-04.jpg</td>
@@ -33,9 +33,9 @@ top.jpg
 <td>0-06.jpg</td>
 </tr>
 <tr>
-<td>t5mm Medium-density fibreboard (MDF)</td>
+<td>t5mm 中密度繊維板 (MDF)</td>
 <td>t0.5mm PVC plate</td>
-<td>Cotton work gloves</td>
+<td>軍手</td>
 </tr>
 <tr>
 <td>0-07.jpg</td>
@@ -43,9 +43,9 @@ top.jpg
 <td>0-09.jpg</td>
 </tr>
 <tr>
-<td>Clips</td>
-<td>Urethane tape</td>
-<td>Wood pedestal x2</td>
+<td>クリップ</td>
+<td>ウレタンテープ</td>
+<td>木材 x2</td>
 </tr>
 <tr>
 <td>0-10.jpg</td>
@@ -53,8 +53,8 @@ top.jpg
 <td></td>
 </tr>
 <tr>
-<td>Electric Burner</td>
-<td>Vacuum cleaner</td>
+<td>電熱器</td>
+<td>掃除機</td>
 <td></td>
 </tr>
 </table>
