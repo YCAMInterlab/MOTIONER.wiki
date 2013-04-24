@@ -18,7 +18,8 @@ top.jpg
 [Back to top](#index)
 <table border cellspacing="3">
 <tr>
-<td>[](./)</td>
+<td>![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-01.jpg)
+</td>
 <td>1-02.jpg</td>
 <td>1-03.jpg</td>
 </tr>
