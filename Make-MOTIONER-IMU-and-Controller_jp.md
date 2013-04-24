@@ -147,7 +147,7 @@
     7. Arduino ISPスケッチが開かれるので、`File > Upload`を選択してスケッチをアップロードします。
 2. ブートローダーを書き込みます。
     1. MOTIONER IMUの2x3列のピンソケットにArduino ISPのジャンプワイヤーを接続します。
-        * 上記図では茶色のケーブルがIMUの左側に来る様になっています。向きに注意してください。
+        * 上記図では茶色のケーブルがIMUの左側に来る様になっています。向きに注意してください。Arduino ISPのVCCから出ているワイヤーと、IMUのVCCを対応させる様に接続します。Eagleの配線図も参照してください。
     2. `Tools > Board >`から`Arduino Pro or Pro Mini (5V, 16MHz) w/ ATMega328`を選択します。
     3. Arduino ISPのシリアルポートを選択します。
     4. `Tools > Programmer >`から`Arduino as ISP`を選択します。
