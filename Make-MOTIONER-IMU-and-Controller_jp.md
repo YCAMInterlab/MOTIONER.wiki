@@ -184,6 +184,35 @@
 1. `Open Arduino/MOTIONERIMU/MOTIONERIMU.ino`をアップロードします。
 2. Arduinoのシリアルモニターを開き、`@n`コマンドをIMUに送信します。
 3. ノード(関節、ジョイント)IDの入力待機状態になるので`a`~`r`までのいずれかの文字を送信してノードIDを設定します。IDは`a`から数えて順番に0-17に割り振られています。
+
+各関節名と関節ID、コマンドの対応は下記の通りです。
+
+|Joint Name           |ID  |command|
+|---------------------|----|-------|
+|HIPS                 |0   |@na    |
+|ABDOMEN              |1   |@nb    |
+|CHEST                |2   |@nc    |
+|NECK                 |3   |@nd    |
+|HEAD                 |4   |@ne    |
+|LEFT_HIP             |5   |@nf    |
+|LEFT_KNEE            |6   |@ng    |
+|LEFT_ANKLE           |7   |@nh    |
+|LEFT_TOE             |8   |@ni    |
+|RIGHT_HIP            |9   |@nj    |
+|RIGHT_KNEE           |10  |@nk    |
+|RIGHT_ANKLE          |11  |@nl    |
+|RIGHT_TOE            |12  |@nm    |
+|LEFT_COLLAR          |13  |@nn    |
+|LEFT_SHOULDER        |14  |@no    |
+|LEFT_ELBOW           |15  |@np    |
+|LEFT_WRIST           |16  |@nq    |
+|LEFT_HAND            |17  |@nr    |
+|RIGHT_COLLAR         |18  |@ns    |
+|RIGHT_SHOULDER       |19  |@nt    |
+|RIGHT_ELBOW          |20  |@nu    |
+|RIGHT_WRIST          |21  |@nv    |
+|RIGHT_HAND           |22  |@nw    |
+
 2. MOTIONER IMUを使う準備ができました。
 
 [トップに戻る](#index)
