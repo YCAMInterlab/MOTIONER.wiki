@@ -223,6 +223,10 @@
 
 1. Make XBee Wi-Fi Explorer USB
     * XBee Wi-Fi spend many power on start up. So normal usb bus can't supply these powers. We should add up to 470uF capacitor between VCC and GND pins for [sparkfun XBee Explorer USB](https://www.sparkfun.com/products/8687)
+
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/xbee_explorer.png)
+
+
 2. Download latest X-CTU from Digi International web site. Support > Diagnostics, Utilities and MIBs > X-CTU(from list) > Select this product > XCTU ver x.x.x.x installer.
 3. Connect our XBee Wi-Fi Explorer USB into Windows. Then FTDI USB serial driver will automatically install.
 4. After installed driver, launch X-CTU.
