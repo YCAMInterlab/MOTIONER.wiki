@@ -62,16 +62,34 @@ top.jpg
 
 <h2 id="wiki-Make-box">1,Make the vacuum form box。</h2>
 [Back to top](#index)
-
+1-01
+1-02
+1-03
+1-04
+1-05
+1-06
 <h2 id="wiki-Make-frame">2,Make the vacuum forming frame.</h2>
 [Back to top](#index)
-
+2-01
+2-02
 <h2 id="wiki-Make-vacuum">3,Vacuum forming.</h2>
 [Back to top](#index)
-
+3-01
+3-02
+3-03
+3-04
+3-05
+3-06
 <h2 id="wiki-Make-cut">4,Cut out the PVC.]</h2>
 [Back to top](#index)
-
+4-01
+4-02
+4-03
+4-04
+4-05
+4-06
 <h2 id="wiki-Make-assembly">5,Assembly.</h2>
 [Back to top](#index)
-
+5-01
+5-02
+5-03
