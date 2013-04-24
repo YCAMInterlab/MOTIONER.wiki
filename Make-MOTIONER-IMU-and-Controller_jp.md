@@ -147,7 +147,7 @@
     7. Arduino ISPスケッチが開かれるので、`File > Upload`を選択してスケッチをアップロードします。
 2. ブートローダーを書き込みます。
     1. MOTIONER IMUの2x3列のピンソケットにArduino ISPのジャンプワイヤーを接続します。
-        * 下記図では茶色のケーブルがIMUの左側に来る様になっています。向きに注意してください。
+        * 上記図では茶色のケーブルがIMUの左側に来る様になっています。向きに注意してください。Arduino ISPのVCCから出ているワイヤーと、IMUのVCCを対応させる様に接続します。Eagleの配線図も参照してください。正しく接続されると、基板左下のMCP2551の隣のLEDが点灯します。
     2. `Tools > Board >`から`Arduino Pro or Pro Mini (5V, 16MHz) w/ ATMega328`を選択します。
     3. Arduino ISPのシリアルポートを選択します。
     4. `Tools > Programmer >`から`Arduino as ISP`を選択します。
@@ -161,7 +161,7 @@
 3. USB Mini Bケーブルと[FTDI Basic Breakout 5V](https://www.sparkfun.com/products/9716)を繋げてMOTIONER IMUをコンピュータに接続します。FTDI Basic Breakoutの向きに注意してください。正しく接続されるとLEDがひとつ点灯します。
 4. 正しいシリアルポートを`Tools > Serial Port >`から選択します。
 5. `File > Upload`を選択してIMUにスケッチをアップロードします。
-6. 問題なくアップロードが完了すれば、IMUの一つのLEDが点滅し始めます。
+6. 問題なくアップロードが完了すれば、IMUの右端、ATMega328Pの隣のLEDが点滅し始めます。
 7. Arduinoソフトウェアのシリアルモニターを開き、ボーレートは57600を選択します。 "-- MOTIONERIMU LED and serial debug --"というログが表示されます。
 8. これでMOTIONER IMUが問題なくArduino互換機として動作する事が確認出来ました。スケッチが書き込めない場合などは正しく動作していませんので、はんだブリッジやIC、LEDの向き等を確認してください。
 
