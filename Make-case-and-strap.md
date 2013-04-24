@@ -7,7 +7,7 @@ top.jpg
 4,Cut out the PVC.<br/>
 5,Assembly.<br/>
 
-0,Things to prepare /用意するもの
+0,Things to prepare
 -
 <table border cellspacing="3">
 <tr>
