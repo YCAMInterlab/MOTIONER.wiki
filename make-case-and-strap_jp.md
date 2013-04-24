@@ -2,7 +2,7 @@
 |---------|---------|---------|---------|---------|---------|---------|---------|---------|YCAMInterlab/MOTIONER/wiki/Downloads_jp)|[RAMDanceToolkit - YCAM InterLab](http://interlab.ycam.jp/)|
 
 
-#バキュームフォームでの MOTIONER ケースの作り方。
+#バキュームフォームでの MOTIONER ケースの作り方
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/top.jpg">
 <h3 id="wiki-index">目次</h3>
 
