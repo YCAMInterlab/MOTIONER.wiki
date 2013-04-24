@@ -251,7 +251,7 @@ Actual OSC message from MOTIONER is like the following.
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui6.png)
 
 1. Select a skeleton's joint.
-2. Type bone length.
+2. Mesure joint length of a actor and type bone length. The unit is centimeter.
 - `DISABLE JOINT`: Stop capture motion for selected joint.
 
 ###Global position settings###
