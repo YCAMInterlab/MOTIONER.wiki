@@ -13,6 +13,8 @@
 * [4,切り抜き](#Make-cut)
 * [5,組立](#Make-assembly)
 
+<a href = "https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/HowToMakeMotionerIMUCase-VF.pdf">PDFのダウンロード</a>
+
 <h2 id="wiki-Make-prepare">0,用意するもの</h2>
 <table border cellspacing="3">
 <tr>
