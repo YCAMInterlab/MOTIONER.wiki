@@ -3,8 +3,7 @@
 
 
 #バキュームフォームでの MOTIONER ケースの作り方。
-top.jpg
-
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/top.jpg">
 <h3 id="wiki-index">目次</h3>
 
 * [0,用意するもの](#Make-prepare)
