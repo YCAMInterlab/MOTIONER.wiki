@@ -7,11 +7,9 @@ The system includes 18 inertial measurement units (IMUs), one controller, a set 
 
 ### IMU
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/IMU.JPG)
-![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Overview/IMU-diagram.png)
 
 ### Controller
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/Controller.jpg)
-![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Overview/Controller-diagram.png)
 
 ### Straps
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/Strap.jpg)
@@ -24,3 +22,9 @@ The system includes 18 inertial measurement units (IMUs), one controller, a set 
 You can choose where to send OSC motion data by setting the IP address and port number in the MOTIONER application.
 
 The IP address can be `localhost` or anywhere in the same network.
+
+### IMU structure
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Overview/IMU-diagram.png)
+
+### Controller structure
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Overview/Controller-diagram.png)
