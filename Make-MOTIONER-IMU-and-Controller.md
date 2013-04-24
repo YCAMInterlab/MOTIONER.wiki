@@ -145,6 +145,8 @@
     5. Select correct serial port from Tools > Board. 
     6. Open File > Examples > Arduino ISP.
     7. Upload Arduino ISP from File > Upload.
+    * Note: If you have another series of Arduino, please refer [this page](http://arduino.cc/en/Tutorial/ArduinoISP).
+
 2. Burn bootloader.
     1. Connect MOTIONERIMU 2x3pins socket to your Arduino ISP.
         * Brown cable in the above image is top left side on MOTIONERIMU.
