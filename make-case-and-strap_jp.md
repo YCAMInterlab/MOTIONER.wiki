@@ -14,7 +14,7 @@ top.jpg
 * [4,切り抜き](#Make-cut)
 * [5,組立](#Make-assembly)
 
-<h2 id="wiki-Make-prepare">用意するもの</h2>
+<h2 id="wiki-Make-prepare">0,用意するもの</h2>
 [Back to top](#index)
 
 <h2 id="wiki-Make-box">1,バキュームボックスを作る。</h2>
