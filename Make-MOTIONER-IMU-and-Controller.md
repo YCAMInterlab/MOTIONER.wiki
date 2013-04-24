@@ -68,18 +68,19 @@
     ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle0.png)
 5. We will only use the file `MOTIONERNode-tcream.dxf`. Open it with Adobe Illustrator or another application to print on your [cutting machine](http://silhouettejapan.jp/).
     
-6. Cut paper with the cutting machine. ->Ask Naomi
+6. Cut paper with the cutting machine.
+<!-- write detail -->
     
 <h2 id="wiki-Build">Build</h2>
     
 1. Paint solder paste on the PCB boards.
-  1. Place four pcb boards which is the same thickness for IMU around the PCB and fix it in place　tightly.
+  1. Place four pcb boards which is the same thickness for IMU around the PCB and fix it in place tightly.
   2. Tape the surrounding boards in place.
   3. Make sure all the silver paint can be seen through the holes in the stencil.
   4. Keep a squeegee nearby and apply solder slowly, applying as much as possible with each pass.
   5. Remove unused solder paste with the squeegee, oriented vertically.
       * Don't apply too much pressure with the squeegee because it can remove almost all the solder paste and soldering will fail.
-2. Place all the parts precisely on their pins.->detals 
+2. Place all the parts precisely on their pins.
     * Place all capacitors, resistors, LEDs, resonators, crystals and ICs with referring Eagle PCB file.
     * It's good to place smaller parts first. For example, 0.1uF capacitors.
     * Don't forget that LEDs and ICs have a direction that they must face.
@@ -231,13 +232,13 @@ Using IMUVisualization.pde processing sketch and IMUDebug.ino Arduino sketch, yo
         * Our goal is to make the biggest sphere. This sketch is based on [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial). See link also.
     3. If you got enough points, press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
     4. You can reset calibration to press 'r' key anytime.
-4. Open Processing/AcceCalibration/AcceCalibration.pde ->detail
+4. Open Processing/AcceCalibration/AcceCalibration.pde
     0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
     1. Run sketch.
     2. Rotate IMU gently for each direction. Because we need to measure pure gravity for a accelerometer. Our goal is get minimum and maximum gravity for each axis. X axis is direction for 6 pin connectors, Y axis direction for 4 pin connectors and Z axis. If you think you shake IMU, press 'r' key to clear current data. Also refer the following screen shots for good and bad data.
     3. Press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
     4. You can reset calibration to press 'r' key anytime.
-5. Open Processing/GyroCalibration/GyroCalibration.pde ->detail
+5. Open Processing/GyroCalibration/GyroCalibration.pde
     0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
     1. Run sketch.
     2. Lay IMU on your desk and keep absolutely it come to rest.
@@ -257,7 +258,7 @@ Using IMUVisualization.pde processing sketch and IMUDebug.ino Arduino sketch, yo
 <h2 id="wiki-Setup-XBee-Wi-Fi">Setup XBee Wi-Fi</h2>
 
 \* Windows only
-\* If you are Mac user, you can setup your XBee Wi-Fi using Serial terminal software(e.g. [CoolTerm.app](http://freeware.the-meiers.org/)).->details
+\* If you are Mac user, you can setup your XBee Wi-Fi using Serial terminal software(e.g. [CoolTerm.app](http://freeware.the-meiers.org/)).
 
 1. Make XBee Wi-Fi Explorer USB
     * XBee Wi-Fi spend many power on start up. So normal usb bus can't supply these powers. We should add up to 470uF capacitor between VCC and GND pins for [sparkfun XBee Explorer USB](https://www.sparkfun.com/products/8687)
@@ -268,7 +269,7 @@ Using IMUVisualization.pde processing sketch and IMUDebug.ino Arduino sketch, yo
 2. Download latest X-CTU from Digi International web site. Support > Diagnostics, Utilities and MIBs > X-CTU(from list) > Select this product > XCTU ver x.x.x.x installer.
 3. Connect our XBee Wi-Fi Explorer USB into Windows. Then FTDI USB serial driver will automatically install.
 4. After installed driver, launch X-CTU.
-5. Make sure select correct com port in PC Settings tab. We can see our usb serial com port number with DeviceManager.->detail
+5. Make sure select correct com port in PC Settings tab. We can see our usb serial com port number with DeviceManager.
 6. Set baudrate to 9600 and Press Test/Query.
 7. If modem connection success, then select ModemConfiguration tab.
 8. Press Read button and open MOTIONERXBeeWiFi.profile
