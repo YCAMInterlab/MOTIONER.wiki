@@ -5,10 +5,33 @@
 #Make case+strap
 
 <h3 id="wiki-index">index</h3>
+-
+0,Things to prepare /用意するもの
+1,Make the vacuum form box./バキュームボックスを作る。
+2,Make the vacuum forming frame./フレームを作る。
+3,Vacuum forming /真空成形
+4,Cut out the PVC /切り抜き
+5,Assembly /組立
+-
+0,Things to prepare /用意するもの
 
-* [Make covers](#Make-covers)
-* [Make bases](#Make-bases)
-* [Make attachment straps](#Make-attachment-straps)
+-
+1,Make the vacuum form box./バキュームボックスを作る。
+
+-
+2,Make the vacuum forming frame./フレームを作る。
+
+-
+3,Vacuum forming /真空成形
+
+-
+4,Cut out the PVC /切り抜き
+
+-
+5,Assembly /組立
+
+-
+
 
 <h2 id="wiki-Make-covers">Make covers</h2>
 
