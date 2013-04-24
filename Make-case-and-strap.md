@@ -3,7 +3,7 @@
 
 
 
-#How to make the of MOTIONER IMU by Vacuum forming.
+#How to make the of MOTIONER IMU by Vacuum forming
 top.jpg
 
 <h3 id="wiki-index">Contents</h3>
