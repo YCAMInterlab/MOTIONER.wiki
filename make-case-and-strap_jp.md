@@ -23,9 +23,9 @@ top.jpg
 <td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-03.jpg"></td>
 </tr>
 <tr>
-<td>Tupperware</td>
-<td>BBQ mesh grill</td>
-<td>Double-sided tape</td>
+<td>タッパウェアー</td>
+<td>餅網</td>
+<td>両面テープ</td>
 </tr>
 <tr>
 <td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-04.jpg"></td>
@@ -33,9 +33,9 @@ top.jpg
 <td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-06.jpg"></td>
 </tr>
 <tr>
-<td>t5mm Medium-density fibreboard (MDF)</td>
+<td>t5mm 中密度繊維板 (MDF)</td>
 <td>t0.5mm PVC plate</td>
-<td>Cotton work gloves</td>
+<td>軍手</td>
 </tr>
 <tr>
 <td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-07.jpg"></td>
@@ -43,9 +43,9 @@ top.jpg
 <td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-09.jpg"></td>
 </tr>
 <tr>
-<td>Clips</td>
-<td>Urethane tape</td>
-<td>Wood pedestal x2</td>
+<td>クリップ</td>
+<td>ウレタンテープ</td>
+<td>木材 x2</td>
 </tr>
 <tr>
 <td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-10.jpg"></td>
@@ -53,26 +53,44 @@ top.jpg
 <td></td>
 </tr>
 <tr>
-<td>Electric Burner</td>
-<td>Vacuum cleaner</td>
+<td>電熱器</td>
+<td>掃除機</td>
 <td></td>
 </tr>
 </table>
 
 <h2 id="wiki-Make-box">1,バキュームボックスを作る。</h2>
 [Back to top](#index)
-
+1-01
+1-02
+1-03
+1-04
+1-05
+1-06
 <h2 id="wiki-Make-frame">2,フレームを作る</h2>
 [Back to top](#index)
-
+2-01
+2-02
 <h2 id="wiki-Make-vacuum">3,真空成形</h2>
 [Back to top](#index)
-
+3-01
+3-02
+3-03
+3-04
+3-05
+3-06
 <h2 id="wiki-Make-cut">4,切り抜き]</h2>
 [Back to top](#index)
-
+4-01
+4-02
+4-03
+4-04
+4-05
+4-06
 <h2 id="wiki-Make-assembly">5,組立</h2>
 [Back to top](#index)
-
+5-01
+5-02
+5-03
 
 
