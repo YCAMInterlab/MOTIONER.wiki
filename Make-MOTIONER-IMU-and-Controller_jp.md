@@ -145,6 +145,7 @@
     5. 作成したArduino ISPのシリアルポートを`Tools > Board`から選択します。
     6. メニューから`File > Examples > Arduino ISP`を選択します。
     7. Arduino ISPスケッチが開かれるので、`File > Upload`を選択してスケッチをアップロードします。
+    * Duemilanove以外の種類のArduinoをお持ちの方は[こちら](http://arduino.cc/en/Tutorial/ArduinoISP)のリンクを参照してください。
 2. ブートローダーを書き込みます。
     1. MOTIONER IMUの2x3列のピンソケットにArduino ISPのジャンプワイヤーを接続します。
         * 上記図では茶色のケーブルがIMUの左側に来る様になっています。向きに注意してください。Arduino ISPのVCCから出ているワイヤーと、IMUのVCCを対応させる様に接続します。Eagleの配線図も参照してください。正しく接続されると、基板左下のMCP2551の隣のLEDが点灯します。
