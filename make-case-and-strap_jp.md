@@ -83,7 +83,7 @@
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/3-06.jpg">
 [Back to top](#index)
 
-<h2 id="wiki-Make-cut">4,切り抜き]</h2>
+<h2 id="wiki-Make-cut">4,切り抜き</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-01.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-02.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-03.jpg">
