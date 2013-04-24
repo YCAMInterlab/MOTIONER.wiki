@@ -1,17 +1,19 @@
-0,Things to prepare /用意するもの<br/>
-1,Make the vacuum form box./バキュームボックスを作る。<br/>
-2,Make the vacuum forming frame./フレームを作る。<br/>
-3,Vacuum forming /真空成形<br/>
-4,Cut out the PVC /切り抜き<br/>
-5,Assembly /組立<br/>
+top.jpg
+
+0,Things to prepare.<br/>
+1,Make the vacuum form box.<br/>
+2,Make the vacuum forming frame.<br/>
+3,Vacuum forming.<br/>
+4,Cut out the PVC.<br/>
+5,Assembly.<br/>
 
 0,Things to prepare /用意するもの
 -
 <table border cellspacing="3">
 <tr>
-<td>1-1</td>
-<td>1-2</td>
-<td>1-3</td>
+<td>1-01.jpg</td>
+<td>1-02.jpg</td>
+<td>1-03.jpg</td>
 </tr>
 <tr>
 <td>Tupperware</td>
@@ -19,9 +21,9 @@
 <td>Double-sided tape</td>
 </tr>
 <tr>
-<td>3-1</td>
-<td>3-2</td>
-<td>3-3</td>
+<td>0-04.jpg</td>
+<td>0-05.jpg</td>
+<td>0-06.jpg</td>
 </tr>
 <tr>
 <td>t5mm Medium-density fibreboard (MDF)</td>
@@ -29,9 +31,9 @@
 <td>Cotton work gloves</td>
 </tr>
 <tr>
-<td>5-1</td>
-<td>5-2</td>
-<td>5-3</td>
+<td>0-07.jpg</td>
+<td>0-08.jpg</td>
+<td>0-09.jpg</td>
 </tr>
 <tr>
 <td>Clips</td>
@@ -39,9 +41,9 @@
 <td>Wood pedestal x2</td>
 </tr>
 <tr>
-<td>7-1</td>
-<td>7-2</td>
-<td>7-3</td>
+<td>0-10.jpg</td>
+<td>0-11.jpg</td>
+<td></td>
 </tr>
 <tr>
 <td>Electric Burner</td>
@@ -50,13 +52,36 @@
 </tr>
 </table>
 
-1,Make the vacuum form box./バキュームボックスを作る。
+1,Make the vacuum form box.
 -
-2,Make the vacuum forming frame./フレームを作る。
+1-01.jpg
+1-02.jpg
+1-03.jpg
+1-04.jpg
+1-05.jpg
+1-06.jpg
+2,Make the vacuum forming frame.
 -
-3,Vacuum forming /真空成形
+2-01.jpg
+2-02.jpg
+3,Vacuum forming.
 -
-4,Cut out the PVC /切り抜き
+3-01.jpg
+3-02.jpg
+3-03.jpg
+3-04.jpg
+3-05.jpg
+3-06.jpg
+4,Cut out the PVC.
 -
-5,Assembly /組立
+4-01.jpg
+4-02.jpg
+4-03.jpg
+4-04.jpg
+4-05.jpg
+4-06.jpg
+5,Assembly.
 -
+5-01.jpg
+5-02.jpg
+5-03.jpg
