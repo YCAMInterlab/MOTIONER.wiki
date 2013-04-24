@@ -8,20 +8,22 @@ top.jpg
 
 <h3 id="wiki-index">Contents</h3>
 
-* [0,Things to prepare](#Make-prepare)
-* [1,Make the vacuum form box.](#Make-box)
-* [2,Make the vacuum forming frame.](#Make-frame)
-* [3,Vacuum forming ](#Make-vacuum)
-* [4,Cut out the PVC ](#Make-cut)
-* [5,Assembly](#Make-assembly)
+* [0, Things to prepare](#Make-prepare)
+* [1, Make the vacuum form box.](#Make-box)
+* [2, Make the vacuum forming frame.](#Make-frame)
+* [3, Vacuum forming ](#Make-vacuum)
+* [4, Cut out the PVC ](#Make-cut)
+* [5, Assembly](#Make-assembly)
+
+<a href = "https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/HowToMakeMotionerIMUCase-VF.pdf">Download PDF</a>
+
 
 <h2 id="wiki-Make-prepare">0,Things to prepare</h2>
-[Back to top](#index)
 <table border cellspacing="3">
 <tr>
-<td>1-01.jpg</td>
-<td>1-02.jpg</td>
-<td>1-03.jpg</td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-01.jpg"></td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-02.jpg"></td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-03.jpg"></td>
 </tr>
 <tr>
 <td>Tupperware</td>
@@ -29,9 +31,9 @@ top.jpg
 <td>Double-sided tape</td>
 </tr>
 <tr>
-<td>0-04.jpg</td>
-<td>0-05.jpg</td>
-<td>0-06.jpg</td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-04.jpg"></td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-05.jpg"></td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-06.jpg"></td>
 </tr>
 <tr>
 <td>t5mm Medium-density fibreboard (MDF)</td>
@@ -39,9 +41,9 @@ top.jpg
 <td>Cotton work gloves</td>
 </tr>
 <tr>
-<td>0-07.jpg</td>
-<td>0-08.jpg</td>
-<td>0-09.jpg</td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-07.jpg"></td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-08.jpg"></td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-09.jpg"></td>
 </tr>
 <tr>
 <td>Clips</td>
@@ -49,8 +51,8 @@ top.jpg
 <td>Wood pedestal x2</td>
 </tr>
 <tr>
-<td>0-10.jpg</td>
-<td>0-11.jpg</td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-10.jpg"></td>
+<td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-11.jpg"></td>
 <td></td>
 </tr>
 <tr>
@@ -60,36 +62,48 @@ top.jpg
 </tr>
 </table>
 
-<h2 id="wiki-Make-box">1,Make the vacuum form box。</h2>
 [Back to top](#index)
-1-01
-1-02
-1-03
-1-04
-1-05
-1-06
-<h2 id="wiki-Make-frame">2,Make the vacuum forming frame.</h2>
+
+<h2 id="wiki-Make-box">1,Make the vacuum form box</h2>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-01.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-02.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-03.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-04.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-05.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-06.jpg">
+
 [Back to top](#index)
-2-01
-2-02
-<h2 id="wiki-Make-vacuum">3,Vacuum forming.</h2>
+
+<h2 id="wiki-Make-frame">2,Make the vacuum forming frame</h2>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/2-01.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/2-02.jpg">
+
 [Back to top](#index)
-3-01
-3-02
-3-03
-3-04
-3-05
-3-06
-<h2 id="wiki-Make-cut">4,Cut out the PVC.]</h2>
+
+<h2 id="wiki-Make-vacuum">3,Vacuum forming</h2>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/3-01.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/3-02.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/3-03.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/3-04.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/3-05.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/3-06.jpg">
+
 [Back to top](#index)
-4-01
-4-02
-4-03
-4-04
-4-05
-4-06
+
+<h2 id="wiki-Make-cut">4,Cut out the PVC</h2>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-01.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-02.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-03.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-04.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-05.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-06.jpg">
+
+[Back to top](#index)
+
 <h2 id="wiki-Make-assembly">5,Assembly.</h2>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-01.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-02.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-03.jpg">
+
 [Back to top](#index)
-5-01
-5-02
-5-03
+
