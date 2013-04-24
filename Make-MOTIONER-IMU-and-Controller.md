@@ -237,8 +237,7 @@
 9. If you need, set your own modem IP address(Default is 192.168.20.5).
 10. Press Write button.
     * If failure, check com port and baudrate in PC settings tab.
-    * After write settings once, we should set baudrate to 115200.
-
+    * After write settings once, we should set baudrate to 115200 because MOTIONER IMU default baudrate is it.
 [Back to top](#index)
 
 <h2 id="wiki-Prepare-cables">Prepare cables</h2>
