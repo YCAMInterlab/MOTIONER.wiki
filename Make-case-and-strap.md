@@ -4,8 +4,9 @@
 3,Vacuum forming /真空成形<br/>
 4,Cut out the PVC /切り抜き<br/>
 5,Assembly /組立<br/>
--
+
 0,Things to prepare /用意するもの
+-
 <table border cellspacing="3">
 <tr>
 <td>1-1</td>
@@ -48,7 +49,7 @@
 <td></td>
 </tr>
 </table>
--
+
 1,Make the vacuum form box./バキュームボックスを作る。
 -
 2,Make the vacuum forming frame./フレームを作る。
@@ -58,3 +59,4 @@
 4,Cut out the PVC /切り抜き
 -
 5,Assembly /組立
+-
