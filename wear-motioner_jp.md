@@ -3,5 +3,6 @@
 
 #装着
 
+coming soon!
 
-MOTIONERは服の下に装着する事も出来ます。
+<!-- MOTIONERは服の下に装着する事も出来ます。 -->
