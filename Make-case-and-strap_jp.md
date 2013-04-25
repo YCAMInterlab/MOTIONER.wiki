@@ -2,6 +2,7 @@
 |---------|---------|---------|---------|---------|---------|---------|---------|---------|YCAMInterlab/MOTIONER/wiki/Downloads_jp)|[RAMDanceToolkit - YCAM InterLab](http://interlab.ycam.jp/)|
 
 
+<h3 id="wiki-index">目次</h3>
 
 * [バキュームフォームでのMOTIONERケースの作り方](#Make-casetop)
 * [MOTIONERストラップの作り方。](#Make-straptop)
@@ -9,7 +10,6 @@
 -
 <h2 id="wiki-Make-casetop">バキュームフォームでのMOTIONERケースの作り方</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/top.jpg">
-<h3 id="wiki-index">目次</h3>
 
 * [0,用意するもの](#Make-prepare)
 * [1,バキュームボックスを作る。](#Make-box)
@@ -156,7 +156,7 @@ straptop-jpg
 <td>1</td>
 </tr>
 <tr>
-<td>80</td>
+<td>80cm</td>
 <td>1</td>
 </tr>
 <tr>
@@ -172,7 +172,7 @@ straptop-jpg
 <td>4</td>
 </tr>
 <tr>
-<td>29</td>
+<td>29cm</td>
 <td>4</td>
 </tr>
 <tr>
@@ -192,11 +192,11 @@ straptop-jpg
 ストレッチマジックテープ（ループ）50mmのカット数
 <table border>
 <tr>
-<td>105</td>
+<td>105cm</td>
 <td>1</td>
 </tr>
 <tr>
-<td>90</td>
+<td>90cm</td>
 <td>1</td>
 </tr>
 <tr>
@@ -209,8 +209,12 @@ straptop-jpg
 </tr>
 </table>
 
-マジックテープ（フック）25mm
+マジックテープ（フック）25mmのカット数
 <table border>
+<tr>
+<td>12cm</td>
+<td>6</td>
+</tr>
 <tr>
 <td>5cm</td>
 <td>8</td>
@@ -218,10 +222,6 @@ straptop-jpg
 <tr>
 <td>3cm</td>
 <td>44</td>
-</tr>
-<tr>
-<td>12cm</td>
-<td>6</td>
 </tr>
 </table>
 
