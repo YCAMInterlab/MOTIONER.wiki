@@ -15,7 +15,7 @@
 * [4, Cut out the PVC.](#Make-cut)
 * [5, Assembly.](#Make-assembly)
 
-<a href = "https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/HowToMakeMotionerIMUCase-VF.pdf">PDFのダウンロード</a>
+<a href = "https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/HowToMakeMotionerIMUCase-VF.pdf">PDF Download</a>
 
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/top.jpg">
 
