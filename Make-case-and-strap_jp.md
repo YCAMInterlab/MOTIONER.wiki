@@ -120,14 +120,14 @@ straptop-jpg
 
 <h2 id="wiki-Make-sprepare">0,用意するもの</h2>
 
-[Back to make the strap top](#Make-straptop)[Back to top](#index)
+[Back to make the strap top](#Make-straptop) | [Back to top](#index)
 <h2 id="wiki-Make-tapecut">1,テープカット。</h2>
 
-[Back to make the strap top](#Make-straptop)[Back to top](#index)
+[Back to make the strap top](#Make-straptop) | [Back to top](#index)
 <h2 id="wiki-Make-sew">2,縫う。</h2>
 
-[Back to make the strap top](#Make-straptop)[Back to top](#index)
+[Back to make the strap top](#Make-straptop) | [Back to top](#index)
 <h2 id="wiki-Make-overallview">3,全体図</h2>
 
-[Back to make the strap top](#Make-straptop)[Back to top](#index)
+[Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
