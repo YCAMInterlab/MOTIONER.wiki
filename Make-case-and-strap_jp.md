@@ -242,8 +242,9 @@ straptop-jpg
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 <h2 id="wiki-Make-overallview">3,全体図</h2>
-
-<img src="https://lh4.googleusercontent.com/-NyM-jy5VY-4/UXk2OypqOPI/AAAAAAAALXE/ZMs9k6lqPuE/w461-h470/moshoner-%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%258402.jpg"><br/>
-
+<img src="https://lh4.googleusercontent.com/-qVcOBzzJYOc/UXk8CYRBIoI/AAAAAAAALXw/sL_tF_fZNG0/w640-h139/moshoner-%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%258403%25E8%25A1%25A8.jpg"><br/>
+<img src="https://lh3.googleusercontent.com/-NyM-jy5VY-4/UXk2OypqOPI/AAAAAAAALXc/X8_WnJVE8aU/w1029-h1048/moshoner-%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%258402.jpg"><br/>
+太もも、胸、腰の片方のフックをループの端に重なるように縫いつけます。<br/>
+完成したストラップに名前を書いておくと、取り付ける際に便利です。<br/>
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
