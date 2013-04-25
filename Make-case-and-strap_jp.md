@@ -9,7 +9,6 @@
 
 -
 <h2 id="wiki-Make-casetop">バキュームフォームでのMOTIONERケースの作り方</h2>
-<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/top.jpg">
 
 * [0,用意するもの](#Make-prepare)
 * [1,バキュームボックスを作る。](#Make-box)
@@ -19,6 +18,8 @@
 * [5,組立](#Make-assembly)
 
 <a href = "https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/HowToMakeMotionerIMUCase-VF.pdf">PDFのダウンロード</a>
+
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/top.jpg">
 
 <h2 id="wiki-Make-prepare">0,用意するもの</h2>
 <table border cellspacing="3">
