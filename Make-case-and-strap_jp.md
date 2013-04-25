@@ -2,9 +2,10 @@
 |---------|---------|---------|---------|---------|---------|---------|---------|---------|YCAMInterlab/MOTIONER/wiki/Downloads_jp)|[RAMDanceToolkit - YCAM InterLab](http://interlab.ycam.jp/)|
 
 
-<h2 id="wiki-Make-casetop">000</h2>
-* [バキュームフォームでのMOTIONER ケースの作り方。](#Make-casetop)
+
+* [バキュームフォームでのMOTIONERケースの作り方](#Make-casetop)
 * [MOTIONERストラップの作り方。](#Make-straptop)
+
 -
 <h2 id="wiki-Make-casetop">#バキュームフォームでのMOTIONERケースの作り方</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/top.jpg">
