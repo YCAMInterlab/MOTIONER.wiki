@@ -4,6 +4,6 @@
 
 # Wear
 
-Coming soon!
+Comming soon!
 
 <!-- MOTIONER can be worn on top of or under clothing. -->
