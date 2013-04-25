@@ -229,9 +229,21 @@ straptop-jpg
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
 <h2 id="wiki-Make-sew">2,縫う。</h2>
+1,各パーツの長さに合わせてマジックテープ（フック／ループ）を切ります。<br/>
+<img src="https://lh3.googleusercontent.com/-vPReTngk1rQ/UXkmuCq567I/AAAAAAAALWU/ZaWNU01IChE/w635-h250/velcro2.jpg"><br/>
+
+2,ストレッチマジックテープの切り口をろうそくの火であぶると、ほつれにくくなります。<br/>
+<img src="https://lh6.googleusercontent.com/-ZzXRa887JFs/UXkmuPJtJdI/AAAAAAAALWQ/eTR3Z05ggJE/w339-h403/velcro3.jpg"><br/>
+
+3,マジックテープのフックとループを5mmずつ重ねて縫います。 （ミシンを使うと早く縫えます）。<br/>
+マジックテープ（フック）の角を切って丸みを作ります。<br/>
+<img src="https://lh4.googleusercontent.com/-RXLVU72G_NU/UXkgFXo11QI/AAAAAAAALVs/2Rq10_saZ2s/w336-h197/%25E7%25B8%25AB%25E3%2581%2584%25E6%2596%25B9.png"><br/>
+<img src="https://lh6.googleusercontent.com/-AFPnsDaGrlQ/UXkqEJ3PjGI/AAAAAAAALWw/h4B5BZeXxlQ/w526-h241/velcro1.jpg"><br/>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 <h2 id="wiki-Make-overallview">3,全体図</h2>
+
+<img src="https://lh4.googleusercontent.com/-NyM-jy5VY-4/UXk2OypqOPI/AAAAAAAALXE/ZMs9k6lqPuE/w461-h470/moshoner-%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%258402.jpg"><br/>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
