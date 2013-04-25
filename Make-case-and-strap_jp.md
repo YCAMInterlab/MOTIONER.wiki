@@ -1,6 +1,8 @@
 |[概要](./Overview_jp)|[システム](System_jp)|[基板作成](./Make-MOTIONER-IMU-and-Controller_jp)|[ストラップ作成](./Make-case-and-strap_jp)|[装着](./wear-MOTIONER_jp)|[使用](./Use-MOTIONER_jp)|[購入リスト](./Parts-list_jp)|[ダウンロード](./Downloads_jp)|[RAMDanceToolkit](http://interlab.ycam.jp/)|
 |---------|---------|---------|---------|---------|---------|---------|---------|---------|YCAMInterlab/MOTIONER/wiki/Downloads_jp)|[RAMDanceToolkit - YCAM InterLab](http://interlab.ycam.jp/)|
 
+
+<h2 id="wiki-Make-casetop">000</h2>
 * [バキュームフォームでのMOTIONER ケースの作り方。](#Make-casetop)
 * [MOTIONERストラップの作り方。](#Make-straptop)
 -
