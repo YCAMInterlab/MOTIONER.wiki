@@ -7,10 +7,7 @@
 For more details, please see [Use](https://github.com/YCAMInterlab/MOTIONER/wiki/Use-MOTIONER)
 * [MacOSX](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_app_osx.zip) (10.6+)
 
-
-<!--
-* ~~[Windows]() (Vista and 7)~~
--->
+* [Windows](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_app_windows.zip) (7)
 
 ### Hardware
 For more details, please see [Make IMU and Controller](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-MOTIONER-IMU-and-Controller)

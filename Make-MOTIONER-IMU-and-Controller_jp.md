@@ -85,7 +85,7 @@
     * 0.1uFのコンデンサなど、背が低く数の多いパーツから始めていく事をお勧めします。
     * LEDと各種ICには向きがあるため正しい向きに置く様に注意してください。
     * パーツを置いたらピンセットでパーツの上から軽く押さえて固定します。
-    * もしチップ部品やICがパターンからずれてしまった場合はピンセットで優しくずらして位置を合わせます。
+    * もしチップ部品やICがパターンからずれてしまった場合はピンセットで優しくずらして位置を合わせます。特にMPU6050とHMC5883Lに関しては確実にパターンの中心にパーツを置く様にしてください。
     
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/separate0.JPG)
     
@@ -145,9 +145,10 @@
     5. 作成したArduino ISPのシリアルポートを`Tools > Board`から選択します。
     6. メニューから`File > Examples > Arduino ISP`を選択します。
     7. Arduino ISPスケッチが開かれるので、`File > Upload`を選択してスケッチをアップロードします。
+    * Duemilanove以外の種類のArduinoをお持ちの方は[こちら](http://arduino.cc/en/Tutorial/ArduinoISP)のリンクを参照してください。
 2. ブートローダーを書き込みます。
     1. MOTIONER IMUの2x3列のピンソケットにArduino ISPのジャンプワイヤーを接続します。
-        * 下記図では茶色のケーブルがIMUの左側に来る様になっています。向きに注意してください。
+        * 上記図では茶色のケーブルがIMUの左側に来る様になっています。向きに注意してください。Arduino ISPのVCCから出ているワイヤーと、IMUのVCCを対応させる様に接続します。Eagleの配線図も参照してください。正しく接続されると、基板左下のMCP2551の隣のLEDが点灯します。
     2. `Tools > Board >`から`Arduino Pro or Pro Mini (5V, 16MHz) w/ ATMega328`を選択します。
     3. Arduino ISPのシリアルポートを選択します。
     4. `Tools > Programmer >`から`Arduino as ISP`を選択します。
@@ -161,7 +162,7 @@
 3. USB Mini Bケーブルと[FTDI Basic Breakout 5V](https://www.sparkfun.com/products/9716)を繋げてMOTIONER IMUをコンピュータに接続します。FTDI Basic Breakoutの向きに注意してください。正しく接続されるとLEDがひとつ点灯します。
 4. 正しいシリアルポートを`Tools > Serial Port >`から選択します。
 5. `File > Upload`を選択してIMUにスケッチをアップロードします。
-6. 問題なくアップロードが完了すれば、IMUの一つのLEDが点滅し始めます。
+6. 問題なくアップロードが完了すれば、IMUの右端、ATMega328Pの隣のLEDが点滅し始めます。
 7. Arduinoソフトウェアのシリアルモニターを開き、ボーレートは57600を選択します。 "-- MOTIONERIMU LED and serial debug --"というログが表示されます。
 8. これでMOTIONER IMUが問題なくArduino互換機として動作する事が確認出来ました。スケッチが書き込めない場合などは正しく動作していませんので、はんだブリッジやIC、LEDの向き等を確認してください。
 
@@ -175,7 +176,7 @@
 
 1. `Arduino/IMUDebug/IMUDebug.ino`スケッチをIMUにアップロードします。
 2. Arduinoソフトウェアのシリアルモニターを開きます。
-3.シリアルモニターに表示されるログの末行に"setup finished!"と表示されていれば各センサーが正しく動作しています。
+3. シリアルモニターに表示されるログの末行に"setup finished!"と表示されていれば各センサーが正しく動作しています。
 4. キャリブレーションセクションに移ってください。
 
 ### MOTIONERIMUファームウェアをアップロードします。
@@ -183,7 +184,38 @@
 1. `Open Arduino/MOTIONERIMU/MOTIONERIMU.ino`をアップロードします。
 2. Arduinoのシリアルモニターを開き、`@n`コマンドをIMUに送信します。
 3. ノード(関節、ジョイント)IDの入力待機状態になるので`a`~`r`までのいずれかの文字を送信してノードIDを設定します。IDは`a`から数えて順番に0-17に割り振られています。
-2. MOTIONER IMUを使う準備ができました。
+
+各関節名と関節ID、コマンドの対応は下記の通りです。
+
+|Joint Name           |ID  |command|
+|---------------------|----|-------|
+|HIPS                 |0   |@na    |
+|ABDOMEN              |1   |@nb    |
+|CHEST                |2   |@nc    |
+|NECK                 |3   |@nd    |
+|HEAD                 |4   |@ne    |
+|LEFT_HIP             |5   |@nf    |
+|LEFT_KNEE            |6   |@ng    |
+|LEFT_ANKLE           |7   |@nh    |
+|LEFT_TOE             |8   |@ni    |
+|RIGHT_HIP            |9   |@nj    |
+|RIGHT_KNEE           |10  |@nk    |
+|RIGHT_ANKLE          |11  |@nl    |
+|RIGHT_TOE            |12  |@nm    |
+|LEFT_COLLAR          |13  |@nn    |
+|LEFT_SHOULDER        |14  |@no    |
+|LEFT_ELBOW           |15  |@np    |
+|LEFT_WRIST           |16  |@nq    |
+|LEFT_HAND            |17  |@nr    |
+|RIGHT_COLLAR         |18  |@ns    |
+|RIGHT_SHOULDER       |19  |@nt    |
+|RIGHT_ELBOW          |20  |@nu    |
+|RIGHT_WRIST          |21  |@nv    |
+|RIGHT_HAND           |22  |@nw    |
+
+これでMOTIONER IMUを使う準備ができました。
+
+`IMUDebug.ino`スケッチをアップロードした状態で、Processing用のIMUVisualization.pdeスケッチを走らせると、実際にIMUが動作している様子をヴィジュアルで確認出来ます。その際IMUVisualization.pdeスケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定するのを忘れないでください。
 
 [トップに戻る](#index)
 
@@ -192,14 +224,19 @@
 1. MOTIONER IMUをMacまたはWindowsに接続します。
 2. `Arduino/IMUDebug/IMUDebug.ino`がMOTIONER IMUにアップロードされている事を確認します。
 3. `Processing/MagnCalibration/MagnCalibration.pde`を開きます。
+    0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。
     1. 地磁気センサのキャリブレーションを行います。
         * このキャリブレーションの目標は最も大きな球体を描く事です。回転させるときにIMUを向けている方角によって大きさが変わるので注意してください。詳しくは [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial)を参照してください。
     3. 十分な数の点が描画された事を確認したら、Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
+    4. 上手く行かなかった場合は'r'キーでリセットできます。
 4. `Processing/AcceCalibration/AcceCalibration.pde`を開きます。
+    0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。
     1. 加速度センサのキャリブレーションをします。
     2. 純粋な重力をサンプリングするために、IMUを非常にゆっくりと全ての方向に回転させます。このキャリブレーションの目標はXYZ全ての軸で純粋な重力の最小値と最大値を取得する事です。
     3. Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
+    4. 上手く行かなかった場合は'r'キーでリセットできます。
 5. `Processing/GyroCalibration/GyroCalibration.pde`を開きます。
+    0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。
     1. ジャイロセンサのキャリブレーションを行います。
     2. MUを固いテーブルの上などに寝かせて、絶対に動かない様にします。
     3. もし動かしてしまった時は`r`キーでいつでもリセットできます。
@@ -223,6 +260,9 @@
 
 1. XBee Wi-Fi Explorer USBを作成します。
     * XBee Wi-Fiは起動時に大量の電力を消費します。その為モデムのリセットを防ぐ為に470uFのコンデンサを[sparkfun XBee Explorer USB](https://www.sparkfun.com/products/8687)のVCCとGNDピンの間に接続する必要があります。
+
+    ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/xbee_explorer.png)
+
 2. 最新版のX-CTUをDigi Internationalのwebサイトの`Support > Diagnostics``Utilities and MIBs > X-CTU(from list) > Select this product > XCTU ver x.x.x.x installer`からダウンロードします。
 3. 先ほど作成したXBee Wi-FiエクスプローラをWindowsに接続します。ドライバが自動的にインストールされます。
 4. X-CTUを起動します。
@@ -233,14 +273,14 @@
 9. 必要であればIPアドレスを変更します。(Default is 192.168.20.5).
 10. `Write`ボタンをクリックします。
     * もし失敗したらcom portとbaudrateをPC settingsタブから確認します。
-    * 一度書き込み終わったら、次からはbaudrateから115200を選択する必要があります。
+    * MOTIONER IMUのデフォルトのbaudrateは115200のため、一度書き込み終をした後はbaudrateから115200を選択する必要があります。
 
 [トップに戻る](#index)
 
 <h2 id="wiki-Prepare-cables">ケーブルを作成する</h2>
 [パーツリスト](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list)にケーブルの本数と長さが記載されています。
 
-書き行程を計18本分繰り返します。
+下記行程を計18本分繰り返します。
 
 1. 適切な長さにケーブルを切断します。
 2. ケーブルの先端の被服をワイヤーストリッパーなどで剥きます。

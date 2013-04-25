@@ -68,24 +68,25 @@
     ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle0.png)
 5. We will only use the file `MOTIONERNode-tcream.dxf`. Open it with Adobe Illustrator or another application to print on your [cutting machine](http://silhouettejapan.jp/).
     
-6. Cut paper with the cutting machine. ->Ask Naomi
+6. Cut paper with the cutting machine.
+<!-- write detail -->
     
 <h2 id="wiki-Build">Build</h2>
     
 1. Paint solder paste on the PCB boards.
-  1. Place some boards of the same thickness around the PCB to fix it in place.
-  2. Tape the surrounding boards in place.->details
+  1. Place four pcb boards which is the same thickness for IMU around the PCB and fix it in place tightly.
+  2. Tape the surrounding boards in place.
   3. Make sure all the silver paint can be seen through the holes in the stencil.
-  4. Keep a squeegee nearby and apply solder slowly, applying as much as possible with each pass.->detals
+  4. Keep a squeegee nearby and apply solder slowly, applying as much as possible with each pass.
   5. Remove unused solder paste with the squeegee, oriented vertically.
-      * Don't apply too much pressure with the squeegee because it can remove almost all the solder paste and soldering will fail.->detals
-2. Place all the parts precisely on their pins.->detals 
-    * Place all capacitors, resistors, LEDs, resonators, crystals and ICs.
+      * Don't apply too much pressure with the squeegee because it can remove almost all the solder paste and soldering will fail.
+2. Place all the parts precisely on their pins.
+    * Place all capacitors, resistors, LEDs, resonators, crystals and ICs with referring Eagle PCB file.
     * It's good to place smaller parts first. For example, 0.1uF capacitors.
     * Don't forget that LEDs and ICs have a direction that they must face.
     * After putting parts on the pattern, press them softly to fix them in place.
     * If chips or ICs have moved out of place, pick them up and put them back again.
-    * When you put ICs on the PCB, make sure to adjust the position to line up with the pins. 
+    * When you put ICs on the PCB, make sure to adjust the position to line up with the pins. Especially, MPU6050 and HMC5883L should place center of the pattern.
     
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/separate0.JPG)
     
@@ -145,6 +146,8 @@
     5. Select correct serial port from Tools > Board. 
     6. Open File > Examples > Arduino ISP.
     7. Upload Arduino ISP from File > Upload.
+    * Note: If you have another series of Arduino, please refer [this page](http://arduino.cc/en/Tutorial/ArduinoISP).
+
 2. Burn bootloader.
     1. Connect MOTIONERIMU 2x3pins socket to your Arduino ISP.
         * Brown cable in the above image is top left side on MOTIONERIMU.
@@ -163,7 +166,7 @@
 5. Upload sketch on your MOTIONERIMU from File > Upload.
 6. When finished to upload, second LED on your MOTIONERIMU start blinking.
 7. Try to open Arduino Serial Monitor and set baudrate as 57600. Then you can see some texts like a "-- MOTIONERIMU LED and serial debug --".
-8. Now your MOTIONERIMU is working as Arduino compatible board.
+8. Now your MOTIONERIMU is working as Arduino compatible board. If you couldn't upload the sketch or the led wasn't blinking, make sure there are no solder bridge on IMU board and directions for ICs are correct.
 
 ### Second test (Controller Area Network)
 
@@ -183,7 +186,38 @@
 1. Open Arduino/MOTIONERIMU/MOTIONERIMU.ino and upload.
 2. Send `@n` command from Arduino Serial Monitor.
 3. Write Node(Joint) ID into your IMU. Send a letter from `a` to `r`. Node ID is from 0 to 17 so `a` mean 0, `b` mean 1 and `r` mean 17.
-4. Now your MOTIONERIMU is ready.
+
+The following table is correspondence of joint name, id and command.
+
+|Joint Name           |ID  |command|
+|---------------------|----|-------|
+|HIPS                 |0   |@na    |
+|ABDOMEN              |1   |@nb    |
+|CHEST                |2   |@nc    |
+|NECK                 |3   |@nd    |
+|HEAD                 |4   |@ne    |
+|LEFT_HIP             |5   |@nf    |
+|LEFT_KNEE            |6   |@ng    |
+|LEFT_ANKLE           |7   |@nh    |
+|LEFT_TOE             |8   |@ni    |
+|RIGHT_HIP            |9   |@nj    |
+|RIGHT_KNEE           |10  |@nk    |
+|RIGHT_ANKLE          |11  |@nl    |
+|RIGHT_TOE            |12  |@nm    |
+|LEFT_COLLAR          |13  |@nn    |
+|LEFT_SHOULDER        |14  |@no    |
+|LEFT_ELBOW           |15  |@np    |
+|LEFT_WRIST           |16  |@nq    |
+|LEFT_HAND            |17  |@nr    |
+|RIGHT_COLLAR         |18  |@ns    |
+|RIGHT_SHOULDER       |19  |@nt    |
+|RIGHT_ELBOW          |20  |@nu    |
+|RIGHT_WRIST          |21  |@nv    |
+|RIGHT_HAND           |22  |@nw    |
+
+Now your MOTIONERIMU is ready.
+
+Using IMUVisualization.pde processing sketch and IMUDebug.ino Arduino sketch, you can see visual which how IMU is working. For this visualization, you need to set `SERIAL_PORT_NUM` in the processing sketch to correct one.
 
 [Back to top](#index)
 
@@ -191,16 +225,21 @@
 
 1. Connect your MOTIONERIMU to your Mac/PC.
 2. Make sure to upload Arduino/IMUDebug/IMUDebug.ino sketch on your MOTIONERIMU.
-3. Open Processing/MagnCalibration/MagnCalibration.pde ->detail
+3. Open Processing/MagnCalibration/MagnCalibration.pde
+    0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
     1. Run sketch.
     2. Rotate IMU 
         * Our goal is to make the biggest sphere. This sketch is based on [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial). See link also.
     3. If you got enough points, press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
-4. Open Processing/AcceCalibration/AcceCalibration.pde ->detail
+    4. You can reset calibration to press 'r' key anytime.
+4. Open Processing/AcceCalibration/AcceCalibration.pde
+    0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
     1. Run sketch.
     2. Rotate IMU gently for each direction. Because we need to measure pure gravity for a accelerometer. Our goal is get minimum and maximum gravity for each axis. X axis is direction for 6 pin connectors, Y axis direction for 4 pin connectors and Z axis. If you think you shake IMU, press 'r' key to clear current data. Also refer the following screen shots for good and bad data.
     3. Press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
-5. Open Processing/GyroCalibration/GyroCalibration.pde ->detail
+    4. You can reset calibration to press 'r' key anytime.
+5. Open Processing/GyroCalibration/GyroCalibration.pde
+    0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
     1. Run sketch.
     2. Lay IMU on your desk and keep absolutely it come to rest.
     3. Press 'r' key to get stable data.
@@ -219,22 +258,25 @@
 <h2 id="wiki-Setup-XBee-Wi-Fi">Setup XBee Wi-Fi</h2>
 
 \* Windows only
-\* If you are Mac user, you can setup your XBee Wi-Fi using Serial terminal software(e.g. [CoolTerm.app](http://freeware.the-meiers.org/)).->details
+\* If you are Mac user, you can setup your XBee Wi-Fi using Serial terminal software(e.g. [CoolTerm.app](http://freeware.the-meiers.org/)).
 
 1. Make XBee Wi-Fi Explorer USB
     * XBee Wi-Fi spend many power on start up. So normal usb bus can't supply these powers. We should add up to 470uF capacitor between VCC and GND pins for [sparkfun XBee Explorer USB](https://www.sparkfun.com/products/8687)
+
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/xbee_explorer.png)
+
+
 2. Download latest X-CTU from Digi International web site. Support > Diagnostics, Utilities and MIBs > X-CTU(from list) > Select this product > XCTU ver x.x.x.x installer.
 3. Connect our XBee Wi-Fi Explorer USB into Windows. Then FTDI USB serial driver will automatically install.
 4. After installed driver, launch X-CTU.
-5. Make sure select correct com port in PC Settings tab. We can see our usb serial com port number with DeviceManager.->detail
+5. Make sure select correct com port in PC Settings tab. We can see our usb serial com port number with DeviceManager.
 6. Set baudrate to 9600 and Press Test/Query.
 7. If modem connection success, then select ModemConfiguration tab.
 8. Press Read button and open MOTIONERXBeeWiFi.profile
 9. If you need, set your own modem IP address(Default is 192.168.20.5).
 10. Press Write button.
     * If failure, check com port and baudrate in PC settings tab.
-    * After write settings once, we should set baudrate to 115200.
-
+    * After write settings once, we should set baudrate to 115200 because MOTIONER IMU default baudrate is it.
 [Back to top](#index)
 
 <h2 id="wiki-Prepare-cables">Prepare cables</h2>

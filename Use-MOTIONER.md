@@ -80,6 +80,8 @@
 
 2.Launch MOTIONER application.
 
+- Download from [here](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads_jp).
+
 3.If you have been finished setup correctly, after 8~10 seconds, one Skeleton is available in 3D viewer into MOTIONER application. If not, make sure your Wi-Fi settings, XBee Wi-Fi settings and whether mbed program was uploaded correctly.
 
 4.Click the skeleton into app, then stand **upright** and **face north** and press `CALIBRATE` button at right side in MOTIONER app(Probably this needs 2 people). **If your pose was wrong or you didn't face north, we cann't get good result as motion capture.**
@@ -249,7 +251,7 @@ Actual OSC message from MOTIONER is like the following.
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui6.png)
 
 1. Select a skeleton's joint.
-2. Type bone length.
+2. Mesure joint length of a actor and type bone length. The unit is centimeter.
 - `DISABLE JOINT`: Stop capture motion for selected joint.
 
 ###Global position settings###
