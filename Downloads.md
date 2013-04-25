@@ -18,6 +18,7 @@ For more details, please see [Make IMU and Controller](https://github.com/YCAMIn
 * [Schematics(pdf)](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_v051_schematics_PDF.zip)
 * [Eagle files](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_v051_Eagle.zip) (To make or order your own PCBs)
 * [Solder stencil mask](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_v051_IMU_solder_stencil.zip) (To make MOTIONER IMU)
+* [drawing of MOTIONER base](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-Base.pdf) (To make MOTIONER case)
 
 ### Full source code package
 
