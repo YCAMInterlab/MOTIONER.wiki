@@ -1,8 +1,9 @@
 |[概要](./Overview_jp)|[システム](System_jp)|[基板作成](./Make-MOTIONER-IMU-and-Controller_jp)|[ストラップ作成](./Make-case-and-strap_jp)|[装着](./wear-MOTIONER_jp)|[使用](./Use-MOTIONER_jp)|[購入リスト](./Parts-list_jp)|[ダウンロード](./Downloads_jp)|[RAMDanceToolkit](http://interlab.ycam.jp/)|
 |---------|---------|---------|---------|---------|---------|---------|---------|---------|YCAMInterlab/MOTIONER/wiki/Downloads_jp)|[RAMDanceToolkit - YCAM InterLab](http://interlab.ycam.jp/)|
-
-
-#バキュームフォームでの MOTIONER ケースの作り方
+#バキュームフォームでのMOTIONER ケースの作り方(#Make-casetop)
+#MOTIONERストラップの作り方(#Make-straptop)
+-
+<h2 id="wiki-Make-casetop">#バキュームフォームでのMOTIONERケースの作り方</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/top.jpg">
 <h3 id="wiki-index">目次</h3>
 
@@ -103,3 +104,19 @@
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-03.jpg">
 
 [Back to top](#index)
+-
+<h2 id="wiki-Make-straptop">#MOTIONERストラップの作り方</h2>
+straptop-jpg
+<h3 id="wiki-index">目次</h3>
+
+* [0,用意するもの](#Make-sprepare)
+* [1,テープカット。](#Make-tapecut)
+* [2,縫う。](#Make-sew)
+* [3,全体図](#Make-overallview)
+
+<h2 id="wiki-Make-sprepare">0,用意するもの</h2>
+<h2 id="wiki-Make-tapecut">1,テープカット。</h2>
+<h2 id="wiki-Make-sew">2,縫う。</h2>
+<h2 id="wiki-Make-overallview">3,全体図</h2>
+
+
