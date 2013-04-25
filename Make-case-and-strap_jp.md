@@ -239,13 +239,14 @@
 マジックテープ（フック）の角を切って丸みを作ります。<br/>
 <img src="https://lh4.googleusercontent.com/-RXLVU72G_NU/UXkgFXo11QI/AAAAAAAALVs/2Rq10_saZ2s/w336-h197/%25E7%25B8%25AB%25E3%2581%2584%25E6%2596%25B9.png"><br/>
 <img src="https://lh6.googleusercontent.com/-AFPnsDaGrlQ/UXkqEJ3PjGI/AAAAAAAALWw/h4B5BZeXxlQ/w526-h241/velcro1.jpg"><br/>
-・胸のパーツはVサインの角度くらいで重ねて縫います。<br/>
+4,胸のパーツはVサインの角度くらいで重ねて縫います。<br/>
 <img src="https://lh5.googleusercontent.com/-3lz285xkn7Y/UXlEpL0_esI/AAAAAAAALYg/YqFDB17-IA0/w400-h205/%25E3%2583%25B4%25E3%2582%25A4%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%25B3.jpg"><br/>
-・太もも、胸、腰の片方のフックをループの端に重なるように縫いつけます。<br/>
-・完成したストラップに名前を書いておくと、取り付ける際に便利です。<br/>
+5,太もも、胸、腰の片方のフックをループの端に重なるように縫いつけます。<br/>
+6,完成したストラップに名前を書いておくと、取り付ける際に便利です。<br/>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 <h2 id="wiki-Make-overallview">3,全体図</h2>
+注）IMUの名前は、動きを取得する身体の部位の名前であるため、ストラップをつける実際の部位の名前とは異なります。<br/>
 <img src="https://lh4.googleusercontent.com/-qVcOBzzJYOc/UXk8CYRBIoI/AAAAAAAALXw/sL_tF_fZNG0/w640-h139/moshoner-%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%258403%25E8%25A1%25A8.jpg"><br/>
 <img src="https://lh4.googleusercontent.com/-xfTOdP8XLAw/UXlDtDoW6aI/AAAAAAAALYI/ASJxFaJYaE4/w1029-h1048/moshoner-%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%258403.jpg"><br/>
 
