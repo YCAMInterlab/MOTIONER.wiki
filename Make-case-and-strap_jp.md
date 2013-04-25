@@ -119,11 +119,114 @@ straptop-jpg
 * [3,全体図](#Make-overallview)
 
 <h2 id="wiki-Make-sprepare">0,用意するもの</h2>
+<table border="0">
+<tr>
+<td>ストレッチマジックテープ（ループ）25mm</td>
+<td>10m</td>
+</tr>
+<tr>
+<td>ストレッチマジックテープ（ループ）50mm</td>
+<td>10m</td>
+</tr>
+<tr>
+<td>マジックテープ（フック）25mm</td>
+<td>10m</td>
+</tr>
+<tr>
+<td>縫い針かミシン</td>
+<td>1</td>
+</tr>
+<tr>
+<td>糸</td>
+<td></td>
+</tr>
+<tr>
+<td>ロウソク</td>
+<td>1</td>
+</tr>
+</table>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
+
 <h2 id="wiki-Make-tapecut">1,テープカット。</h2>
+ストレッチマジックテープ（ループ）25mmのカット数
+<table border>
+<tr>
+<td>90cm</td>
+<td>1</td>
+</tr>
+<tr>
+<td>80</td>
+<td>1</td>
+</tr>
+<tr>
+<td>45cm</td>
+<td>2</td>
+</tr>
+<tr>
+<td>32cm</td>
+<td>2</td>
+</tr>
+<tr>
+<td>30cm</td>
+<td>4</td>
+</tr>
+<tr>
+<td>29</td>
+<td>4</td>
+</tr>
+<tr>
+<td>24cm</td>
+<td>2</td>
+</tr>
+<tr>
+<td>21cm</td>
+<td>2</td>
+</tr>
+<tr>
+<td>17cm</td>
+<td>4</td>
+</tr>
+</table>
+
+ストレッチマジックテープ（ループ）50mmのカット数
+<table border>
+<tr>
+<td>105</td>
+<td>1</td>
+</tr>
+<tr>
+<td>90</td>
+<td>1</td>
+</tr>
+<tr>
+<td>80cm</td>
+<td>1</td>
+</tr>
+<tr>
+<td>60cm</td>
+<td>2</td>
+</tr>
+</table>
+
+マジックテープ（フック）25mm
+<table border>
+<tr>
+<td>5cm</td>
+<td>8</td>
+</tr>
+<tr>
+<td>3cm</td>
+<td>44</td>
+</tr>
+<tr>
+<td>12cm</td>
+<td>6</td>
+</tr>
+</table>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
+
 <h2 id="wiki-Make-sew">2,縫う。</h2>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
