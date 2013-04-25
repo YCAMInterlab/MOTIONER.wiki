@@ -4,4 +4,6 @@
 
 # Wear
 
-MOTIONER can be worn on top of or under clothing.
+Coming soon!
+
+<!-- MOTIONER can be worn on top of or under clothing. -->
