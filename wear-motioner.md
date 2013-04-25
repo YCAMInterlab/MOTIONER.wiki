@@ -4,7 +4,6 @@
 <h3>MOTIONER ストラップとりつけ方<h3/>
 <h3>How to wear MOTIONER straps<h3/>
 
-<img src="https://lh4.googleusercontent.com/-an31RsujtDs/UXlu7_o3sTI/AAAAAAAALYw/mwoUaS3SXmo/w438-h732/%25E7%259D%2580%25E6%2596%25B9.jpg"><br/>
 <img src="https://lh6.googleusercontent.com/-iue9dH29jvo/UXlvNFGeKWI/AAAAAAAALZI/Q4rrp5bpDW4/w603-h419/a-3.tif" width="400">
 <img src="https://lh5.googleusercontent.com/-hzOuVeG7ccE/UXlvGcZxUeI/AAAAAAAALY8/cUDImXqRSOU/w427-h375/a-4.tif" width="400"><br/>
 頭、ウェスト、腕、足のストラップは、IMUのストラップ通し穴からストラップの両端を通し、身体に巻き付けてずれない長さに調整します。
@@ -36,11 +35,12 @@ The loops that are sewed onto the hooks of breast, hip and thigh straps are used
 IMUのケーブルが長すぎる場合は、ストラップの下を通して長さ調節をすると便利です。
 If the cable for IMUs are too long, it's useful to tuck the extra cables under the straps.
 
+<img src="https://lh4.googleusercontent.com/-an31RsujtDs/UXlu7_o3sTI/AAAAAAAALYw/mwoUaS3SXmo/w438-h732/%25E7%259D%2580%25E6%2596%25B9.jpg"><br/>
 <img src="https://lh3.googleusercontent.com/-9dHFM4ipq14/UTF8ldxNaXI/AAAAAAAAJ9M/YekL2I7hD40/w488-h732/_MG_7740.JPG" width="400">
 <img src="https://lh6.googleusercontent.com/-vU7uEnqTgRA/UTF-idAEL7I/AAAAAAAALU0/UmrIobsh42c/w488-h732/_MG_7756.JPG" width="400"><br/>
 
 <img src="https://lh6.googleusercontent.com/-krE1rO5Z1-E/UTF8l2-IVpI/AAAAAAAAJ9Q/QQ6uU-H4Lz8/w488-h732/_MG_7742.JPG" width="400">
 <img src="https://lh5.googleusercontent.com/-8dpY5COsvMY/UTF9Is18JoI/AAAAAAAALUk/BTO1d1aOkps/w488-h732/_MG_7745.JPG" width="400"><br/>
 
-<img src="https://lh3.googleusercontent.com/-8QeFmM-PbBU/UTF9L7gtunI/AAAAAAAALUs/o2PCq-zk6qM/w488-h732/_MG_7750.JPG" width="400"><br/>
-<img src="https://lh5.googleusercontent.com/-h0T5b3d8Pds/UTF9LzrnQzI/AAAAAAAAJ94/ncaRjMIVz5M/w488-h732/_MG_7752.JPG" width="400">
+<img src="https://lh3.googleusercontent.com/-8QeFmM-PbBU/UTF9L7gtunI/AAAAAAAALUs/o2PCq-zk6qM/w488-h732/_MG_7750.JPG" width="400">
+<img src="https://lh5.googleusercontent.com/-h0T5b3d8Pds/UTF9LzrnQzI/AAAAAAAAJ94/ncaRjMIVz5M/w488-h732/_MG_7752.JPG" width="400"><br/>
