@@ -6,7 +6,7 @@
 * [How to make the strap for MOTIONER.](#Make-straptop)
 
 
-<h2 id="wiki-Make-casetop">How to make the of MOTIONER IMU by Vacuum forming</h2>
+<h2 id="wiki-Make-casetop">How to make the case of MOTIONER IMU by Vacuum forming</h2>
 
 * [0, Things to prepare](#Make-prepare)
 * [1, Make the vacuum form box.](#Make-box)
