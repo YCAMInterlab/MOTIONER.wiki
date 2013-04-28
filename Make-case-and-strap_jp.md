@@ -237,7 +237,7 @@
 
 3,マジックテープのフックとループを5mmずつ重ねて縫います。 （ミシンを使うと早く縫えます）。<br/>
 マジックテープ（フック）の角を切って丸みを作ります。<br/>
-<img src="https://lh4.googleusercontent.com/-RXLVU72G_NU/UXkgFXo11QI/AAAAAAAALVs/2Rq10_saZ2s/w336-h197/%25E7%25B8%25AB%25E3%2581%2584%25E6%2596%25B9.png"><br/>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/sewing.png"><br/>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro1.jpg"><br/>
 4,胸のパーツはVサインの角度くらいで重ねて縫います。<br/>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/Vsign.jpg"><br/>
