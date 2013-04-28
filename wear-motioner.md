@@ -26,7 +26,7 @@ The loops that are sewed onto the hooks of breast, hip and thigh straps are used
 <img src=""><br/>
 If the cable for IMUs are too long, it's useful to tuck the extra cables under the straps.
 
-<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-6.jpg"><br/>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-6.jpg" width="400"><br/>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-8.jpg" width="400">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-7.jpg" width="400"><br/>
 
