@@ -27,7 +27,7 @@ HipのIMUストラップには、他にControllerとバッテリーを取り付�
 IMUのケーブルが長すぎる場合は、ストラップの下を通して長さ調節をすると便利です。
 If the cable for IMUs are too long, it's useful to tuck the extra cables under the straps.
 
-<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-6.jpg"><br/>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-6.jpg" width="400"><br/>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-8.jpg" width="400">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-7.jpg" width="400"><br/>
 
