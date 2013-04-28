@@ -4,14 +4,14 @@
 
 <h3 id="wiki-index">目次</h3>
 
-* [バキュームフォームでのMOTIONERケースの作り方](#Make-casetop)
+* [バキュームフォームでのMOTIONERケースの作り方](#Make-casetop)
 * [MOTIONERストラップの作り方。](#Make-straptop)
 
 -
-<h2 id="wiki-Make-casetop">バキュームフォームでのMOTIONERケースの作り方</h2>
+<h2 id="wiki-Make-casetop">バキュームフォームでのMOTIONERケースの作り方</h2>
 
 * [0,用意するもの](#Make-prepare)
-* [1,バキュームボックスを作る。](#Make-box)
+* [1,バキュームボックスを作る。](#Make-box)
 * [2,フレームを作る。](#Make-frame)
 * [3,真空成形](#Make-vacuum)
 * [4,切り抜き](#Make-cut)
@@ -29,9 +29,9 @@
 <td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-03.jpg"></td>
 </tr>
 <tr>
-<td>タッパウェアー</td>
+<td>タッパウェアー</td>
 <td>餅網</td>
-<td>両面テープ</td>
+<td>両面テープ</td>
 </tr>
 <tr>
 <td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-04.jpg"></td>
@@ -49,8 +49,8 @@
 <td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-09.jpg"></td>
 </tr>
 <tr>
-<td>クリップ</td>
-<td>ウレタンテープ</td>
+<td>クリップ</td>
+<td>ウレタンテープ</td>
 <td>木材 x2</td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 
 [Back to make the case top](#Make-casetop) | [Back to top](#index)
 
-<h2 id="wiki-Make-box">1,バキュームボックスを作る。</h2>
+<h2 id="wiki-Make-box">1,バキュームボックスを作る。</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-01.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-02.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-03.jpg">
@@ -104,7 +104,9 @@
 [Back to make the case top](#Make-casetop) | [Back to top](#index)
 
 <h2 id="wiki-Make-assembly">5,組立</h2>
-<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-01.jpg">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-01.jpg"><br />
+<a href = "https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-Base.pdf">Download PDF for drawing of MOTIONER base</a><br />
+
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-02.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-03.jpg">
 
