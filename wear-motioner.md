@@ -30,8 +30,8 @@ If the cable for IMUs are too long, it's useful to tuck the extra cables under t
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-8.jpg" width="400">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-7.jpg" width="400"><br/>
 
-<img src="https://lh6.googleusercontent.com/-krE1rO5Z1-E/UTF8l2-IVpI/AAAAAAAAJ9Q/QQ6uU-H4Lz8/w488-h732/_MG_7742.JPG" width="400">
-<img src="https://lh5.googleusercontent.com/-8dpY5COsvMY/UTF9Is18JoI/AAAAAAAALUk/BTO1d1aOkps/w488-h732/_MG_7745.JPG" width="400"><br/>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-9.jpg" width="400">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-10.jpg" width="400"><br/>
 
-<img src="https://lh3.googleusercontent.com/-8QeFmM-PbBU/UTF9L7gtunI/AAAAAAAALUs/o2PCq-zk6qM/w488-h732/_MG_7750.JPG" width="400">
-<img src="https://lh5.googleusercontent.com/-h0T5b3d8Pds/UTF9LzrnQzI/AAAAAAAAJ94/ncaRjMIVz5M/w488-h732/_MG_7752.JPG" width="400"><br/>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-11.jpg" width="400">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-12.jpg" width="400"><br/>
