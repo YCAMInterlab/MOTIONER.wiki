@@ -7,8 +7,8 @@
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-2.jpg" width="400"><br/>
 Fasten the straps for neck, arms, legs through the holes of IMUs to secure. 
 
-<img src="https://lh4.googleusercontent.com/-BakfHtW_4jM/UXlvGTEduxI/AAAAAAAALZA/N99Wg_1lDZc/w405-h626/a-5.tif" width="400">
-<img src="https://lh3.googleusercontent.com/-UJI09VRqt8M/UXl5vhLStJI/AAAAAAAALZc/zF-oYr7JzLA/w765-h725/%25E8%2583%25B8.jpg" width="400"><br/>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-3.jpg" width="400">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-4.jpg" width="400"><br/>
 We use 2 Velcro straps for the chest area, i.e. chest Velcro strap and v-shaped strap. First wear the chest strap, and secure it. At front, position the v-shaped strap with the pointed edge direct towards the ground and centered it to the chest follow by securing to the chest strap using Velcro attached. Keep the other 2 strap ends over the shoulder. 
 
 At the back, position the IMUs over the shoulder blades, using the holes in IMUs, secure the end of the v-shaped, strap and upper arm joint strap by looping through the holes and Velcro it. The final position of both IMUs should be kept parallel and leveled 
