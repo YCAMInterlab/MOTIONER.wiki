@@ -5,7 +5,7 @@
 <h3 id="wiki-index">目次</h3>
 
 * [バキュームフォームでのMOTIONERケースの作り方](#Make-casetop)
-* [MOTIONERストラップの作り方。](#Make-straptop)
+* [MOTIONERストラップの作り方](#Make-straptop)
 
 -
 <h2 id="wiki-Make-casetop">バキュームフォームでのMOTIONERケースの作り方</h2>
