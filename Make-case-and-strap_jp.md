@@ -230,7 +230,7 @@
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
-<h2 id="wiki-Make-sew">2,縫う。</h2>
+<h2 id="wiki-Make-sew">2,縫う</h2>
 1,各パーツの長さに合わせてマジックテープ（フック／ループ）を切ります。<br/>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro2.jpg"><br/>
 
@@ -248,9 +248,8 @@
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 <h2 id="wiki-Make-overallview">3,全体図</h2>
-注）IMUの名前は、動きを取得する身体の部位の名前であるため、ストラップをつける実際の部位の名前とは異なります。<br/>
-<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03chart.jpg"><br/>
-<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03.jpg"><br/>
+注）IMUの名前は、動きを取得する身体の部位の名前であるため、ストラップをつける実際の部位の名前とは異なります。<br /><br />
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03chart.jpg"><br />
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03.jpg"><br />
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
-
