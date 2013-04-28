@@ -18,7 +18,7 @@ Use the extra hooks to fix the IMUs for “chest”, “abdomen” and “hip”
 
 Attach the controller and batteries on lower-back strap as well.
 
-<img src="https://lh5.googleusercontent.com/-7xSyYqxRkVM/UXl5v8K3YyI/AAAAAAAALZg/-SW9ho6n0vU/w765-h596/%25E8%2585%25B0.jpg" width="400"><br/>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-5.jpg" width="400"><br/>
 In order to keep the lower-back strap in position, attach the joint (show in diagram) to the straps 
 
 The loops that are sewed onto the hooks of breast, hip and thigh straps are used to secure the excess part of the hooks.
@@ -26,9 +26,9 @@ The loops that are sewed onto the hooks of breast, hip and thigh straps are used
 <img src=""><br/>
 If the cable for IMUs are too long, it's useful to tuck the extra cables under the straps.
 
-<img src="https://lh4.googleusercontent.com/-an31RsujtDs/UXlu7_o3sTI/AAAAAAAALYw/mwoUaS3SXmo/w438-h732/%25E7%259D%2580%25E6%2596%25B9.jpg"><br/>
-<img src="https://lh3.googleusercontent.com/-9dHFM4ipq14/UTF8ldxNaXI/AAAAAAAAJ9M/YekL2I7hD40/w488-h732/_MG_7740.JPG" width="400">
-<img src="https://lh6.googleusercontent.com/-vU7uEnqTgRA/UTF-idAEL7I/AAAAAAAALU0/UmrIobsh42c/w488-h732/_MG_7756.JPG" width="400"><br/>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-6.jpg"><br/>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-8.jpg" width="400">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-7.jpg" width="400"><br/>
 
 <img src="https://lh6.googleusercontent.com/-krE1rO5Z1-E/UTF8l2-IVpI/AAAAAAAAJ9Q/QQ6uU-H4Lz8/w488-h732/_MG_7742.JPG" width="400">
 <img src="https://lh5.googleusercontent.com/-8dpY5COsvMY/UTF9Is18JoI/AAAAAAAALUk/BTO1d1aOkps/w488-h732/_MG_7745.JPG" width="400"><br/>
