@@ -14,7 +14,7 @@ We use 2 Velcro straps for the chest area, i.e. chest Velcro strap and v-shaped 
 At the back, position the IMUs over the shoulder blades, using the holes in IMUs, secure the end of the v-shaped, strap and upper arm joint strap by looping through the holes and Velcro it. The final position of both IMUs should be kept parallel and leveled 
 to each others around the shoulder blades. 
 
-Use the extra hooks to fix the IMUs for “chest”, “abdomen” and “hip” on the back, waist and lower back position. Loop the extra hook through the IMU's hole like the following picture and align the three IMUs in vertical straight line.  
+Use the extra hooks to fix the IMUs for “chest”, “abdomen” and “hip” on the back, waist and lower back position. Loop the extra hook through the IMU's hole like the following picture.  
 
 Attach the controller and batteries on lower-back strap as well.
 
