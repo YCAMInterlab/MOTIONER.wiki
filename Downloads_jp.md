@@ -20,6 +20,8 @@
 * [Schematics(pdf)](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_v051_schematics_PDF.zip)
 * [Eagle files](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_v051_Eagle.zip) (PCB基板注文用)
 * [Solder stencil mask](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_v051_IMU_solder_stencil.zip) (MOTIONER IMUの作成用)
+* [drawing of MOTIONER base](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-Base.pdf) (MOTIONERケースのベース図面)
+
 
 ### フルソースコードパッケージ
 
