@@ -228,10 +228,10 @@ Velcro (hook) 25mm
 
 <h2 id="wiki-Make-sew">2,Sew</h2>
 1,Trim the Velcro (hook and loop) down to the size that fit the each part.<br/>
-<img src="://github.com/YCAMInterlab/MOTIONER/wiki/res/velcro2.jpg"><br/>
+<img src="://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro2.jpg"><br/>
 
 2,Burnt the edge of the cut Velcro and prevent those from getting loose.<br/>
-<img src="://github.com/YCAMInterlab/MOTIONER/wiki/res/velcro3.jpg"><br/>
+<img src="://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro3.jpg"><br/>
 
 3,Position the edge of the hook (around 5mm) to the edge of the loop (around 5mm) and sew them. *Using sewing machine will be faster.  <br/>
 <img src="https://lh4.googleusercontent.com/-RXLVU72G_NU/UXkgFXo11QI/AAAAAAAALVs/2Rq10_saZ2s/w336-h197/%25E7%25B8%25AB%25E3%2581%2584%25E6%2596%25B9.png"><br/>
