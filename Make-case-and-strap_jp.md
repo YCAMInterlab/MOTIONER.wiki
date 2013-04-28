@@ -11,8 +11,8 @@
 <h2 id="wiki-Make-casetop">バキュームフォームでのMOTIONERケースの作り方</h2>
 
 * [0,用意するもの](#Make-prepare)
-* [1,バキュームボックスを作る。](#Make-box)
-* [2,フレームを作る。](#Make-frame)
+* [1,バキュームボックスを作る](#Make-box)
+* [2,フレームを作る](#Make-frame)
 * [3,真空成形](#Make-vacuum)
 * [4,切り抜き](#Make-cut)
 * [5,組立](#Make-assembly)
@@ -67,7 +67,7 @@
 
 [Back to make the case top](#Make-casetop) | [Back to top](#index)
 
-<h2 id="wiki-Make-box">1,バキュームボックスを作る。</h2>
+<h2 id="wiki-Make-box">1,バキュームボックスを作る</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-01.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-02.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-03.jpg">
@@ -117,8 +117,8 @@
 <h3 id="wiki-index">目次</h3>
 
 * [0,用意するもの](#Make-sprepare)
-* [1,テープカット。](#Make-tapecut)
-* [2,縫う。](#Make-sew)
+* [1,テープカット](#Make-tapecut)
+* [2,縫う](#Make-sew)
 * [3,全体図](#Make-overallview)
 
 <h2 id="wiki-Make-sprepare">0,用意するもの</h2>
@@ -151,7 +151,7 @@
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
-<h2 id="wiki-Make-tapecut">1,テープカット。</h2>
+<h2 id="wiki-Make-tapecut">1,テープカット</h2>
 ストレッチマジックテープ（ループ）25mmのカット数
 <table border>
 <tr>
