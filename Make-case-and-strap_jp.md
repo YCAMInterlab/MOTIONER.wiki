@@ -247,8 +247,8 @@
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 <h2 id="wiki-Make-overallview">3,全体図</h2>
 注）IMUの名前は、動きを取得する身体の部位の名前であるため、ストラップをつける実際の部位の名前とは異なります。<br/>
-<img src="https://lh4.googleusercontent.com/-qVcOBzzJYOc/UXk8CYRBIoI/AAAAAAAALXw/sL_tF_fZNG0/w640-h139/moshoner-%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%258403%25E8%25A1%25A8.jpg"><br/>
-<img src="https://lh4.googleusercontent.com/-xfTOdP8XLAw/UXlDtDoW6aI/AAAAAAAALYI/ASJxFaJYaE4/w1029-h1048/moshoner-%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%258403.jpg"><br/>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03chart.jpg"><br/>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03.jpg"><br/>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
