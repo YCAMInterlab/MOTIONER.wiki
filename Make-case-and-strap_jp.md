@@ -105,7 +105,7 @@
 
 <h2 id="wiki-Make-assembly">5,組立</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-01.jpg"><br />
-<a href = "https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-Base.pdf">Download PDF for drawing of MOTIONER base</a><br />
+<a href = "https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-Base.pdf">MOTIONERケースのベース用図面をダウンロード</a><br />
 
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-02.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-03.jpg">
