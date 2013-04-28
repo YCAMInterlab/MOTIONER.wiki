@@ -230,10 +230,10 @@
 
 <h2 id="wiki-Make-sew">2,縫う。</h2>
 1,各パーツの長さに合わせてマジックテープ（フック／ループ）を切ります。<br/>
-<img src="https://lh3.googleusercontent.com/-vPReTngk1rQ/UXkmuCq567I/AAAAAAAALWU/ZaWNU01IChE/w635-h250/velcro2.jpg"><br/>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro2.jpg"><br/>
 
 2,ストレッチマジックテープの切り口をろうそくの火であぶると、ほつれにくくなります。<br/>
-<img src="https://lh6.googleusercontent.com/-ZzXRa887JFs/UXkmuPJtJdI/AAAAAAAALWQ/eTR3Z05ggJE/w339-h403/velcro3.jpg"><br/>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro3.jpg"><br/>
 
 3,マジックテープのフックとループを5mmずつ重ねて縫います。 （ミシンを使うと早く縫えます）。<br/>
 マジックテープ（フック）の角を切って丸みを作ります。<br/>
