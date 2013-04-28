@@ -3,8 +3,8 @@
 
 <h3>How to wear MOTIONER straps<h3/>
 
-<img src="https://lh6.googleusercontent.com/-iue9dH29jvo/UXlvNFGeKWI/AAAAAAAALZI/Q4rrp5bpDW4/w603-h419/a-3.tif" width="400">
-<img src="https://lh5.googleusercontent.com/-hzOuVeG7ccE/UXlvGcZxUeI/AAAAAAAALY8/cUDImXqRSOU/w427-h375/a-4.tif" width="400"><br/>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-1.jpg" width="400">
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-2.jpg" width="400"><br/>
 Fasten the straps for neck, arms, legs through the holes of IMUs to secure. 
 
 <img src="https://lh4.googleusercontent.com/-BakfHtW_4jM/UXlvGTEduxI/AAAAAAAALZA/N99Wg_1lDZc/w405-h626/a-5.tif" width="400">
