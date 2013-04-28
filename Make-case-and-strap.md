@@ -228,16 +228,16 @@ Velcro (hook) 25mm
 
 <h2 id="wiki-Make-sew">2,Sew</h2>
 1,Trim the Velcro (hook and loop) down to the size that fit the each part.<br/>
-<img src="://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro2.jpg"><br/>
+<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro2.jpg"><br/>
 
 2,Burnt the edge of the cut Velcro and prevent those from getting loose.<br/>
-<img src="://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro3.jpg"><br/>
+<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro3.jpg"><br/>
 
 3,Position the edge of the hook (around 5mm) to the edge of the loop (around 5mm) and sew them. *Using sewing machine will be faster.  <br/>
-<img src="https://lh4.googleusercontent.com/-RXLVU72G_NU/UXkgFXo11QI/AAAAAAAALVs/2Rq10_saZ2s/w336-h197/%25E7%25B8%25AB%25E3%2581%2584%25E6%2596%25B9.png"><br/>
-<img src="https://lh6.googleusercontent.com/-AFPnsDaGrlQ/UXkqEJ3PjGI/AAAAAAAALWw/h4B5BZeXxlQ/w526-h241/velcro1.jpg"><br/>
+<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/sewing.png"><br/>
+<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro1.jpg"><br/>
 4,Sew the Velcro for the chest part into a v-shape<br/>
-<img src="https://lh5.googleusercontent.com/-3lz285xkn7Y/UXlEpL0_esI/AAAAAAAALYg/YqFDB17-IA0/w400-h205/%25E3%2583%25B4%25E3%2582%25A4%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%25B3.jpg"><br/>
+<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/Vsign.jpg"><br/>
 5,The hooks for the thigh, chest and waist should be sewed in the edge of each loop.<br/>
 6,It is a good tip to write down the name of the body parts that the straps is going to be placed. <br/>
 
@@ -246,8 +246,8 @@ Velcro (hook) 25mm
 Note)
 Names of IMUs are different from names of body parts where the straps are attached.<br/>
 
-<img src="https://lh4.googleusercontent.com/-qVcOBzzJYOc/UXk8CYRBIoI/AAAAAAAALXw/sL_tF_fZNG0/w640-h139/moshoner-%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%258403%25E8%25A1%25A8.jpg"><br/>
-<img src="https://lh4.googleusercontent.com/-xfTOdP8XLAw/UXlDtDoW6aI/AAAAAAAALYI/ASJxFaJYaE4/w1029-h1048/moshoner-%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%258403.jpg"><br/>
+<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03chart.jpg"><br/>
+<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03.jpg"><br/>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
