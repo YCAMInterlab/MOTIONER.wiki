@@ -4,10 +4,10 @@
 # MOTIONER
 # 概要
 
-<h2 id="Top">ローコスト、オープンソース慣性式モーションキャプチャシステム</h2>
+<h2 id="Top">ローコスト、オープンソース慣性式モーションキャプチャーシステム</h2>
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/MOTIONER.jpg)
 
-MOTIONERは山口情報芸術センター(YCAM)で行われた共同研究開発プロジェクト、RAM(Reactor for Awareness in Motion)の一環として制作されたローコストの慣性式モーションキャプチャシステムです。MOTIONERを使用する事で、身体の動きをキャプチャ／記録／再生し、そのデータをOSC(Open Sound Control)メッセージで他のアプリケーションに送信する事ができます。送信されるデータはopenFrameworksをベースとして開発されたRAM Dance Toolkitや、OSCをサポートする多くのクリエイティブコーディング環境で使用する事が可能です。MOTIONERは安藤洋子(The Forsythe Company)をはじめとするダンサーとのコラボレーションの中で開発されました。その結果、MOTIONERは軽量で、使用者のストレスが少なく、レイテンシーの少ないシステムになりました。また、慣性式システムの特徴として、衣類の内外を問わず使用する事ができます。
+MOTIONERは山口情報芸術センター(YCAM)で行われた共同研究開発プロジェクト、RAM(Reactor for Awareness in Motion)の一環として制作されたローコストの慣性式モーションキャプチャーシステムです。MOTIONERを使用する事で、身体の動きをキャプチャー／記録／再生し、そのデータをOSC(Open Sound Control)メッセージで他のアプリケーションに送信する事ができます。送信されるデータはopenFrameworksをベースとして開発されたRAM Dance Toolkitや、OSCをサポートする多くのクリエイティブコーディング環境で使用する事が可能です。MOTIONERは安藤洋子(The Forsythe Company)をはじめとするダンサーとのコラボレーションの中で開発されました。その結果、MOTIONERは軽量で、使用者のストレスが少なく、レイテンシーの少ないシステムになりました。また、慣性式システムの特徴として、衣類の内外を問わず使用する事ができます。
 
 
 <h2 id="Licenses">ライセンス</h2>
