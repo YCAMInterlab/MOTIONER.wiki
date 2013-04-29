@@ -3,17 +3,17 @@
 
 <h3 id="wiki-index">Contents</h3>
 * [How to make the of MOTIONER IMU by Vacuum forming](#Make-casetop)
-* [How to make the strap for MOTIONER.](#Make-straptop)
+* [How to make the strap for MOTIONER](#Make-straptop)
 
 
 <h2 id="wiki-Make-casetop">How to make the case of MOTIONER IMU by Vacuum forming</h2>
 
 * [0, Things to prepare](#Make-prepare)
-* [1, Make the vacuum form box.](#Make-box)
-* [2, Make the vacuum forming frame.](#Make-frame)
-* [3, Vacuum forming.](#Make-vacuum)
-* [4, Cut out the PVC.](#Make-cut)
-* [5, Assembly.](#Make-assembly)
+* [1, Make the vacuum forming box](#Make-box)
+* [2, Make the vacuum forming frame](#Make-frame)
+* [3, Vacuum forming](#Make-vacuum)
+* [4, Cut out the PVC](#Make-cut)
+* [5, Assembly](#Make-assembly)
 
 <a href = "https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/HowToMakeMotionerIMUCase-VF.pdf">PDF Download</a>
 
@@ -65,7 +65,7 @@
 
 [Back to top](#index)
 
-<h2 id="wiki-Make-box">1, Make the vacuum form box</h2>
+<h2 id="wiki-Make-box">1, Make the vacuum forming box</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-01.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-02.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-03.jpg">
@@ -113,7 +113,7 @@
 <h2 id="wiki-Make-straptop">How to make the strap for MOTIONER. </h2>
 
 * [0,Things to prepare](#Make-sprepare)
-* [1,Cut the tape.](#Make-tapecut)
+* [1,Cut the tape](#Make-tapecut)
 * [2,Sew](#Make-sew)
 * [3,General view](#Make-overallview)
 
