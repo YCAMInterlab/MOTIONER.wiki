@@ -7,7 +7,7 @@
 <h2 id="Top">ローコスト、オープンソース慣性式モーションキャプチャーシステム</h2>
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/MOTIONER.jpg)
 
-MOTIONERは山口情報芸術センター(YCAM)で行われた共同研究開発プロジェクト、RAM(Reactor for Awareness in Motion)の一環として制作されたローコストの慣性式モーションキャプチャーシステムです。MOTIONERを使用する事で、身体の動きをキャプチャー／記録／再生し、そのデータをOSC(Open Sound Control)メッセージで他のアプリケーションに送信する事ができます。送信されるデータはopenFrameworksをベースとして開発されたRAM Dance Toolkitや、OSCをサポートする多くのクリエイティブコーディング環境で使用する事が可能です。MOTIONERは安藤洋子(The Forsythe Company)をはじめとするダンサーとのコラボレーションの中で開発されました。その結果、MOTIONERは軽量で、使用者のストレスが少なく、レイテンシーの少ないシステムになりました。また、慣性式システムの特徴として、衣類の内外を問わず使用する事ができます。
+MOTIONERは山口情報芸術センター(YCAM)で行われた共同研究開発プロジェクト、Reactor for Awareness in Motion(RAM)の一環として制作されたローコストの慣性式モーションキャプチャーシステムです。MOTIONERを使用する事で、身体の動きをキャプチャー／記録／再生し、そのデータをOSC(Open Sound Control)メッセージで他のアプリケーションに送信する事ができます。送信されるデータはopenFrameworksをベースとして開発されたRAM Dance Toolkitや、OSCをサポートする多くのクリエイティブコーディング環境で使用する事が可能です。MOTIONERは安藤洋子(ザ・フォーサイス・カンパニー)をはじめとするダンサーとのコラボレーションの中で開発されました。その結果、MOTIONERは軽量で、使用者のストレスが少なく、レイテンシーの少ないシステムになりました。また、慣性式システムの特徴として、衣類の内外を問わず使用する事ができます。
 
 
 <h2 id="Licenses">ライセンス</h2>
@@ -40,4 +40,3 @@ MOTIONER Arduino sketch and mbed code by YCAM InterLab and Yoshito Onishi are li
 Copyright 2012-2013 YCAMInterLab and Yoshito Onishi
 
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">MOTIONER pcb board, vacuum case and strap</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://interlab.ycam.jp/ram" property="cc:attributionName" rel="cc:attributionURL">YCAM InterLab, Yoshito Onishi</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.<br />Based on a work at <a xmlns:dct="http://purl.org/dc/terms/" href="http://github.com/YCAMInterlab/MOTIONER" rel="dct:source">http://github.com/YCAMInterlab/MOTIONER</a>.
-
