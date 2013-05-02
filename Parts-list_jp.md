@@ -7,7 +7,7 @@
 ### MOTIONER IMU  
 全身をキャプチャするためには計18個のIMUが必要です。
 
-|パーツ                |値/型番                       |パッケージ   |個数　    　 |Eagleファイル内でのインデックス |注文先  |追記   |
+|パーツ                |値/型番                       |パッケージ   |個数　    　 |Eagleファイル内でのインデックス |注文先  |備考   |
 |---------------------|-----------------------------|-----------|------------|-------------------|--------------|--------|
 |マイクロコントローラ      |ATMega328P                   |AU         |18          |U1                 |[Digi-Key(JP)](http://www.digikey.jp/scripts/dksearch/dksus.dll?vendor=0&keywords=atmega328p+au)|[Digi-Key(US) ](http://www.digikey.com/product-search/en?x=-1043&y=-71&lang=en&site=us&KeyWords=atmega328p+au)|
 |６軸ジャイロ+加速度 |MPU6050                      |-          |18          |U4                 |[InvenSense(JP)　デバイス購入](http://www.invensense.com/jp/mems/gyro/sixaxis.html)|[InvenSense(EN) buy device](http://www.invensense.com/mems/gyro/mpu6050.html)|
@@ -37,7 +37,7 @@
 ### MOTIONER Controller  
 各IMUで取得したデータを取りまとめWi-Fi経由でコンピュータに送信する為に、1台のControllerが必要です。
 
-|パーツ                  |値/種類                      |パッケージ   |個数 　   |Eagleファイル上でのインデックス |注文先 |追記      |
+|パーツ                  |値/種類                      |パッケージ   |個数 　   |Eagleファイル上でのインデックス |注文先 |備考      |
 |-----------------------|----------------------------|-----------|----------|-------------------|-------------|-----------|
 |CANトランシーバ        |MCP2551                     |SOIC       |3         |IC1,3,6            |[Digi-Key(JP)](http://www.digikey.jp/product-search/ja?x=-1118&y=-76&lang=ja&site=jp&KeyWords=mcp2551+soic)|[Digi-Key(US) ](http://www.digikey.com/scripts/dksearch/dksus.dll?vendor=0&keywords=mcp2551+soic)|
 |CANコントローラ        |MCP2515                     |SOIC       |1         |IC7                |[Digi-Key(JP)](http://www.digikey.jp/scripts/dksearch/dksus.dll?vendor=0&keywords=MCP2515+soic)|[Digi-Key(US) ](http://www.digikey.com/product-search/en?x=-1119&y=-71&lang=en&site=us&KeyWords=MCP2515+soic)|
@@ -76,7 +76,7 @@ Battery charger 4xAA     |2      |[SparkFun](https://www.sparkfun.com/products/1
 
 ### ケーブル
 * AWG	: 28 (例:[SUMITOMO ELECTRIC UL STYLE 1430LF, CSA TYPE REW(XLPVC)](http://www.sei.co.jp/ewp/J/products/detail/pdf/1_10.pdf))
-* Sectional area of conductor : 0.05mm<sup>2</sup> - 0.22mm<sup>2</sup> (to use with the following connector contact)
+* 導体断面積 : 0.05mm<sup>2</sup> - 0.22mm<sup>2</sup> (使用するコネクタコンタクトにあわせてあります)
 * 芯数 	: 4
 * 本数　	: 18
 * 長さ	: 各関節間の長さに合わせて適切な長さの物を用意します。一般的にはそれぞれの関節によって、100mmから1200mmの長さです。
