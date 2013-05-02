@@ -110,7 +110,7 @@
 
 [Back to top](#index)
 
-<h2 id="wiki-Make-straptop">How to make the strap for MOTIONER. </h2>
+<h2 id="wiki-Make-straptop">How to make the strap for MOTIONER</h2>
 
 * [0,Things to prepare](#Make-sprepare)
 * [1,Lengths of the Velcros](#Make-tapecut)
@@ -147,7 +147,7 @@
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
-<h2 id="wiki-Make-tapecut">1,Lengths of the Velcros.</h2>
+<h2 id="wiki-Make-tapecut">1,Lengths of the Velcros</h2>
 Note: lengths of the Velcros depend on the size of the body, please use this list just as a reference.
 * Elastic Velcro (loop) 25mm
 <table border>
@@ -243,7 +243,7 @@ Note: lengths of the Velcros depend on the size of the body, please use this lis
 6,It is a good tip to write down the name of the body parts that the straps is going to be placed. <br/>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
-<h2 id="wiki-Make-overallview">3,General view.</h2>
+<h2 id="wiki-Make-overallview">3,General view</h2>
 Note)
 Names of IMUs are different from names of body parts where the straps are attached.<br/>
 
