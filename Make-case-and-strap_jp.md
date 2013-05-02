@@ -124,15 +124,15 @@
 <h2 id="wiki-Make-sprepare">0,用意するもの</h2>
 <table border="0">
 <tr>
-<td>ストレッチマジックテープ（ループ）25mm</td>
+<td>ストレッチマジックテープ（ループ）幅25mm</td>
 <td>10m</td>
 </tr>
 <tr>
-<td>ストレッチマジックテープ（ループ）50mm</td>
+<td>ストレッチマジックテープ（ループ）幅50mm</td>
 <td>10m</td>
 </tr>
 <tr>
-<td>マジックテープ（フック）25mm</td>
+<td>マジックテープ（フック）幅25mm</td>
 <td>10m</td>
 </tr>
 <tr>
@@ -152,7 +152,7 @@
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
 <h2 id="wiki-Make-tapecut">1,テープカット</h2>
-ストレッチマジックテープ（ループ）25mmのカット数
+ストレッチマジックテープ（ループ）幅25mmのカット数
 <table border>
 <tr>
 <td>90cm</td>
@@ -192,7 +192,7 @@
 </tr>
 </table>
 
-ストレッチマジックテープ（ループ）50mmのカット数
+ストレッチマジックテープ（ループ）幅50mmのカット数
 <table border>
 <tr>
 <td>105cm</td>
@@ -212,7 +212,7 @@
 </tr>
 </table>
 
-マジックテープ（フック）25mmのカット数
+マジックテープ（フック）幅25mmのカット数
 <table border>
 <tr>
 <td>12cm</td>
