@@ -149,7 +149,7 @@
 
 <h2 id="wiki-Make-tapecut">1,Lengths of the Velcros.</h2>
 Note: lengths of the Velcros depend on the size of the body, please use this list just as a reference.
-Elastic Velcro (loop) 25mm
+* Elastic Velcro (loop) 25mm
 <table border>
 <tr>
 <td>90cm</td>
@@ -189,7 +189,7 @@ Elastic Velcro (loop) 25mm
 </tr>
 </table>
 
-Elastic Velcro (loop) 50mm
+* Elastic Velcro (loop) 50mm
 <table border>
 <tr>
 <td>105cm</td>
@@ -209,7 +209,7 @@ Elastic Velcro (loop) 50mm
 </tr>
 </table>
 
-Velcro (hook) 25mm
+* Velcro (hook) 25mm
 <table border>
 <tr>
 <td>12cm</td>
