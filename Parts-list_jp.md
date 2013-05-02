@@ -90,8 +90,8 @@ Battery charger 4xAA     |2      |[SparkFun](https://www.sparkfun.com/products/1
 
 * 土台
 更木ねじボルト M4, 1cm  x 72  
-ナット M4 x 72
-プレキシグラス(アクリルボード)  
+ナット M4 x 72<br />
+プレキシグラス(アクリルボード)
 
 * 真空成形
 プラスチックシート 300 x 450mm x 0.5mm x 3, [ACRYSUNDAY PG-1 S 0.5:PET](http://www.acrysunday.co.jp/products/pla_bord/06.html#1), [Yahoo shopping](http://store.shopping.yahoo.co.jp/diy-tool/a51-0418.html) 
