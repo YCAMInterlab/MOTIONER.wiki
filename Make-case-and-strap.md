@@ -115,7 +115,7 @@
 * [0,Things to prepare](#Make-sprepare)
 * [1,Lengths of the Velcros](#Make-tapecut)
 * [2,Sew](#Make-sew)
-* [3,General view](#Make-overallview)
+* [3,Overall view](#Make-overallview)
 
 <h2 id="wiki-Make-sprepare">0,Things to prepare</h2>
 <table border="0">
@@ -243,7 +243,7 @@ Note: lengths of the Velcros depend on the size of the body, please use this lis
 6,It is a good tip to write down the name of the body parts that the straps is going to be placed. <br/>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
-<h2 id="wiki-Make-overallview">3,General view</h2>
+<h2 id="wiki-Make-overallview">3,Overall view</h2>
 Note)
 Names of IMUs are different from names of body parts where the straps are attached.<br/>
 
