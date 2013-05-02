@@ -117,7 +117,7 @@
 <h3 id="wiki-index">目次</h3>
 
 * [0,用意するもの](#Make-sprepare)
-* [1,テープカット](#Make-tapecut)
+* [1,マジックテープをカットする](#Make-tapecut)
 * [2,縫う](#Make-sew)
 * [3,全体図](#Make-overallview)
 
@@ -151,7 +151,8 @@
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
-<h2 id="wiki-Make-tapecut">1,テープカット</h2>
+<h2 id="wiki-Make-tapecut">1,必要なマジックテープの長さ</h2>
+*必要なマジックテープの長さは装着する方の体の大きさによって異なります。ここには参考となる長さを掲載します。
 ストレッチマジックテープ（ループ）幅25mmのカット数
 <table border>
 <tr>
