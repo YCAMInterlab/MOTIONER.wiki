@@ -113,7 +113,7 @@
 <h2 id="wiki-Make-straptop">How to make the strap for MOTIONER</h2>
 
 * [0,Things to prepare](#Make-sprepare)
-* [1,Lengths of the Velcros](#Make-tapecut)
+* [1,Velcro measurements](#Make-tapecut)
 * [2,Sew](#Make-sew)
 * [3,Overall view](#Make-overallview)
 
@@ -147,8 +147,8 @@
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
-<h2 id="wiki-Make-tapecut">1,Lengths of the Velcros</h2>
-Note: lengths of the Velcros depend on the size of the body, please use this list just as a reference.
+<h2 id="wiki-Make-tapecut">1,Velcro measurements</h2>
+Note: lengths of the Velcros depend on the size of the body, please use this list as a reference.
 * Elastic Velcro (loop) 25mm
 <table border>
 <tr>
