@@ -113,7 +113,7 @@
 <h2 id="wiki-Make-straptop">How to make the strap for MOTIONER. </h2>
 
 * [0,Things to prepare](#Make-sprepare)
-* [1,Cut the tape](#Make-tapecut)
+* [1,Lengths of the Velcros](#Make-tapecut)
 * [2,Sew](#Make-sew)
 * [3,General view](#Make-overallview)
 
@@ -147,7 +147,8 @@
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
-<h2 id="wiki-Make-tapecut">1,Cut the tape.</h2>
+<h2 id="wiki-Make-tapecut">1,Lengths of the Velcros.</h2>
+Note: lengths of the Velcros depend on the size of the body, please use this list just as a reference.
 Elastic Velcro (loop) 25mm
 <table border>
 <tr>
@@ -250,4 +251,3 @@ Names of IMUs are different from names of body parts where the straps are attach
 <img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03.jpg"><br/>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
-
