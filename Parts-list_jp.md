@@ -97,8 +97,8 @@ Battery charger 4xAA     |2      |[SparkFun](https://www.sparkfun.com/products/1
 プラスチックシート 300 x 450mm x 0.5mm x 3, [ACRYSUNDAY PG-1 S 0.5:PET](http://www.acrysunday.co.jp/products/pla_bord/06.html#1), [Yahoo shopping](http://store.shopping.yahoo.co.jp/diy-tool/a51-0418.html) 
 
 下記リンクも参考にしてください。
-* [Wikipedia](http://en.wikipedia.org/wiki/Vacuum_forming)
-* [Google](https://www.google.co.jp/search?q=vacuum+forming+plastic) 
+* [Vacuum forming at Wikipedia](http://en.wikipedia.org/wiki/Vacuum_forming)
+* [Vacuum forming at Google](https://www.google.co.jp/search?q=vacuum+forming+plastic) 
 
 
 ### ストラップ
