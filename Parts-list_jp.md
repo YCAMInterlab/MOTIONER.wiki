@@ -94,7 +94,7 @@ Battery charger 4xAA     |2      |[SparkFun](https://www.sparkfun.com/products/1
 
 ナット M4 x 72
 
-プレックスグラス(アクリルボード)  
+プレキシグラス(アクリルボード)  
 
 * 真空成形
 
