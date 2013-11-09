@@ -196,10 +196,6 @@ Note: lengths of the Velcros depend on the size of the body, please use this lis
 <td>1</td>
 </tr>
 <tr>
-<td>90cm</td>
-<td>1</td>
-</tr>
-<tr>
 <td>80cm</td>
 <td>1</td>
 </tr>
@@ -221,7 +217,7 @@ Note: lengths of the Velcros depend on the size of the body, please use this lis
 </tr>
 <tr>
 <td>3cm</td>
-<td>44</td>
+<td>45</td>
 </tr>
 </table>
 
