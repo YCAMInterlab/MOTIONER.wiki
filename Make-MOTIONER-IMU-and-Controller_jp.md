@@ -176,7 +176,7 @@
 
 1. `Arduino/IMUDebug/IMUDebug.ino`スケッチをIMUにアップロードします。
 2. Arduinoソフトウェアのシリアルモニターを開きます。
-3. シリアルモニターに表示されるログの末行に"setup finished!"と表示されていれば各センサーが正しく動作しています。
+3. シリアルモニターに表示されるログの末行に"calibration loaded from default values"と表示されていれば各センサーが正しく動作しています。
 4. キャリブレーションセクションに移ってください。
 
 ### MOTIONERIMUファームウェアをアップロードします。
@@ -193,25 +193,20 @@
 |ABDOMEN              |1   |@nb    |
 |CHEST                |2   |@nc    |
 |NECK                 |3   |@nd    |
-|HEAD                 |4   |@ne    |
-|LEFT_HIP             |5   |@nf    |
-|LEFT_KNEE            |6   |@ng    |
-|LEFT_ANKLE           |7   |@nh    |
-|LEFT_TOE             |8   |@ni    |
-|RIGHT_HIP            |9   |@nj    |
-|RIGHT_KNEE           |10  |@nk    |
-|RIGHT_ANKLE          |11  |@nl    |
-|RIGHT_TOE            |12  |@nm    |
-|LEFT_COLLAR          |13  |@nn    |
-|LEFT_SHOULDER        |14  |@no    |
-|LEFT_ELBOW           |15  |@np    |
-|LEFT_WRIST           |16  |@nq    |
-|LEFT_HAND            |17  |@nr    |
-|RIGHT_COLLAR         |18  |@ns    |
-|RIGHT_SHOULDER       |19  |@nt    |
-|RIGHT_ELBOW          |20  |@nu    |
-|RIGHT_WRIST          |21  |@nv    |
-|RIGHT_HAND           |22  |@nw    |
+|LEFT_HIP             |4   |@ne    |
+|LEFT_KNEE            |5   |@nf    |
+|LEFT_ANKLE           |6   |@ng    |
+|RIGHT_HIP            |7   |@nh    |
+|RIGHT_KNEE           |8   |@ni    |
+|RIGHT_ANKLE          |9   |@nj    |
+|LEFT_COLLAR          |10  |@nk    |
+|LEFT_SHOULDER        |11  |@nl    |
+|LEFT_ELBOW           |12  |@nm    |
+|LEFT_WRIST           |13  |@nn    |
+|RIGHT_COLLAR         |14  |@no    |
+|RIGHT_SHOULDER       |15  |@np    |
+|RIGHT_ELBOW          |16  |@nq    |
+|RIGHT_WRIST          |17  |@nr    |
 
 これでMOTIONER IMUを使う準備ができました。
 
