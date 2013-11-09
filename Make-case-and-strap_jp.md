@@ -200,10 +200,6 @@
 <td>1</td>
 </tr>
 <tr>
-<td>90cm</td>
-<td>1</td>
-</tr>
-<tr>
 <td>80cm</td>
 <td>1</td>
 </tr>
@@ -225,7 +221,7 @@
 </tr>
 <tr>
 <td>3cm</td>
-<td>44</td>
+<td>45</td>
 </tr>
 </table>
 
