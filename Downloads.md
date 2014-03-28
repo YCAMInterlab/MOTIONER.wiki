@@ -25,6 +25,7 @@ For more details, please see [Make IMU and Controller](https://github.com/YCAMIn
 [Download](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_full_source_package.zip)
 
 
+<h2 id="Licenses">Licenses</h2>
 
 ### Software
 MOTIONER software by YCAM InterLab and Yoshito Onishi is licensed under the 
