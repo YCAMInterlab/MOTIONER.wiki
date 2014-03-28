@@ -34,3 +34,6 @@ If the cable for IMUs are too long, it's useful to tuck the extra cables under t
 
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-11.jpg" width="400">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/wear2-12.jpg" width="400"><br/>
+
+--
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">This Document</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://interlab.ycam.jp/projects/ram" property="cc:attributionName" rel="cc:attributionURL">YCAM InterLab, Yoshito Onishi</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
