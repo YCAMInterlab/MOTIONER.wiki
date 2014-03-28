@@ -13,6 +13,7 @@ MOTIONERは山口情報芸術センター(YCAM)で行われた共同研究開発
 <h2 id="Licenses">ライセンス</h2>
 
 ### ソフトウェア
+
 MOTIONER software by YCAM InterLab and Yoshito Onishi is licensed under the 
 [Apache License, Version2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 
@@ -31,12 +32,9 @@ MOTIONER software by YCAM InterLab and Yoshito Onishi is licensed under the
     limitations under the License.
 
 ### Arduino、Processing スケッチとmbedソースコード
-Copyright 2012-2013 YCAMInterLab and Yoshito Onishi
 
 MOTIONER Arduino sketch and mbed code by YCAM InterLab and Yoshito Onishi are licensed under the 
 [GNU GPL(General Public License) v3.0](http://www.gnu.org/licenses/gpl.html)
 
 ### ハードウェア
-Copyright 2012-2013 YCAMInterLab and Yoshito Onishi
-
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">MOTIONER pcb board, vacuum case and strap</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://interlab.ycam.jp/ram" property="cc:attributionName" rel="cc:attributionURL">YCAM InterLab, Yoshito Onishi</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.<br />Based on a work at <a xmlns:dct="http://purl.org/dc/terms/" href="http://github.com/YCAMInterlab/MOTIONER" rel="dct:source">http://github.com/YCAMInterlab/MOTIONER</a>.
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">MOTIONER pcb board, vacuum case and strap</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://interlab.ycam.jp/projects/ram" property="cc:attributionName" rel="cc:attributionURL">YCAM InterLab, Yoshito Onishi</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
