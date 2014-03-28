@@ -33,7 +33,7 @@ MOTIONER software by YCAM InterLab and Yoshito Onishi is licensed under the
 Copyright 2012-2013 YCAMInterLab and Yoshito Onishi
 
 MOTIONER Arduino sketch and mbed code by YCAM InterLab and Yoshito Onishi are licensed under the 
-[GNU GPL(General Public License) v3.0](http://www.gnu.org/licenses/gpl.html)
+[GNU GPL(General Public License) v3.0](http://www.gnu.org/licenses/gpl.html).
 
 ### Hardware
 
