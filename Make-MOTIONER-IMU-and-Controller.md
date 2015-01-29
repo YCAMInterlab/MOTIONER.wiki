@@ -229,28 +229,47 @@ Using IMUVisualization.pde processing sketch and IMUDebug.ino Arduino sketch, yo
 
 <h2 id="wiki-Calibrate">Calibrate</h2>
 
-1. Connect your MOTIONERIMU to your Mac/PC.
-2. Make sure to upload Arduino/IMUDebug/IMUDebug.ino sketch on your MOTIONERIMU.
-3. Open Processing/MagnCalibration/MagnCalibration.pde
-    0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
-    1. Run sketch.
-    2. Rotate IMU 
-        * Our goal is to make the biggest sphere. This sketch is based on [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial). See link also.
-    3. If you got enough points, press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
-    4. You can reset calibration to press 'r' key anytime.
-4. Open Processing/AcceCalibration/AcceCalibration.pde
-    0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
-    1. Run sketch.
-    2. Rotate IMU gently for each direction. Because we need to measure pure gravity for a accelerometer. Our goal is get minimum and maximum gravity for each axis. X axis is direction for 6 pin connectors, Y axis direction for 4 pin connectors and Z axis. If you think you shake IMU, press 'r' key to clear current data. Also refer the following screen shots for good and bad data.
-    3. Press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
-    4. You can reset calibration to press 'r' key anytime.
-5. Open Processing/GyroCalibration/GyroCalibration.pde
-    0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
-    1. Run sketch.
-    2. Lay IMU on your desk and keep absolutely it come to rest.
-    3. Press 'r' key to get stable data.
-    4. Wait about 10 seconds.
-    5. Press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
+1. Create the base for the calibration
+    1. First create the base
+        1. Prepare the [360 degree rotation stepper motor](http://akizukidenshi.com/catalog/g/gM-01969/), [Grip](http://www.askul.co.jp/p/8484484/), and MDF(3mm thick)
+        2. Make a hole in the MDF as shown below
+		![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+        3. Stick the MDF and the clip together
+		![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+        4. Secure the MOTIONER IMU to the base
+    2. Next prepare the Arduino
+        1. Prepare the Arduino Uno, [Button Switch](http://akizukidenshi.com/catalog/g/gP-02561/), Jumper Wire, [12kΩ Resistor](http://akizukidenshi.com/catalog/g/gR-25123/) and [Breadboard](http://akizukidenshi.com/catalog/g/gP-05294/)
+        2. Connect the servo motor and Arduino Uno to the breadboard as shown below
+               ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+        3. Open the MOTIONER/Arduino/calibration folder and open calibrationServo.ino
+        4. Connect the Arduino Uno to the computer.
+        5. Choose Tools > Board > "Arduino Uno".
+        6. Select the correct serial port from Tools > Board.
+        7. Select File > Upload to upload the sketch
+        ※ If you decide to not create the base, you can perform the calibration by rotating the MOTIONER by hand
+2. Do the calibration
+    1. Connect your MOTIONERIMU to your Mac/PC.
+    2. Make sure to upload Arduino/IMUDebug/IMUDebug.ino sketch on your MOTIONERIMU.
+    3. Open Processing/MagnCalibration/MagnCalibration.pde
+        0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
+        1. Run sketch.
+        2. Rotate IMU 
+            * Our goal is to make the biggest sphere. This sketch is based on [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial). See link also.
+        3. If you got enough points, press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
+        4. You can reset calibration to press 'r' key anytime.
+    4. Open Processing/AcceCalibration/AcceCalibration.pde
+        0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
+        1. Run sketch.
+        2. Rotate IMU gently for each direction. Because we need to measure pure gravity for a accelerometer. Our goal is get minimum and maximum gravity for each axis. X axis is direction for 6 pin connectors, Y axis direction for 4 pin connectors and Z axis. If you think you shake IMU, press 'r' key to clear current data. Also refer the following screen shots for good and bad data.
+        3. Press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
+        4. You can reset calibration to press 'r' key anytime.
+    5. Open Processing/GyroCalibration/GyroCalibration.pde
+        0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
+        1. Run sketch.
+        2. Lay IMU on your desk and keep absolutely it come to rest.
+        3. Press 'r' key to get stable data.
+        4. Wait about 10 seconds.
+        5. Press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
 
 [Back to top](#index)
 
