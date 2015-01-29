@@ -183,7 +183,7 @@
 
 1. Upload Arduino/CANDebug/CANDebug.ino on your MOTIONERIMU.
 2. Open Serial Monitor in Arduino software.
-3. If you can see some text like a "0x55 0xAA 0x00 0xFF...", Controller Area Network(CAN) is working fine.
+3. If you can see some text like a "0x55 0xAA 0x00 0xFF...", Controller Area Network(CAN) is working fine. If you see some text like "0x00 0x00..", the Controller Area Network(CAN) isn't working properly. In this situation, please try creating the Arduino ISP again. Also, double check your electronic connections in case there is a solder bridge or short circuit with the IC.
 
 ### Third test (IMU)
 
