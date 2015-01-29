@@ -159,7 +159,7 @@
         5. 作成したArduino ISPのシリアルポートを`Tools > Board`から選択します。
         6. メニューから`File > Examples > Arduino ISP`を選択します。
         7. Arduino ISPスケッチが開かれるので、`File > Upload`を選択してスケッチをアップロードします。
-    2. ◎Arduino Unoを使って作成する場合
+    2. Arduino Unoを使って作成する場合
         1. 下記イメージのとおりにジャンプワイヤーをArduino Unoに繋ぎます。
         2. 10μFのコンデンサを下記のイメージ通りに差し込みます。
 
@@ -249,6 +249,10 @@
         3. もし動かしてしまった時は`r`キーでいつでもリセットできます。
         4. 10秒ほど待ちます。
         5. Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
+    6. `Processing/GyroCalibration/IMUVisualization.pde`を開きます。
+        0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。
+        1. 画面上に現れる赤い四角形が、MOTIONER IMUの動きに合わせて動いていたら成功です。
+        2. 赤い四角形が全く動かない場合は、キャリブレーションを始めからやり直してください。
 
 [トップに戻る](#index)
 
