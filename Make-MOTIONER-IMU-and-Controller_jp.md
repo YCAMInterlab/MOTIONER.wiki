@@ -159,10 +159,17 @@
         5. 作成したArduino ISPのシリアルポートを`Tools > Board`から選択します。
         6. メニューから`File > Examples > Arduino ISP`を選択します。
         7. Arduino ISPスケッチが開かれるので、`File > Upload`を選択してスケッチをアップロードします。
-    2. Arduino Unoを使って作成する場合
+    2. ◎Arduino Unoを使って作成する場合
         1. 下記イメージのとおりにジャンプワイヤーをArduino Unoに繋ぎます。
-        2. ◯◯のコンデンサを下記のイメージ通りに差し込みます
+        2. 10μFのコンデンサを下記のイメージ通りに差し込みます。
+
+            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
         ※ シールド基盤を作成しても良いでしょう
+        3. 完成したArduino ISPをコンピュータに接続します。
+        4. メニューの`Tools > Board >`から`Arduino Uno`を選択します。
+        5. 作成したArduino ISPのシリアルポートを`Tools > Board`から選択します。
+        6. メニューから`File > Examples > Arduino ISP`を選択します。
+        7. Arduino ISPスケッチが開かれるので、`File > Upload`を選択してスケッチをアップロードします。
 
 2. ブートローダーを書き込みます。
     1. MOTIONER IMUの2x3列のピンソケットにArduino ISPのジャンプワイヤーを接続します。
@@ -188,7 +195,8 @@
 
 1. `Arduino/CANDebug/CANDebug.ino`スケッチをIMUにアップロードします。
 2. Arduinoソフトウェアのシリアルモニターを開きます。
-3. "0x55 0xAA 0x00 0xFF…"といったがログが表示されていればCAN(Controller Area Network)が正しく動作しています。"0x00 0x00…"といったログ等の場合は正しく動作していませんので、はんだブリッジやICの向き等を確認してください。
+<!--3. "0x55 0xAA 0x00 0xFF…"といったがログが表示されていればCAN(Controller Area Network)が正しく動作しています。"0x00 0x00…"といったログ等の場合は正しく動作していませんので、はんだブリッジやICの向き等を確認してください。-->
+3. "0x55 0xAA 0x00 0xFF…"といったがログが表示されていればCAN(Controller Area Network)が正しく動作しています。"0x00 0x00…"といったログ等の場合は正しく動作していません。Arduino ISPの作成から再度行ってください。また、自作の場合ははんだブリッジやICの向き等を確認してください。
 
 ### テスト3(IMUの各センサの動作確認)
 
