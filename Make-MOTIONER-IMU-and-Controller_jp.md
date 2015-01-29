@@ -205,6 +205,54 @@
 3. シリアルモニターに表示されるログの末行に"calibration loaded from default values"と表示されていれば各センサーが正しく動作しています。
 4. キャリブレーションセクションに移ってください。
 
+<h2 id="wiki-Calibrate">キャリブレーションする</h2>
+1. キャリブレーション用台座を作成する
+    1. 台座部分を作成します
+        1. [360度回転サーボモーター](http://akizukidenshi.com/catalog/g/gM-01969/)、[クリップ](http://www.askul.co.jp/p/8484484/)、MDF(3㎜厚)を用意します。
+        2. 下記イメージのように、MDFを切り出し、穴を開けて、張り合わせます。
+            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+        3. MDFとクリップを張り合わせます
+            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+        4.	MOTIONER IMUを台座に固定します。
+    2. 制御部分を作成します
+        1. Arduino Uno、[タクトスイッチ](http://akizukidenshi.com/catalog/g/gP-02561/)、ジャンプワイヤー、[12kΩ抵抗](http://akizukidenshi.com/catalog/g/gR-25123/)、[ブレッドボード](http://akizukidenshi.com/catalog/g/gP-05294/)を用意します。
+        2. 下記のイメージのとおりに、ジャンプワイヤーで、サーボモーターとArduino Unoを繋ぎます。
+            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+        3. `MOTIONER/Arduino/calibration`フォルダを開けて、`calibrationServo.ino`を開きます。
+        4. Arduino Unoをコンピュータに接続します。
+        5. メニューの`Tools > Board >`から`Arduino Uno`を選択します。
+        6. 正しいシリアルポートを`Tools > Board`から選択します。
+        7. `File > Upload`を選択してスケッチをアップロードします。
+        ※ 台座を作らずに手で回転させても、キャリブレーションを行うことはできます。
+
+2. キャリブレーションを行う
+    1. MOTIONER IMUをMacまたはWindowsに接続します。
+    2. `Arduino/IMUDebug/IMUDebug.ino`がMOTIONER IMUにアップロードされている事を確認します。
+    3. `Processing/MagnCalibration/MagnCalibration.pde`を開きます。
+        0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。
+        1. 地磁気センサのキャリブレーションを行います。
+        <!--I'll update this paragraph soon!-->
+        * このキャリブレーションの目標は最も大きな球体を描く事です。回転させるときにIMUを向けている方角によって大きさが変わるので注意してください。詳しくは [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial)を参照してください。
+        3. 十分な数の点が描画された事を確認したら、Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
+        4. 上手く行かなかった場合は'r'キーでリセットできます。
+    4. `Processing/AcceCalibration/AcceCalibration.pde`を開きます。
+        0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。
+        1. 加速度センサのキャリブレーションをします。
+        <!--I'll update this paragraph soon!-->
+        ※ 純粋な重力をサンプリングするために、IMUを非常にゆっくりと全ての方向に回転させます。このキャリブレーションの目標はXYZ全ての軸で純粋な重力の最小値と最大値を取得する事です。
+        3. Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
+        4. 上手く行かなかった場合は'r'キーでリセットできます。
+    5. `Processing/GyroCalibration/GyroCalibration.pde`を開きます。
+        0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。
+        1. ジャイロセンサのキャリブレーションを行います。
+        2. IMUを絶対に動かない様にします。
+        3. もし動かしてしまった時は`r`キーでいつでもリセットできます。
+        4. 10秒ほど待ちます。
+        5. Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
+
+[トップに戻る](#index)
+
+
 ### MOTIONERIMUファームウェアをアップロードします。
 
 1. `Open Arduino/MOTIONERIMU/MOTIONERIMU.ino`をアップロードします。
@@ -240,31 +288,31 @@
 
 [トップに戻る](#index)
 
-<h2 id="wiki-Calibrate">キャリブレーションする</h2>
-
-1. MOTIONER IMUをMacまたはWindowsに接続します。
-2. `Arduino/IMUDebug/IMUDebug.ino`がMOTIONER IMUにアップロードされている事を確認します。
-3. `Processing/MagnCalibration/MagnCalibration.pde`を開きます。
-    0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。
-    1. 地磁気センサのキャリブレーションを行います。
-        * このキャリブレーションの目標は最も大きな球体を描く事です。回転させるときにIMUを向けている方角によって大きさが変わるので注意してください。詳しくは [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial)を参照してください。
-    3. 十分な数の点が描画された事を確認したら、Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
-    4. 上手く行かなかった場合は'r'キーでリセットできます。
-4. `Processing/AcceCalibration/AcceCalibration.pde`を開きます。
-    0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。
-    1. 加速度センサのキャリブレーションをします。
-    2. 純粋な重力をサンプリングするために、IMUを非常にゆっくりと全ての方向に回転させます。このキャリブレーションの目標はXYZ全ての軸で純粋な重力の最小値と最大値を取得する事です。
-    3. Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
-    4. 上手く行かなかった場合は'r'キーでリセットできます。
-5. `Processing/GyroCalibration/GyroCalibration.pde`を開きます。
-    0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。
-    1. ジャイロセンサのキャリブレーションを行います。
-    2. MUを固いテーブルの上などに寝かせて、絶対に動かない様にします。
-    3. もし動かしてしまった時は`r`キーでいつでもリセットできます。
-    4. 10秒ほど待ちます。
-    5. Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
-
-[トップに戻る](#index)
+<!--<h2 id="wiki-Calibrate">キャリブレーションする</h2>-->
+<!---->
+<!--1. MOTIONER IMUをMacまたはWindowsに接続します。-->
+<!--2. `Arduino/IMUDebug/IMUDebug.ino`がMOTIONER IMUにアップロードされている事を確認します。-->
+<!--3. `Processing/MagnCalibration/MagnCalibration.pde`を開きます。-->
+<!--    0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。-->
+<!--    1. 地磁気センサのキャリブレーションを行います。-->
+<!--        * このキャリブレーションの目標は最も大きな球体を描く事です。回転させるときにIMUを向けている方角によって大きさが変わるので注意してください。詳しくは [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial)を参照してください。-->
+<!--    3. 十分な数の点が描画された事を確認したら、Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。-->
+<!--    4. 上手く行かなかった場合は'r'キーでリセットできます。-->
+<!--4. `Processing/AcceCalibration/AcceCalibration.pde`を開きます。-->
+<!--    0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。-->
+<!--    1. 加速度センサのキャリブレーションをします。-->
+<!--    2. 純粋な重力をサンプリングするために、IMUを非常にゆっくりと全ての方向に回転させます。このキャリブレーションの目標はXYZ全ての軸で純粋な重力の最小値と最大値を取得する事です。-->
+<!--    3. Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。-->
+<!--    4. 上手く行かなかった場合は'r'キーでリセットできます。-->
+<!--5. `Processing/GyroCalibration/GyroCalibration.pde`を開きます。-->
+<!--    0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。-->
+<!--    1. ジャイロセンサのキャリブレーションを行います。-->
+<!--    2. MUを固いテーブルの上などに寝かせて、絶対に動かない様にします。-->
+<!--    3. もし動かしてしまった時は`r`キーでいつでもリセットできます。-->
+<!--    4. 10秒ほど待ちます。-->
+<!--    5. Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。-->
+<!---->
+<!--[トップに戻る](#index)-->
 
 <h2 id="wiki-Upload-mbed-program">mbedのプログラムをアップロードする</h2>
 
