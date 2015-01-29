@@ -259,9 +259,11 @@
 
 ### MOTIONERIMUファームウェアをアップロードします。
 
-1. `Open Arduino/MOTIONERIMU/MOTIONERIMU.ino`をアップロードします。
-2. Arduinoのシリアルモニターを開き、`@n`コマンドをIMUに送信します。
-3. ノード(関節、ジョイント)IDの入力待機状態になるので`a`~`r`までのいずれかの文字を送信してノードIDを設定します。IDは`a`から数えて順番に0-17に割り振られています。
+1. Arduinoを立ち上げて、`Arduino Pro or Pro Mini (5V, 16MHz) w/ ATMega328`を`Tools > Board >`から選択します。
+2. 正しいシリアルポートを`Tools > Serial Port >`から選択します。
+3. `Open Arduino/MOTIONERIMU/MOTIONERIMU.ino`をアップロードします。
+4. Arduinoのシリアルモニターを開き、`@n`コマンドをIMUに送信します。
+5. ノード(関節、ジョイント)IDの入力待機状態になるので`a`~`r`までのいずれかの文字を送信してノードIDを設定します。IDは`a`から数えて順番に0-17に割り振られています。
 
 各関節名と関節ID、コマンドの対応は下記の通りです。
 
@@ -287,8 +289,6 @@
 |RIGHT_WRIST          |17  |@nr    |
 
 これでMOTIONER IMUを使う準備ができました。
-
-`IMUDebug.ino`スケッチをアップロードした状態で、Processing用のIMUVisualization.pdeスケッチを走らせると、実際にIMUが動作している様子をヴィジュアルで確認出来ます。その際IMUVisualization.pdeスケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定するのを忘れないでください。
 
 [トップに戻る](#index)
 
