@@ -270,6 +270,10 @@ Using IMUVisualization.pde processing sketch and IMUDebug.ino Arduino sketch, yo
         3. Press 'r' key to get stable data.
         4. Wait about 10 seconds.
         5. Press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
+    6. Open Processing/GyroCalibration/IMUVisualization.pde
+        0. Set the value for SERIAL_PORT_NUM to the correct port number 
+        1. If you see the red square move on the screen, that means the calibration is successful! This corresponds to the movement of the MONITOR IMU.
+        2. If the red square doesn't appear or move, please try the calibration steps again.
 
 [Back to top](#index)
 
