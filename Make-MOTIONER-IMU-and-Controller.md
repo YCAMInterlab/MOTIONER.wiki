@@ -131,8 +131,9 @@
 ### Prepare
 
 1. Download and install [Arduino software](http://arduino.cc/en/Main/Software). See [Getting Started with  Arduino](http://arduino.cc/en/Guide/HomePage) for more details.
-2. Download [MOTIONER Arduino sketch]().
-3. Copy folders inside of MOTIONER/Arduino/Libraries/ to under the your_Arduino_sketch_folder/Libraries/ folder.
+2. Warning: You will need to install the FTDI driver software if you are using a PC environment. If you PC is unable to recognize the port when you connect your Arduino to your PC via a USB cable, please download and install the driver from the [FTDI website](http://www.ftdichip.com/FTDrivers.htm).  
+3. Download [MOTIONER Arduino sketch]().
+4. Copy folders inside of MOTIONER/Arduino/Libraries/ to under the your_Arduino_sketch_folder/Libraries/ folder.
 
 ### Burn bootloader to ATMega328P AU
 
