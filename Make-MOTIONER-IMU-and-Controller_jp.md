@@ -130,23 +130,40 @@
 ### 準備
 
 1. [Arduinoソフトウェア](http://arduino.cc/en/Main/Software)をインストールします。 詳しくは[Getting Started with  Arduino](http://arduino.cc/en/Guide/HomePage)を参照してください。
-2. ◎◎◎お使いのPCの環境によってはFTDIドライバというソフトをインストールする必要があります。ArduinoをPCとUSBケーブルで接続した場合にPCがポートを認識できない場合は[FTDI社ウェブサイト](http://www.ftdichip.com/FTDrivers.htm)からドライバを入手してインストールしてください。
+2. ◎お使いのPCの環境によってはFTDIドライバというソフトをインストールする必要があります。ArduinoをPCとUSBケーブルで接続した場合にPCがポートを認識できない場合は[FTDI社ウェブサイト](http://www.ftdichip.com/FTDrivers.htm)からドライバを入手してインストールしてください。
 3. MOTIONER Arduinoスケッチをダウンロードします。
 4. `MOTIONER/Arduino/Libraries`フォルダをArduinoの`/Libraries`フォルダにコピーします。
 
 ### ATMega328P AUにブートローダーを書き込む
 
-1. "Arduino ISP"をArduino Duemilanoveを使って作成します。
-    1. 下記イメージのとおりにジャンプワイヤーをArduino Duemilanoveに繋ぎます。
-    2. 120Ωの抵抗を下記イメージの通りに差し込みます。
+<!--1. "Arduino ISP"をArduino Duemilanoveを使って作成します。-->
+<!--    1. 下記イメージのとおりにジャンプワイヤーをArduino Duemilanoveに繋ぎます。-->
+<!--    2. 120Ωの抵抗を下記イメージの通りに差し込みます。-->
+<!--  -->
+<!--        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)-->
+<!--    3. 完成したArduino ISPをコンピュータに接続します。-->
+<!--    4. メニューの`Tools > Board >`から`Arduino Duemilanove w/ ATMega328`を選択します。-->
+<!--    5. 作成したArduino ISPのシリアルポートを`Tools > Board`から選択します。-->
+<!--    6. メニューから`File > Examples > Arduino ISP`を選択します。-->
+<!--    7. Arduino ISPスケッチが開かれるので、`File > Upload`を選択してスケッチをアップロードします。-->
+<!--    * Duemilanove以外の種類のArduinoをお持ちの方は[こちら](http://arduino.cc/en/Tutorial/ArduinoISP)のリンクを参照してください。-->
+
+1. "Arduino ISP"を作成します。
+    1. Arduino Duemilanoveを使って作成する場合
+        1. 下記イメージのとおりにジャンプワイヤーをArduino Duemilanoveに繋ぎます。
+        2. 120Ωの抵抗を下記イメージの通りに差し込みます。
   
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
-    3. 完成したArduino ISPをコンピュータに接続します。
-    4. メニューの`Tools > Board >`から`Arduino Duemilanove w/ ATMega328`を選択します。
-    5. 作成したArduino ISPのシリアルポートを`Tools > Board`から選択します。
-    6. メニューから`File > Examples > Arduino ISP`を選択します。
-    7. Arduino ISPスケッチが開かれるので、`File > Upload`を選択してスケッチをアップロードします。
-    * Duemilanove以外の種類のArduinoをお持ちの方は[こちら](http://arduino.cc/en/Tutorial/ArduinoISP)のリンクを参照してください。
+            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+        3. 完成したArduino ISPをコンピュータに接続します。
+        4. メニューの`Tools > Board >`から`Arduino Duemilanove w/ ATMega328`を選択します。
+        5. 作成したArduino ISPのシリアルポートを`Tools > Board`から選択します。
+        6. メニューから`File > Examples > Arduino ISP`を選択します。
+        7. Arduino ISPスケッチが開かれるので、`File > Upload`を選択してスケッチをアップロードします。
+    2. Arduino Unoを使って作成する場合
+        1. 下記イメージのとおりにジャンプワイヤーをArduino Unoに繋ぎます。
+        2. ◯◯のコンデンサを下記のイメージ通りに差し込みます
+        ※ シールド基盤を作成しても良いでしょう
+
 2. ブートローダーを書き込みます。
     1. MOTIONER IMUの2x3列のピンソケットにArduino ISPのジャンプワイヤーを接続します。
         * 上記図では茶色のケーブルがIMUの左側に来る様になっています。向きに注意してください。Arduino ISPのVCCから出ているワイヤーと、IMUのVCCを対応させる様に接続します。Eagleの配線図も参照してください。正しく接続されると、基板左下のMCP2551の隣のLEDが点灯します。
