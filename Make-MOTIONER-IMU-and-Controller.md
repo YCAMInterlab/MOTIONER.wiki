@@ -138,26 +138,26 @@
 ### Burn bootloader to ATMega328P AU
 
 1. Making an "Arduino ISP"
-	1. If you are using the Arduino Duemilanove, please follow the steps below.
-    		1. Plug jumper wires into Arduino Duemilanove as shown in the follwing image.
-    		2. Plug a 120Ω resistor into Arduino Duemilanove as shown in follwing image.
+    1. If you are using the Arduino Duemilanove, please follow the steps below.
+        1. Plug jumper wires into Arduino Duemilanove as shown in the follwing image.
+        2. Plug a 120Ω resistor into Arduino Duemilanove as shown in follwing image.
   
-        		![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
-    		3. Connect your Arduino Duemilanove to your Mac/PC.
-    		4. Choose Tools > Board > "Arduino Duemilanove w/ ATMega328".
-    		5. Select correct serial port from Tools > Board. 
-   		6. Open File > Examples > Arduino ISP.
-    		7. Upload Arduino ISP from File > Upload.
-	2. If you are using the Arduino Uno, please follow the steps below.
-		1. Plug jumper wires into Arduino Uno as shown in the follwing image.
-		2. Plug a 10μF capacitor into the Arduino Uno as shown in the following image.
-		![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
-		※ It is a good idea to use a prototyping shield if possible
-		3. Connect your Arduino ISP to your Mac/PC.
-		4. Choose Tools > Board > "Arduino Uno".
-		5. Select correct serial port from Tools > Board.
-		6. Open File > Examples > Arduino ISP.
-		7. Upload Arduino ISP from File > Upload.
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+        3. Connect your Arduino Duemilanove to your Mac/PC.
+        4. Choose Tools > Board > "Arduino Duemilanove w/ ATMega328".
+        5. Select correct serial port from Tools > Board. 
+        6. Open File > Examples > Arduino ISP.
+        7. Upload Arduino ISP from File > Upload.
+    2. If you are using the Arduino Uno, please follow the steps below.
+        1. Plug jumper wires into Arduino Uno as shown in the follwing image.
+        2. Plug a 10μF capacitor into the Arduino Uno as shown in the following image.
+                ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+        ※ It is a good idea to use a prototyping shield if possible
+        3. Connect your Arduino ISP to your Mac/PC.
+        4. Choose Tools > Board > "Arduino Uno".
+        5. Select correct serial port from Tools > Board.
+        6. Open File > Examples > Arduino ISP.
+        7. Upload Arduino ISP from File > Upload.
 
 2. Burn bootloader.
     1. Connect MOTIONERIMU 2x3pins socket to your Arduino ISP.
