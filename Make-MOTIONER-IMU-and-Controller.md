@@ -194,9 +194,11 @@
 
 ### Upload MOTIONERIMU firmware
 
-1. Open Arduino/MOTIONERIMU/MOTIONERIMU.ino and upload.
-2. Send `@n` command from Arduino Serial Monitor.
-3. Write Node(Joint) ID into your IMU. Send a letter from `a` to `r`. Node ID is from 0 to 17 so `a` mean 0, `b` mean 1 and `r` mean 17.
+1. Open up the Arduino IDE and choose Tools > Board > "Arduino Pro or Pro Mini (5V, 16MHz) w/ ATMega328" from the top menu.
+2. Choose the correct serial port from Tools > Serial Port
+3. Open Arduino/MOTIONERIMU/MOTIONERIMU.ino and upload it to your board
+4. Send `@n` command from Arduino Serial Monitor.
+5. Write Node(Joint) ID into your IMU. Send a letter from `a` to `r`. Node ID is from 0 to 17 so `a` means 0, `b` means 1 and `r` means 17.
 
 The following table is correspondence of joint name, id and command.
 
@@ -222,8 +224,6 @@ The following table is correspondence of joint name, id and command.
 |RIGHT_WRIST          |17  |@nr    |
 
 Now your MOTIONERIMU is ready.
-
-Using IMUVisualization.pde processing sketch and IMUDebug.ino Arduino sketch, you can see visual which how IMU is working. For this visualization, you need to set `SERIAL_PORT_NUM` in the processing sketch to correct one.
 
 [Back to top](#index)
 
