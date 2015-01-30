@@ -151,8 +151,8 @@
     2. If you are using the Arduino Uno, please follow the steps below.
         1. Plug jumper wires into Arduino Uno as shown in the follwing image.
         2. Plug a 10μF capacitor into the Arduino Uno as shown in the following image.
-                ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
-        ※ It is a good idea to use a prototyping shield if possible
+            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp1.png)
+	    ※ It is a good idea to use a prototyping shield if possible
         3. Connect your Arduino ISP to your Mac/PC.
         4. Choose Tools > Board > "Arduino Uno".
         5. Select correct serial port from Tools > Board.
