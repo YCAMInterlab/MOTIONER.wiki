@@ -163,7 +163,7 @@
         1. 下記イメージのとおりにジャンプワイヤーをArduino Unoに繋ぎます。
         2. 10μFのコンデンサを下記のイメージ通りに差し込みます。
 
-            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp1.png)
         ※ シールド基盤を作成しても良いでしょう
         3. 完成したArduino ISPをコンピュータに接続します。
         4. メニューの`Tools > Board >`から`Arduino Uno`を選択します。
