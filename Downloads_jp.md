@@ -10,6 +10,12 @@
 
 * [Windows](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_app_windows.zip) (7)
 
+### モーションデータ(.mot)
+
+MOTIONERアプリケーションでレコーディングしたベーシックな動きのデータです。
+
+[ダウンロード（準備中）](https://)
+
 ### ハードウェア
 詳しくは[こちら](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-MOTIONER-IMU-and-Controller_jp)を参照してください。
 
