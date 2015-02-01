@@ -11,7 +11,7 @@ For more details, please see [Use](https://github.com/YCAMInterlab/MOTIONER/wiki
 
 ### Motion Data
 
-* Basic motion data which are recorded by MOTIONER application.
+Basic motion data which are recorded by MOTIONER application.
 
 [download(now preparing)](https://)
 
