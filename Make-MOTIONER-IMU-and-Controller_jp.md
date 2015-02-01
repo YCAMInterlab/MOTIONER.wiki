@@ -208,8 +208,9 @@
 
 <h2 id="wiki-Calibrate">キャリブレーションする</h2>
 1. キャリブレーション用台座を作成する
+    ※ 台座を作らずに手で回転させても、キャリブレーションを行うことはできます。
     1. 台座部分を作成します
-        1. [360度回転サーボモーター](http://akizukidenshi.com/catalog/g/gM-01969/)、[クリップ](http://www.askul.co.jp/p/8484484/)、MDF(3㎜厚)を用意します。
+        1. [360度回転サーボモーター](http://akizukidenshi.com/catalog/g/gM-01969/)、Arduino Uno、[タクトスイッチ](http://akizukidenshi.com/catalog/g/gP-02561/)、ジャンプワイヤー、[12kΩ抵抗](http://akizukidenshi.com/catalog/g/gR-25123/)、[ブレッドボード](http://akizukidenshi.com/catalog/g/gP-05294/)[クリップ](http://www.askul.co.jp/p/8484484/)、MDF(3㎜厚)を用意します。
         2. 下記イメージのように、MDFを切り出し、穴を開けて、張り合わせます。
 
             ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate0.png)
@@ -218,19 +219,17 @@
             ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate1.png)
         4.	MOTIONER IMUを[プラネジ、プラナット](http://akizukidenshi.com/catalog/g/gP-02743/)などで台座に固定します。
     2. 制御部分を作成します
-        1. Arduino Uno、[タクトスイッチ](http://akizukidenshi.com/catalog/g/gP-02561/)、ジャンプワイヤー、[12kΩ抵抗](http://akizukidenshi.com/catalog/g/gR-25123/)、[ブレッドボード](http://akizukidenshi.com/catalog/g/gP-05294/)を用意します。
-        2. 下記のイメージのとおりに、ジャンプワイヤーで、サーボモーターとArduino Unoを繋ぎます。
+        1. 下記のイメージのとおりに、ジャンプワイヤーで、サーボモーターとArduino Unoを繋ぎます。
 
             ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate2.png)
         
-        3. MOTIONER_calibration_sketch_drawings をダウンロードします。
-        4. `MOTIONER_calibration_sketch_drawings/Arduino/Libraries`フォルダをArduinoの`/Libraries`フォルダにコピーします。
-        5. `MOTIONER_calibration_sketch_drawings/Arduino/calibrationServo`フォルダを開けて、`calibrationServo.ino`を開きます。
-        6. Arduino Unoをコンピュータに接続します。
-        7. メニューの`Tools > Board >`から`Arduino Uno`を選択します。
-        8. 正しいシリアルポートを`Tools > Board`から選択します。
-        9. `File > Upload`を選択してスケッチをアップロードします。
-        ※ 台座を作らずに手で回転させても、キャリブレーションを行うことはできます。
+        2. MOTIONER_calibration_sketch_drawings をダウンロードします。
+        3. `MOTIONER_calibration_sketch_drawings/Arduino/Libraries`フォルダをArduinoの`/Libraries`フォルダにコピーします。
+        4. `MOTIONER_calibration_sketch_drawings/Arduino/calibrationServo`フォルダを開けて、`calibrationServo.ino`を開きます。
+        5. Arduino Unoをコンピュータに接続します。
+        6. メニューの`Tools > Board >`から`Arduino Uno`を選択します。
+        7. 正しいシリアルポートを`Tools > Board`から選択します。
+        8. `File > Upload`を選択してスケッチをアップロードします。
 
 2. キャリブレーションを行う
     1. MOTIONER IMUをMacまたはWindowsに接続します。
