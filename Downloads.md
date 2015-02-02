@@ -11,9 +11,9 @@ For more details, please see [Use](https://github.com/YCAMInterlab/MOTIONER/wiki
 
 ### Motion Data
 
-Basic motion data which are recorded by MOTIONER application.
+Basic motion data sample for MOTIONER.
 
-[download(now preparing)](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER_MOT_SAMPLE_FILES.zip)
+[download](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER_MOT_SAMPLE_FILES.zip)
 
 ### Hardware
 For more details, please see [Make IMU and Controller](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-MOTIONER-IMU-and-Controller)
