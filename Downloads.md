@@ -11,7 +11,7 @@ For more details, please see [Use](https://github.com/YCAMInterlab/MOTIONER/wiki
 
 ### Motion Data
 
-Basic motion data samples for MOTIONER application.
+Basic motion data samples recorded by MOTIONER application.
 
 [download](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER_MOT_SAMPLE_FILES.zip)
 
