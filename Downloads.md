@@ -9,7 +9,7 @@ For more details, please see [Use](https://github.com/YCAMInterlab/MOTIONER/wiki
 
 * [Windows](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_app_windows.zip) (7)
 
-### Motion Data
+### Motion Data (.mot)
 
 Basic motion data samples recorded by MOTIONER application.
 
