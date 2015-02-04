@@ -6,31 +6,9 @@
 
 ### 電源をONにした時に発生するトラブル
 
-|エラー内容                              |考えられる原因                 |対応１                            |対応２   　                         |Eagleファイル内でのインデックス |注文先  |備考   |
-|--------------------------------------|-----------------------------|---------------------------------|-----------------------------------|-------------------|--------------|--------|
-|いずれかのMOTIONERIMUが光らない          |MOTIONERIMUコネクタの故障               |AU         |18          |U1                 |[Digi-Key(JP)](http://www.digikey.jp/scripts/dksearch/dksus.dll?vendor=0&keywords=atmega328p+au)|[Digi-Key(US) ](http://www.digikey.com/product-search/en?x=-1043&y=-71&lang=en&site=us&KeyWords=atmega328p+au)|
-|６軸ジャイロ+加速度 |MPU6050                      |-          |18          |U4                 |[InvenSense(JP)　デバイス購入](http://www.invensense.com/jp/mems/gyro/sixaxis.html)|[InvenSense(EN) buy device](http://www.invensense.com/mems/gyro/mpu6050.html)|
-|3軸デジタルコンパス|HMC5883L                     |-          |18          |U5                 |[Digi-Key(JP)](http://www.digikey.jp/product-search/ja/sensors-transducers/magnetic-sensors-hall-effect-digital-switch-linear-compass-ics/1967232?k=HMC5883L)|[Digi-Key(US) ](http://www.digikey.com/product-search/en/sensors-transducers/magnetic-sensors-hall-effect-digital-switch-linear-compass-ics/1967232?k=hmc5883l)|      
-|CANコントローラ       |MCP2515                      |TSSOP      |18          |U6                 |[Digi-Key(JP)](http://www.digikey.jp/product-search/ja?x=-1118&y=-76&lang=ja&site=jp&KeyWords=MCP2515+tssop)|[Digi-Key(US) ](http://www.digikey.com/scripts/dksearch/dksus.dll?vendor=0&keywords=MCP2515+tssop)|
-|CANトランシーバ      |MCP2551                      |SOIC       |18          |U7                 |[Digi-Key(JP)](http://www.digikey.jp/scripts/dksearch/dksus.dll?vendor=0&keywords=mcp2551+soic)|[Digi-Key(US) ](http://www.digikey.com/scripts/dksearch/dksus.dll?vendor=0&keywords=mcp2551+soic)|
-|レギュレーター   |MIC5205/3.3V                 |-          |18          |U3                 |[Digi-Key(JP)](http://www.digikey.jp/scripts/dksearch/dksus.dll?vendor=0&keywords=mic5205+3.3)|[Digi-Key(US) ](http://www.digikey.com/scripts/dksearch/dksus.dll?vendor=0&keywords=mic5205+3.3)|
-|レギュレーター   |MIC5205/5.0V                 |-          |18          |U2                 |[Digi-Key(JP)](http://www.digikey.jp/scripts/dksearch/dksus.dll?vendor=0&keywords=mic5205+5.0)|[Digi-Key(US) ](http://www.digikey.com/scripts/dksearch/dksus.dll?vendor=0&keywords=mic5205+5.0)|
-|抵抗            |120Ω / ERJS03J121V           |0603(1608) |18          |R9                 |[RSオンライン](http://jp.rs-online.com/web/p/surface-mount-fixed-resistors/5204594/)||
-|抵抗            |1kΩ / ERJS03J102V            |0603(1608) |36          |R1,4               |[RSオンライン](http://jp.rs-online.com/web/p/surface-mount-fixed-resistors/5204847/)||
-|抵抗            |4.7kΩ / ERJS03J472V          |0603(1608) |36          |R2,3               |[RSオンライン](http://jp.rs-online.com/web/p/surface-mount-fixed-resistors/5205014/)||
-|抵抗            |10kΩ / ERJS03J103V           |0603(1608) |72          |R5-9               |[RSオンライン](http://jp.rs-online.com/web/p/surface-mount-fixed-resistors/5205115/)||
-|コンデンサ           |15pF / GRM1882C1H150JA01D    |0603(1608) |36          |C20,21             |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0140666/)||
-|コンデンサ           |2.2nF / GRM1882C1H222JA01D   |0603(1608) |18          |C9                 |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0140925/)||
-|コンデンサ           |10nF / GRM188B11H103KA01D    |0603(1608) |18          |C10                |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0146658/)||
-|コンデンサ           |0.1uF / GRM188B31H104KA92D   |0603(1608) |198         |C3,6-9,11,14-19    |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/7482557/)||
-|コンデンサ           |0.22uF / GRM188B11C224KA01D  |0603(1608) |18          |C5                 |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0141108/)||
-|コンデンサ           |4.7uF / GRM188B31A475KE15D   |0603(1608) |54          |C1,2,4             |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/7482430/)||
-|コンデンサ           |10uF / TMK316BJ106KL-T       |1206(3216) |36          |C12,13             |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/6406814/)||
-|LED                 |-                            |0603(1608) |36          |LED1,2             |[秋月電子](http://akizukidenshi.com/catalog/g/gI-03982/)|[spec](http://akizukidenshi.com/download/OSBL1608C1A.pdf)|
-|基板連結用ピンソケット|2.54mm machine pin           |-          |9(252pins)           |JP1,6,8            |[SparkFun](https://www.sparkfun.com/products/743)||
-|発振子 / 16MHz    |CERALOCK 16MHz / CSTCE16M0V53|3-SMD      |18          |Y1                 |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-resonators/0283949/)|*[Digi-key](http://www.digikey.com/product-search/en?x=-1087&y=-71&lang=en&site=us&KeyWords=CSTCE16M0V53)|
-|水晶発振子 / 16MHz      |FA-238 16MHz                 |4-SMD      |18          |Y2                 |[秋月電子](http://akizukidenshi.com/catalog/g/gP-02457/)|*[Digi-Key](http://www.digikey.com/product-search/en?mpart=FA-238%2016.0000MB-C3&vendor=114)|
-|オスコネクタ       |S4B-PH-K-S                   |2mm pitch  |36           |JP1,7              |[Marutsu](http://www.marutsu.co.jp/shohin_54956/)|*[Digi-key](http://goo.gl/9Y1wc)|
+|エラー内容                              |考えられる原因                 |対応１                            |対応２   　                         |
+|--------------------------------------|-----------------------------|---------------------------------|-----------------------------------|
+|いずれかのMOTIONERIMUが光らない          |MOTIONERIMUコネクタの故障       |AU                               |18                                 |
 *日本国外で購入する場合の参考です。これらのパーツではテストしていませんが、同じか互換性のある物です。
 
 ### MOTIONER Controller  
