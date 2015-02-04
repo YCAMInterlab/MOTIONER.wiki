@@ -4,12 +4,11 @@
 
 #トラブルシューティング リスト
 
-### キャリブレーション時のトラブル 
-全身をキャプチャするためには計18個のIMUが必要です。
+### 電源をONにした時に発生するトラブル
 
-|パーツ                |値/型番                       |パッケージ   |個数　    　 |Eagleファイル内でのインデックス |注文先  |備考   |
-|---------------------|-----------------------------|-----------|------------|-------------------|--------------|--------|
-|マイクロコントローラ      |ATMega328P                   |AU         |18          |U1                 |[Digi-Key(JP)](http://www.digikey.jp/scripts/dksearch/dksus.dll?vendor=0&keywords=atmega328p+au)|[Digi-Key(US) ](http://www.digikey.com/product-search/en?x=-1043&y=-71&lang=en&site=us&KeyWords=atmega328p+au)|
+|エラー内容                              |考えられる原因                 |対応１                            |対応２   　                         |Eagleファイル内でのインデックス |注文先  |備考   |
+|--------------------------------------|-----------------------------|---------------------------------|-----------------------------------|-------------------|--------------|--------|
+|いずれかのMOTIONERIMUが光らない          |MOTIONERIMUコネクタの故障               |AU         |18          |U1                 |[Digi-Key(JP)](http://www.digikey.jp/scripts/dksearch/dksus.dll?vendor=0&keywords=atmega328p+au)|[Digi-Key(US) ](http://www.digikey.com/product-search/en?x=-1043&y=-71&lang=en&site=us&KeyWords=atmega328p+au)|
 |６軸ジャイロ+加速度 |MPU6050                      |-          |18          |U4                 |[InvenSense(JP)　デバイス購入](http://www.invensense.com/jp/mems/gyro/sixaxis.html)|[InvenSense(EN) buy device](http://www.invensense.com/mems/gyro/mpu6050.html)|
 |3軸デジタルコンパス|HMC5883L                     |-          |18          |U5                 |[Digi-Key(JP)](http://www.digikey.jp/product-search/ja/sensors-transducers/magnetic-sensors-hall-effect-digital-switch-linear-compass-ics/1967232?k=HMC5883L)|[Digi-Key(US) ](http://www.digikey.com/product-search/en/sensors-transducers/magnetic-sensors-hall-effect-digital-switch-linear-compass-ics/1967232?k=hmc5883l)|      
 |CANコントローラ       |MCP2515                      |TSSOP      |18          |U6                 |[Digi-Key(JP)](http://www.digikey.jp/product-search/ja?x=-1118&y=-76&lang=ja&site=jp&KeyWords=MCP2515+tssop)|[Digi-Key(US) ](http://www.digikey.com/scripts/dksearch/dksus.dll?vendor=0&keywords=MCP2515+tssop)|
