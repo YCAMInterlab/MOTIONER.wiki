@@ -11,6 +11,7 @@
 * [実装](#Build)
 * [Arduinoのスケッチをアップロードする](#Upload-Arduino-sketch)
 * [キャリブレーションする](#Calibrate)
+* [MOTIONER IMUファームウェアをアップロードする](#FormwareUpload)
 * [mbedのプログラムをアップロードする](#Upload-mbed-program)
 * [XBee Wi-Fiをセットアップする](#Setup-XBee-Wi-Fi)
 * [ケーブルを作成する](#Prepare-cables)
@@ -207,23 +208,28 @@
 
 <h2 id="wiki-Calibrate">キャリブレーションする</h2>
 1. キャリブレーション用台座を作成する
+    ※ 台座を作らずに手で回転させても、キャリブレーションを行うことはできます。
     1. 台座部分を作成します
-        1. [360度回転サーボモーター](http://akizukidenshi.com/catalog/g/gM-01969/)、[クリップ](http://www.askul.co.jp/p/8484484/)、MDF(3㎜厚)を用意します。
+        1. [360度回転サーボモーター](http://akizukidenshi.com/catalog/g/gM-01969/)、Arduino Uno、[タクトスイッチ](http://akizukidenshi.com/catalog/g/gP-02561/)、ジャンプワイヤー、[12kΩ抵抗](http://akizukidenshi.com/catalog/g/gR-25123/)、[ブレッドボード](http://akizukidenshi.com/catalog/g/gP-05294/)[クリップ](http://www.askul.co.jp/p/8484484/)、MDF(3㎜厚)を用意します。
         2. 下記イメージのように、MDFを切り出し、穴を開けて、張り合わせます。
-            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+
+            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate0.png)
         3. MDFとクリップを張り合わせます
-            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
-        4.	MOTIONER IMUを台座に固定します。
+
+            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate1.png)
+        4.	MOTIONER IMUを[プラネジ、プラナット](http://akizukidenshi.com/catalog/g/gP-02743/)などで台座に固定します。
     2. 制御部分を作成します
-        1. Arduino Uno、[タクトスイッチ](http://akizukidenshi.com/catalog/g/gP-02561/)、ジャンプワイヤー、[12kΩ抵抗](http://akizukidenshi.com/catalog/g/gR-25123/)、[ブレッドボード](http://akizukidenshi.com/catalog/g/gP-05294/)を用意します。
-        2. 下記のイメージのとおりに、ジャンプワイヤーで、サーボモーターとArduino Unoを繋ぎます。
-            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
-        3. `MOTIONER/Arduino/calibration`フォルダを開けて、`calibrationServo.ino`を開きます。
-        4. Arduino Unoをコンピュータに接続します。
-        5. メニューの`Tools > Board >`から`Arduino Uno`を選択します。
-        6. 正しいシリアルポートを`Tools > Board`から選択します。
-        7. `File > Upload`を選択してスケッチをアップロードします。
-        ※ 台座を作らずに手で回転させても、キャリブレーションを行うことはできます。
+        1. 下記のイメージのとおりに、ジャンプワイヤーで、サーボモーターとArduino Unoを繋ぎます。
+
+            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate2.png)
+        
+        2. MOTIONER_calibration_sketch_drawings をダウンロードします。
+        3. `MOTIONER_calibration_sketch_drawings/Arduino/Libraries`フォルダをArduinoの`/Libraries`フォルダにコピーします。
+        4. `MOTIONER_calibration_sketch_drawings/Arduino/calibrationServo`フォルダを開けて、`calibrationServo.ino`を開きます。
+        5. Arduino Unoをコンピュータに接続します。
+        6. メニューの`Tools > Board >`から`Arduino Uno`を選択します。
+        7. 正しいシリアルポートを`Tools > Board`から選択します。
+        8. `File > Upload`を選択してスケッチをアップロードします。
 
 2. キャリブレーションを行う
     1. MOTIONER IMUをMacまたはWindowsに接続します。
@@ -231,14 +237,17 @@
     3. `Processing/MagnCalibration/MagnCalibration.pde`を開きます。
         0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。
         1. 地磁気センサのキャリブレーションを行います。
-        <!--I'll update this paragraph soon!-->
+        2. キャリブレーション用台座を使用する場合は、下記のイメージのようにMOTIONER IMUを取り付けたパーツをクリップではさみ、タクトスイッチを押して台座を1回転半以上回転させます。
+        3. 回転させ終わったら、クリップで挟む場所を変えて、3カ所同じ事を行ってください。
+
+            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate3.png)
         * このキャリブレーションの目標は最も大きな球体を描く事です。回転させるときにIMUを向けている方角によって大きさが変わるので注意してください。詳しくは [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial)を参照してください。
-        3. 十分な数の点が描画された事を確認したら、Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
-        4. 上手く行かなかった場合は'r'キーでリセットできます。
+        4. 十分な数の点が描画された事を確認したら、Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
+        5. 上手く行かなかった場合は'r'キーでリセットできます。
     4. `Processing/AcceCalibration/AcceCalibration.pde`を開きます。
         0. スケッチの`SERIAL_PORT_NUM`を正しいポート番号に設定します。
         1. 加速度センサのキャリブレーションをします。
-        <!--I'll update this paragraph soon!-->
+        2. キャリブレーション用台座を使用する場合は、`MagnCalibration`と同様に、MOTIONER IMUを回転させてください。
         ※ 純粋な重力をサンプリングするために、IMUを非常にゆっくりと全ての方向に回転させます。このキャリブレーションの目標はXYZ全ての軸で純粋な重力の最小値と最大値を取得する事です。
         3. Enter/Returnキーを押します。キャリブレーションデータはMOTIONER IMUのEEPROMに保存されます。
         4. 上手く行かなかった場合は'r'キーでリセットできます。
@@ -256,8 +265,8 @@
 
 [トップに戻る](#index)
 
-
-### MOTIONERIMUファームウェアをアップロードします。
+<h2 id="wiki-FormwareUpload">MOTIONERIMUファームウェアをアップロードする</h2>
+<!--### MOTIONERIMUファームウェアをアップロードします。-->
 
 1. Arduinoを立ち上げて、`Arduino Pro or Pro Mini (5V, 16MHz) w/ ATMega328`を`Tools > Board >`から選択します。
 2. 正しいシリアルポートを`Tools > Serial Port >`から選択します。

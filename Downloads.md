@@ -9,6 +9,12 @@ For more details, please see [Use](https://github.com/YCAMInterlab/MOTIONER/wiki
 
 * [Windows](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_app_windows.zip) (7)
 
+### Motion Data (.mot)
+
+Basic motion data samples recorded by MOTIONER application.
+
+[download](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER_MOT_SAMPLE_FILES.zip)
+
 ### Hardware
 For more details, please see [Make IMU and Controller](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-MOTIONER-IMU-and-Controller)
 * [XBee Wi-Fi settings](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_XBeeWiFi_settings.pro) (For the controller)
