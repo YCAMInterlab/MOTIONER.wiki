@@ -1,25 +1,25 @@
 |[Overview](./Overview)|[System](System)|[Make circuit](./Make-MOTIONER-IMU-and-Controller)|[Make case+strap](./Make-case-and-strap)|[Wear](./wear-MOTIONER)|[Use](./Use-MOTIONER)|[Buying list](./Parts-list)|[Downloads](./Downloads)|[RAMproject](http://interlab.ycam.jp/en/projects/ram)|
 |---------|---------|---------|---------|---------|---------|---------|---------|---------|
 
-<h3 id="wiki-index">Contents</h3>
+<h3 id="wiki-index">Table of Contents</h3>
 * [How to make the of MOTIONER IMU by Vacuum forming](#Make-casetop)
 * [How to make the strap for MOTIONER](#Make-straptop)
 
 
 <h2 id="wiki-Make-casetop">How to make the case of MOTIONER IMU by Vacuum forming</h2>
 
-* [0, Things to prepare](#Make-prepare)
-* [1, Make the vacuum forming box](#Make-box)
-* [2, Make the vacuum forming frame](#Make-frame)
-* [3, Vacuum forming](#Make-vacuum)
-* [4, Cut out the PVC](#Make-cut)
-* [5, Assembly](#Make-assembly)
+* [1. Things to prepare](#Make-prepare)
+* [2. Make the vacuum forming box](#Make-box)
+* [3. Make the vacuum forming frame](#Make-frame)
+* [4. Vacuum forming](#Make-vacuum)
+* [5. Cut out the PVC](#Make-cut)
+* [6. Assembly](#Make-assembly)
 
 <a href = "https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/HowToMakeMotionerIMUCase-VF.pdf">Download PDF for vacuum forming</a>
 
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/top.jpg">
 
-<h2 id="wiki-Make-prepare">0, Things to prepare</h2>
+<h2 id="wiki-Make-prepare">1. Things to prepare</h2>
 <table border cellspacing="3">
 <tr>
 <td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-01.jpg"></td>
@@ -37,8 +37,8 @@
 <td><img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/0-06.jpg"></td>
 </tr>
 <tr>
-<td>t5mm Medium-density fibreboard (MDF)</td>
-<td>t0.5mm PVC plate</td>
+<td>5mm Medium-density fibreboard (MDF)</td>
+<td>0.5mm PVC plate</td>
 <td>Cotton work gloves</td>
 </tr>
 <tr>
@@ -65,7 +65,7 @@
 
 [Back to top](#index)
 
-<h2 id="wiki-Make-box">1, Make the vacuum forming box</h2>
+<h2 id="wiki-Make-box">2. Make the vacuum forming box</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-01.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-02.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/1-03.jpg">
@@ -75,13 +75,13 @@
 
 [Back to top](#index)
 
-<h2 id="wiki-Make-frame">2, Make the vacuum forming frame</h2>
+<h2 id="wiki-Make-frame">3. Make the vacuum forming frame</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/2-01.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/2-02.jpg">
 
 [Back to top](#index)
 
-<h2 id="wiki-Make-vacuum">3, Vacuum forming</h2>
+<h2 id="wiki-Make-vacuum">4. Vacuum forming</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/3-01.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/3-02.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/3-03.jpg">
@@ -91,7 +91,7 @@
 
 [Back to top](#index)
 
-<h2 id="wiki-Make-cut">4, Cut out the PVC</h2>
+<h2 id="wiki-Make-cut">5. Cut out the PVC</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-01.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-02.jpg">
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/4-03.jpg">
@@ -101,7 +101,7 @@
 
 [Back to top](#index)
 
-<h2 id="wiki-Make-assembly">5, Assembly</h2>
+<h2 id="wiki-Make-assembly">6. Assembly</h2>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/5-01.jpg"><br />
 <a href = "https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-Base.pdf">Download PDF for drawing of MOTIONER base</a><br />
 
@@ -110,14 +110,14 @@
 
 [Back to top](#index)
 
-<h2 id="wiki-Make-straptop">How to make the strap for MOTIONER</h2>
+<h2 id="wiki-Make-straptop">How to make the straps for MOTIONER</h2>
 
-* [0,Things to prepare](#Make-sprepare)
-* [1,Velcro measurements](#Make-tapecut)
-* [2,Sew](#Make-sew)
-* [3,Overall view](#Make-overallview)
+* [1. Things to prepare](#Make-sprepare)
+* [2. Velcro measurements](#Make-tapecut)
+* [3. Sewing](#Make-sew)
+* [4. Overall view](#Make-overallview)
 
-<h2 id="wiki-Make-sprepare">0,Things to prepare</h2>
+<h2 id="wiki-Make-sprepare">1. Things to prepare</h2>
 <table border="0">
 <tr>
 <td>Elastic Velcro (loop) 25mm</td>
@@ -148,7 +148,7 @@
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
 <h2 id="wiki-Make-tapecut">1,Velcro measurements</h2>
-Note: lengths of the Velcros depend on the size of the body, please use this list as a reference.
+Note: Velcros length depends on the size of the body. Please use this list as a reference.
 * Elastic Velcro (loop) 25mm
 <table border>
 <tr>
@@ -223,25 +223,24 @@ Note: lengths of the Velcros depend on the size of the body, please use this lis
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
-<h2 id="wiki-Make-sew">2,Sew</h2>
-1,Trim the Velcro (hook and loop) down to the size that fit the each part.<br/>
+<h2 id="wiki-Make-sew">3. Sewing</h2>
+1. Trim the Velcro (hook and loop) down to the size that fit the each part.<br/>
 <img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro2.jpg"><br/>
 
-2,Burnt the edge of the cut Velcro and prevent those from getting loose.<br/>
+2. Burn the edge of the cut Velcro to prevent it from fraying.<br/>
 <img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro3.jpg"><br/>
 
-3,Position the edge of the hook (around 5mm) to the edge of the loop (around 5mm) and sew them. *Using sewing machine will be faster.  <br/>
+3. Position the edge of the hook (around 5mm) to the edge of the loop (around 5mm) and sew them. **Using a sewing machine will be faster.**  <br/>
 <img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/sewing.png"><br/>
 <img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro1.jpg"><br/>
-4,Sew the Velcro for the chest part into a v-shape<br/>
+4. Sew the Velcro for the chest part into a v-shape<br/>
 <img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/Vsign.jpg"><br/>
-5,The hooks for the thigh, chest and waist should be sewed in the edge of each loop.<br/>
-6,It is a good tip to write down the name of the body parts that the straps is going to be placed. <br/>
+5. The hooks for the thigh, chest and waist should be sewed in the edge of each loop.<br/>
+6. It is a good tip to write down the name of the body parts where each strap will be placed. <br/>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
-<h2 id="wiki-Make-overallview">3,Overall view</h2>
-Note)
-Names of IMUs are different from names of body parts where the straps are attached.<br/>
+<h2 id="wiki-Make-overallview">4. Overall view</h2>
+Note: Names of IMUs are different from names of body parts where the straps are attached.<br/>
 
 <img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03chart.jpg"><br/>
 <img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03.jpg"><br/>
