@@ -147,7 +147,7 @@
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
-<h2 id="wiki-Make-tapecut">1,Velcro measurements</h2>
+<h2 id="wiki-Make-tapecut">2. Velcro measurements</h2>
 Note: Velcros length depends on the size of the body. Please use this list as a reference.
 * Elastic Velcro (loop) 25mm
 <table border>
