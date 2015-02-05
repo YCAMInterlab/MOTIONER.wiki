@@ -150,7 +150,7 @@
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
         3. Connect your Arduino Duemilanove to your Mac/PC.
         4. Choose Tools > Board > "Arduino Duemilanove w/ ATMega328".
-        5. Select correct serial port from Tools > Board. 
+        5. Select the correct serial port from Tools > Board. 
         6. Open File > Examples > Arduino ISP.
         7. Upload Arduino ISP from File > Upload.
     2. If you are using the Arduino Uno, please follow the steps below.
@@ -160,7 +160,7 @@
 	    ※ It is a good idea to use a prototyping shield if possible
         3. Connect your Arduino ISP to your Mac/PC.
         4. Choose Tools > Board > "Arduino Uno".
-        5. Select correct serial port from Tools > Board.
+        5. Select the correct serial port from Tools > Board.
         6. Open File > Examples > Arduino ISP.
         7. Upload Arduino ISP from File > Upload.
 
@@ -171,31 +171,84 @@
     3. Select your Arduino ISP serial port.
     4. Select Tools > Programmer > "Arduino as ISP".
     5. Select Tools > "Burn Bootloader".
-        * This may takes while a minute.
+        * This may take a few minutes.
 
 ### First test (MOTIONERIMU as Arduino compatible)
 
 1. Open Arduino/LEDandSerialDebug/LEDandSerialDebug.ino with Arduino.
-2. Choose "Arduino Pro or Pro Mini (5V, 16MHz) w/ ATMega328" from Tools > Board >.
-3. Plug your MOTIONERIMU and Mac/PC with USB mini B cable, [FTDI Basic Breakout 5V](https://www.sparkfun.com/products/9716) and jumper wires. Then one LED on your MOTIONERIMU turn on.
-4. Select correct serial port from Tools > Serial Port >.
-5. Upload sketch on your MOTIONERIMU from File > Upload.
-6. When finished to upload, second LED on your MOTIONERIMU start blinking.
-7. Try to open Arduino Serial Monitor and set baudrate as 57600. Then you can see some texts like a "-- MOTIONERIMU LED and serial debug --".
-8. Now your MOTIONERIMU is working as Arduino compatible board. If you couldn't upload the sketch or the led wasn't blinking, make sure there are no solder bridge on IMU board and directions for ICs are correct.
+2. Choose "Arduino Pro or Pro Mini (5V, 16MHz) w/ ATMega328" from Tools > Board.
+3. Plug your MOTIONERIMU into your Mac/PC with a USB mini B cable, [FTDI Basic Breakout 5V](https://www.sparkfun.com/products/9716) and jumper wires. One LED on your MOTIONERIMU should turn on.
+4. Select the correct serial port from Tools > Serial Port.
+5. Upload the sketch on your MOTIONERIMU from File > Upload.
+6. When finished uploading, the second LED on your MOTIONERIMU should start blinking.
+7. Try to open Arduino Serial Monitor and set baudrate as 57600. You should see text that reads "-- MOTIONERIMU LED and serial debug --".
+8. Congratulations! Now your MOTIONERIMU is working as a Arduino compatible board. If you couldn't upload the sketch or the LED wasn't blinking, make sure there are no solder bridges on the IMU board and that the directions for ICs are correct.
 	
 ### Second test (Controller Area Network)
 
 1. Upload Arduino/CANDebug/CANDebug.ino on your MOTIONERIMU.
 2. Open Serial Monitor in Arduino software.
-3. If you can see some text like a "0x55 0xAA 0x00 0xFF...", Controller Area Network(CAN) is working fine. If you see some text like "0x00 0x00..", the Controller Area Network(CAN) isn't working properly. In this situation, please try creating the Arduino ISP again. Also, double check your electronic connections in case there is a solder bridge or short circuit with the IC.
+3. If you can see text like "0x55 0xAA 0x00 0xFF...", Controller Area Network(CAN) is working fine. If you see some text like "0x00 0x00..", the Controller Area Network(CAN) isn't working properly. In this situation, please try creating the Arduino ISP again. Also, double check your electronic connections in case there is a solder bridge or short circuit with the IC.
 
 ### Third test (IMU)
 
 1. Upload Arduino/IMUDebug/IMUDebug.ino on your MOTIONERIMU.
 2. Open Serial Monitor in Arduino software.
-3. If you can see "calibration loaded from default values" from bottom of some texts, now your MOTIONERIMU is working as IMU correctly. 
+3. If you can see "calibration loaded from default values" at the bottom, your MOTIONERIMU is correctly working as an IMU. 
 4. Then go to Calibrate section.
+
+<h2 id="wiki-Calibrate">Calibrate</h2>
+
+1. Create the base for the calibration
+    1. First create the base
+        1. Prepare the [360 degree rotation stepper motor](http://akizukidenshi.com/catalog/g/gM-01969/), [Grip](http://www.askul.co.jp/p/8484484/), and MDF(3mm thick)
+        2. Make a hole in the MDF as shown below
+		![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+        3. Stick the MDF and the clip together
+		![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+        4. Secure the MOTIONER IMU to the base
+    2. Next prepare the Arduino
+        1. Prepare the Arduino Uno, [Button Switch](http://akizukidenshi.com/catalog/g/gP-02561/), Jumper Wire, [12kΩ Resistor](http://akizukidenshi.com/catalog/g/gR-25123/) and [Breadboard](http://akizukidenshi.com/catalog/g/gP-05294/)
+        2. Connect the servo motor and Arduino Uno to the breadboard as shown below
+               ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+        3. Open the MOTIONER/Arduino/calibration folder and open calibrationServo.ino
+        4. Connect the Arduino Uno to the computer.
+        5. Choose Tools > Board > "Arduino Uno".
+        6. Select the correct serial port from Tools > Board.
+        7. Select File > Upload to upload the sketch
+        
+        ※ If you decide to not create the base, you can perform the calibration by rotating the MOTIONER by hand
+
+2. Do the calibration
+    1. Connect your MOTIONERIMU to your Mac/PC.
+    2. Make sure to upload Arduino/IMUDebug/IMUDebug.ino sketch on your MOTIONERIMU.
+    3. Open Processing/MagnCalibration/MagnCalibration.pde
+        0. Set `SERIAL_PORT_NUM` in the sketch to the correct one.
+        1. Run the sketch.
+        2. Rotate IMU 
+            * Our goal is to make the biggest sphere. This sketch is based on [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial). See link also.
+        3. If you got enough points, press ENTER/RETURN then calibrated data will be written to the MOTIONERIMU's internal EEPROM.
+        4. You can reset calibration by pressing the 'r' key anytime.
+    4. Open Processing/AcceCalibration/AcceCalibration.pde
+        0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
+        1. Run the sketch.
+        2. Rotate IMU gently in each direction because we need to measure pure gravity for the accelerometer. Our goal is get minimum and maximum gravity for each axis. X axis is the direction for the 6 pin connectors. Y axis is the direction for the 4 pin connectors and Z axis. If you think you moved the IMU too hard, press 'r' key to clear the current data. Also refer the following screen shots for an indication of what good and bad data looks like.
+        3. When you're done, Press ENTER/RETURN. The calibrated data will be written to the MOTIONERIMU's internal EEPROM.
+        4. You can reset calibration by pressing the 'r' key at anytime.
+    5. Open Processing/GyroCalibration/GyroCalibration.pde
+        0. Set `SERIAL_PORT_NUM` in the sketch to the correct one.
+        1. Run sketch.
+        2. Lay the IMU on your desk and let it come to an absolute rest.
+        3. Press the 'r' key to get stable data.
+        4. Wait about 10 seconds.
+        5. When you're done, Press ENTER/RETURN. The calibrated data will be written to the MOTIONERIMU's internal EEPROM.
+    6. Open Processing/GyroCalibration/IMUVisualization.pde
+        0. Set the value for SERIAL_PORT_NUM to the correct port number 
+        1. If you see the red square move on the screen, that means the calibration is successful! This corresponds to the movement of the MONITOR IMU.
+        2. If the red square doesn't appear or move, please try the calibration steps again.
+
+[Back to top](#index)
+
 
 ### Upload MOTIONERIMU firmware
 
@@ -232,59 +285,9 @@ Now your MOTIONERIMU is ready.
 
 [Back to top](#index)
 
-<h2 id="wiki-Calibrate">Calibrate</h2>
-
-1. Create the base for the calibration
-    1. First create the base
-        1. Prepare the [360 degree rotation stepper motor](http://akizukidenshi.com/catalog/g/gM-01969/), [Grip](http://www.askul.co.jp/p/8484484/), and MDF(3mm thick)
-        2. Make a hole in the MDF as shown below
-		![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
-        3. Stick the MDF and the clip together
-		![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
-        4. Secure the MOTIONER IMU to the base
-    2. Next prepare the Arduino
-        1. Prepare the Arduino Uno, [Button Switch](http://akizukidenshi.com/catalog/g/gP-02561/), Jumper Wire, [12kΩ Resistor](http://akizukidenshi.com/catalog/g/gR-25123/) and [Breadboard](http://akizukidenshi.com/catalog/g/gP-05294/)
-        2. Connect the servo motor and Arduino Uno to the breadboard as shown below
-               ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
-        3. Open the MOTIONER/Arduino/calibration folder and open calibrationServo.ino
-        4. Connect the Arduino Uno to the computer.
-        5. Choose Tools > Board > "Arduino Uno".
-        6. Select the correct serial port from Tools > Board.
-        7. Select File > Upload to upload the sketch
-        ※ If you decide to not create the base, you can perform the calibration by rotating the MOTIONER by hand
-2. Do the calibration
-    1. Connect your MOTIONERIMU to your Mac/PC.
-    2. Make sure to upload Arduino/IMUDebug/IMUDebug.ino sketch on your MOTIONERIMU.
-    3. Open Processing/MagnCalibration/MagnCalibration.pde
-        0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
-        1. Run sketch.
-        2. Rotate IMU 
-            * Our goal is to make the biggest sphere. This sketch is based on [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial). See link also.
-        3. If you got enough points, press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
-        4. You can reset calibration to press 'r' key anytime.
-    4. Open Processing/AcceCalibration/AcceCalibration.pde
-        0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
-        1. Run sketch.
-        2. Rotate IMU gently for each direction. Because we need to measure pure gravity for a accelerometer. Our goal is get minimum and maximum gravity for each axis. X axis is direction for 6 pin connectors, Y axis direction for 4 pin connectors and Z axis. If you think you shake IMU, press 'r' key to clear current data. Also refer the following screen shots for good and bad data.
-        3. Press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
-        4. You can reset calibration to press 'r' key anytime.
-    5. Open Processing/GyroCalibration/GyroCalibration.pde
-        0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
-        1. Run sketch.
-        2. Lay IMU on your desk and keep absolutely it come to rest.
-        3. Press 'r' key to get stable data.
-        4. Wait about 10 seconds.
-        5. Press ENTER/RETURN then calibrated data will be wrote in MOTIONERIMU internal EEPROM.
-    6. Open Processing/GyroCalibration/IMUVisualization.pde
-        0. Set the value for SERIAL_PORT_NUM to the correct port number 
-        1. If you see the red square move on the screen, that means the calibration is successful! This corresponds to the movement of the MONITOR IMU.
-        2. If the red square doesn't appear or move, please try the calibration steps again.
-
-[Back to top](#index)
-
 <h2 id="wiki-Upload-mbed-program">Upload mbed program</h2>
 
-1. Plug mbed to your Mac/PC and drag'n drop mbed/MOTIONERController_LPC1768.bin to your mbed which can see as flash memory from your computer.
+1. Plug mbed to your Mac/PC and drag and drop mbed/MOTIONERController_LPC1768.bin to your mbed, which you should be able to see as a moutable drive on your computer.
 2. Press reset button on mbed.
 
 [Back to top](#index)
@@ -292,36 +295,36 @@ Now your MOTIONERIMU is ready.
 <h2 id="wiki-Setup-XBee-Wi-Fi">Setup XBee Wi-Fi</h2>
 
 \* Windows only
-\* If you are Mac user, you can setup your XBee Wi-Fi using Serial terminal software(e.g. [CoolTerm.app](http://freeware.the-meiers.org/)).
+\* If you are Mac user, you can setup your XBee Wi-Fi using Serial terminal software (e.g. [CoolTerm.app](http://freeware.the-meiers.org/)).
 
 1. Make XBee Wi-Fi Explorer USB
-    * XBee Wi-Fi spend many power on start up. So normal usb bus can't supply these powers. We should add up to 470uF capacitor between VCC and GND pins for [sparkfun XBee Explorer USB](https://www.sparkfun.com/products/8687)
+    * XBee Wi-Fi spends a lot of power on start up. So a normal USB bus can't supply enough power. We should add up to 470uF capacitor between VCC and GND pins for [Sparkfun XBee Explorer USB](https://www.sparkfun.com/products/8687)
 
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/xbee_explorer.png)
 
 
-2. Download latest X-CTU from Digi International web site. Support > Diagnostics, Utilities and MIBs > X-CTU(from list) > Select this product > XCTU ver x.x.x.x installer.
-3. Connect our XBee Wi-Fi Explorer USB into Windows. Then FTDI USB serial driver will automatically install.
-4. After installed driver, launch X-CTU.
-5. Make sure select correct com port in PC Settings tab. We can see our usb serial com port number with DeviceManager.
-6. Set baudrate to 9600 and Press Test/Query.
-7. If modem connection success, then select ModemConfiguration tab.
+2. Download the latest X-CTU from Digi International web site. Support > Diagnostics, Utilities and MIBs > X-CTU(from list) > Select this product > XCTU ver x.x.x.x installer.
+3. Connect our XBee Wi-Fi Explorer USB in Windows. The FTDI USB serial driver should automatically install.
+4. After installing the driver, launch X-CTU.
+5. Make sure to select the correct com port in PC Settings tab. We can see our USB serial com port number with DeviceManager.
+6. Set the baudrate to 9600 and Press Test/Query.
+7. If modem connection is successful, then select ModemConfiguration tab.
 8. Press Read button and open MOTIONERXBeeWiFi.profile
-9. If you need, set your own modem IP address(Default is 192.168.20.5).
+9. If you need to, set your own modem IP address (Default is 192.168.20.5).
 10. Press Write button.
-    * If failure, check com port and baudrate in PC settings tab.
-    * After write settings once, we should set baudrate to 115200 because MOTIONER IMU default baudrate is it.
+    * If this fails, check com port and baudrate in PC settings tab.
+    * After write the settings once, set the baudrate to 115200.
 [Back to top](#index)
 
 <h2 id="wiki-Prepare-cables">Prepare cables</h2>
-Check [parts list](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list) to check the length and the number of the cables. 
+Check [Parts List](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list) to check the correct length and the number of the cables. 
 
-Basically, to make cables, you need to do the following 18 times.
+To make the cables, you need to do the following 18 times.
 
-1. cut 4 cables with a needed length.
-2. strip edges of the cables.
-3. crimp JST PH contacts on the edges of the cables with a crimping tool.
-4. put crimped edge into JST PH housing (note: please refer to a pin diagram below)
+1. Cut 4 cables at the correct length.
+2. Strip the edges of the cables.
+3. Crimp JST PH contacts on the edges of the cables with a crimping tool.
+4. Put the crimped edge into JST PH housing (Note: Please refer to a pin diagram below)
 
 pin diagram  
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/cable.png)
