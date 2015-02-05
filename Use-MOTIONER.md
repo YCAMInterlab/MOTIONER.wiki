@@ -17,7 +17,7 @@
 
 <h2 id="wiki-Connect-all-devices">Connect all devices</h2>
 
-###Connect all IMUs and a controller as described below:###
+###Connect all IMUs and controller as described below:###
 
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/CAN-bus-diagram.png)
 
