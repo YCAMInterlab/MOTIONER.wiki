@@ -13,7 +13,7 @@ For more details, please see [Use](https://github.com/YCAMInterlab/MOTIONER/wiki
 
 Basic motion data samples recorded by MOTIONER application.
 
-[download](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER_MOT_SAMPLE_FILES.zip)
+[Download Motion Data](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER_MOT_SAMPLE_FILES.zip)
 
 ### Hardware
 For more details, please see [Make IMU and Controller](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-MOTIONER-IMU-and-Controller)
