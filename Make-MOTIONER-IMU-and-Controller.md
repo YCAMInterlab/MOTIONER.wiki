@@ -4,7 +4,7 @@
 #Make circuit(IMU and Controller)
 
 
-<h3 id="wiki-index">index</h3>
+<h3 id="wiki-index">Table of Contents</h3>
 
 * [Order](#Order)
 * [Solder Stencil mask](#Solder-Stencil-mask)
@@ -19,8 +19,8 @@
 
 <h2 id="wiki-Order">Order</h2>
 
-1. See [Parts list](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list)
-    * If it's possible, it's better to buy extra parts for the IMUs because fabrication with the reflow hotplate is a little difficult at first.
+1. See [Parts list](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list) for all the parts needed to make the MOTIONER system
+    * If you can, we advise buying extra parts for the IMUs because fabrication with the reflow hotplate is a little difficult at first.
 2. Download these Eagle files and order PCBs from your favorite PCB service.
 
 * For example, [FusionPCB](http://www.seeedstudio.com/depot/fusion-pcb-service-p-835.html)
