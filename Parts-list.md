@@ -2,7 +2,7 @@
 |---------|---------|---------|---------|---------|---------|---------|---------|---------|
 
 
-# Buying list(Parts / Material)
+# Parts List
 
 
 This is the parts list for the current version of MOTIONER.
