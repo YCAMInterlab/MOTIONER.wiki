@@ -2,7 +2,7 @@
 |---------|---------|---------|---------|---------|---------|---------|---------|---------|
 
 
-# Using MOTIONEr
+# Using MOTIONER
 
 
 <h3 id="wiki-index">Table of Contents</h3>
