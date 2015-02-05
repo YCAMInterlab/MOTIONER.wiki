@@ -88,23 +88,23 @@
     * If chips or ICs have moved out of place, pick them up and put them back again.
     * When you put ICs on the PCB, make sure to adjust the position to line up with the pins. Especially, MPU6050 and HMC5883L should place center of the pattern.
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/separate0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/separate0.jpg)
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/put0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/put0.jpg)
     
 3. Reflow PCB using the hot plate.
     1. Put your MOTIONERIMU PCB on the hot plate.
      
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat2.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat2.jpg)
 
     2. Pre-heat the PCB at 180C for 3 minute.
     3. Turn up the temperature to 230C.
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat0.jpg)
 
     4. Watch the solder paste.
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat1.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat1.jpg)
         
     5. After a few seconds, the solder paste will begin melting.
     6. When all solder paste has melted, wait 30 more seconds and then turn the hot plate off.
@@ -112,16 +112,16 @@
 4. Check to make sure there are no solder bridges connecting pins that shouldn't be connected.
     * Using a tester is the easiest way to find bridges.
      
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/check0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/check0.jpg)
     * If you find a bridge, remove it with the desoldering braid.
 
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/check1.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/check1.jpg)
 5. Solder pin sockets
     * 1x6pins
     * 2x3pins
     * 1x2pins
     * 
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/solder0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/solder0.jpg)
 
 
 [Back to top](#index)

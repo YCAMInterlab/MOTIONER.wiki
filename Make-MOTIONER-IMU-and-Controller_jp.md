@@ -88,23 +88,23 @@
     * パーツを置いたらピンセットでパーツの上から軽く押さえて固定します。
     * もしチップ部品やICがパターンからずれてしまった場合はピンセットで優しくずらして位置を合わせます。特にMPU6050とHMC5883Lに関しては確実にパターンの中心にパーツを置く様にしてください。
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/separate0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/separate0.jpg)
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/put0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/put0.jpg)
     
 3. ホットプレートで基板をリフローします。
     1. ホットプレートの上にパーツを乗せ終わった基板を置きます。
      
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat2.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat2.jpg)
 
     2. 180Cで3分間余熱（プレヒート）します。
     3. 温度を230Cに設定します。
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat0.jpg)
 
     4. クリームはんだを観察します。
     
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat1.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/heat1.jpg)
         
     5. 何秒かするとクリームはんだが溶け始めます。
     6. すべてのはんだが溶け切ったら、30秒間待ってからホットプレートの電源を切り、冷えるまで待ちます。
@@ -112,16 +112,16 @@
 4. 全てのピンにはんだのブリッジがない事を確認します。隣りあったピンとはんだで繋がっていないかチェックします。
     * テスターで全てのICの隣り合ったピン同士を調べるのが簡単です。中にはパターン上で繋がっているピン同士もあるため配線図も参照してください。
      
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/check0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/check0.jpg)
     * もしはんだブリッジを見つけた場合ははんだ吸い取り線で取り除きます。
 
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/check1.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/check1.jpg)
 5. ピンソケットを半田付けします。
     * 1x6ピン
     * 2x3ピン
     * 1x2ピン
     * 
-        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/solder0.JPG)
+        ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/solder0.jpg)
 
 
 [トップに戻る](#index)
