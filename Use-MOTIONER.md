@@ -21,7 +21,7 @@
 
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/CAN-bus-diagram.png)
 
-###Correspondance between joint names on OSC and body parts:###
+###Correlation between joint names and body parts in OSC data:###
 
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/JointNames_osc.png)
 
