@@ -5,10 +5,12 @@
 # Buying list(Parts / Material)
 
 
-This is the parts list for the current setup of MOTIONER. please give us your feedbacks if you know better ways/parts to build it.
+This is the parts list for the current version of MOTIONER.
+
+If you have any suggestions or recommendations on better parts or ways to build MOTIONER, please let us know!
 
 ### MOTIONERIMU  
-18x MOTIONERIMU are needed to capture a whole body. 
+18x MOTIONERIMU units are needed to capture a whole body. 
 
 |Parts                |Type                         |Package    |Amount      |Index on PCB board |our supplyer  |Notes   |
 |---------------------|-----------------------------|-----------|------------|-------------------|--------------|--------|
@@ -35,7 +37,7 @@ This is the parts list for the current setup of MOTIONER. please give us your fe
 |Resonator / 16MHz    |CERALOCK 16MHz / CSTCE16M0V53|3-SMD      |18          |Y1                 |[RS-online](http://jp.rs-online.com/web/p/ceramic-resonators/0283949/)|*[Digi-key](http://www.digikey.com/product-search/en?x=-1087&y=-71&lang=en&site=us&KeyWords=CSTCE16M0V53)|
 |Crystal / 16MHz      |FA-238 16MHz                 |4-SMD      |18          |Y2                 |[Akiduki](http://akizukidenshi.com/catalog/g/gP-02457/)|*[Digi-Key](http://www.digikey.com/product-search/en?mpart=FA-238%2016.0000MB-C3&vendor=114)|
 |Male pins 4pin       |S4B-PH-K-S                   |2mm pitch  |36           |JP1,7              |[Marutsu](http://www.marutsu.co.jp/shohin_54956/)|*[Digi-key](http://goo.gl/9Y1wc)|
-*Just for the reference outside Japan. We didn't buy/check them, but it seems they are the same parts(or can be alternative options).
+*These are just a reference if you are outside of Japan. We didn't buy/check them, but they seem similar to the same parts (or can be alternative options).
 
 ### MOTIONERController  
 1x MOTIONERController is needed to gather data from IMUs and send them via wifi.  
@@ -66,7 +68,7 @@ This is the parts list for the current setup of MOTIONER. please give us your fe
 
 <!-- JST PH connector, B2B-PH-K-S x 2, http://www.marutsu.co.jp/shohin_46624/ -->
 
-*Just for the reference outside Japan. We didn't buy or check them, but it seems they are the same parts(or can be alternative options).
+*These are just a reference if you are outside of Japan. We didn't buy/check them, but they seem similar to the same parts (or can be alternative options).
 
 ### Other
 Parts                    |Amount |URL          |
@@ -82,23 +84,22 @@ Battery charger 4xAA     |2      |[SparkFun](https://www.sparkfun.com/products/1
 * Sectional area of conductor : 0.05mm<sup>2</sup> - 0.22mm<sup>2</sup> (to use with the following connector contact)
 * Pins  : 4
 * Amount : 18
-* Length : Choice right length cables for your bone length. Generally it's between 100mm and 1200mm for each joints.
+* Length : Make sure to choose the right length cables for your bone length. Generally it's between 100mm and 1200mm for each joint.
 * Connector housing : JST PHR-4, [sengoku](http://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=3DJ2-TDDY), *[Digi-key](http://www.digikey.com/product-detail/en/PHR-4/455-1164-ND/608606)
 * Connector contact : JST SPH-002T-P0.5S, [sengoku](http://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=4DP2-TDDX), *[Digi-key](http://www.digikey.com/product-detail/en/SPH-002T-P0.5S/455-1127-1-ND/527358)
  
-*Just for the reference outside Japan. We didn't buy/check them, but it seems they are the same parts(or can be alternative options).
-
+*These are just a reference if you are outside of Japan. We didn't buy/check them, but they seem similar to the same parts (or can be alternative options).
 
 ### Case and base
 
 * Base  
 Countersunk head bolt M4, 1cm length x 72  
 Nut M4 x 72  
-Plexigrass(acrylic board)  
+Plexiglass (acrylic board)  
 
 * Case(Vacuum forming)  
 Sheet of plastic 300 x 450mm x 0.5mm x 3, [ACRYSUNDAY PG-1 S 0.5:PET](http://www.acrysunday.co.jp/products/pla_bord/06.html#1), [Yahoo shopping](http://store.shopping.yahoo.co.jp/diy-tool/a51-0418.html)  
-see check [wikipedia](http://en.wikipedia.org/wiki/Vacuum_forming)  and [google](https://www.google.co.jp/search?q=vacuum+forming+plastic) for materials also.
+Check [Wikipedia](http://en.wikipedia.org/wiki/Vacuum_forming)  and [Google](https://www.google.co.jp/search?q=vacuum+forming+plastic) for suggested materials and instructions.
 
 
 ### Strap
@@ -110,8 +111,8 @@ see check [wikipedia](http://en.wikipedia.org/wiki/Vacuum_forming)  and [google]
 
 Parts                    |Amount |Notes                                                       |
 -------------------------|-------|----------------------------------------------------------|
-Solder paste(Lead Free)  |1      |[SparkFun](https://www.sparkfun.com/products/10605)       |
-hotplate (*1)            |1      |[Amazon](http://www.amazon.co.jp/gp/product/B0016V45MG)   |
+Solder paste (Lead Free)  |1      |[SparkFun](https://www.sparkfun.com/products/10605)       |
+Hotplate (*1)            |1      |[Amazon](http://www.amazon.co.jp/gp/product/B0016V45MG)   |
 Precision pinset         |1      |[goot](http://www.goot.co.jp/detail.html?id=131&p=1&c=79)|
 0.3mm solder             |1      |                                                          |
 1.0mm solder             |1      |                                                          |
@@ -124,9 +125,9 @@ Cutting machine          |1      |[Silhouette CAMEO](http://silhouettejapan.jp/)
 Flux                     |1      |                                                          |
 Low-melting solder (*2)  |1      |                                                          |
 Crimping tool            |1      |[SparkFun](https://www.sparkfun.com/products/10219) for cable|
-Sewing machine(*3)       |1      |To make straps|
-Laser cutter(*4)         |1      |To make bases|
-Drill press(*5)          |1      |To make bases|
+Sewing machine (*3)      |1      |To make straps|
+Laser cutter (*4)        |1      |To make bases|
+Drill press (*5)         |1      |To make bases|
 Countersink bit for a drill press | 1 |To make countersunk hole|
 
 (*1) Adjustable temperature, up to 230C in maximum, flat plate, glass cover.
