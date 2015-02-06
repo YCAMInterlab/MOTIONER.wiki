@@ -21,7 +21,7 @@ The MOTIONER system includes 18 inertial measurement units (IMUs), one controlle
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/SytemChart.png)  
 You can choose where to send OSC motion data by setting the IP address and port number in the MOTIONER application.
 
-The IP address can be `localhost` or anywhere in the same network.
+The IP address can be `localhost` or anywhere else on the same network.
 
 ### IMU structure
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Overview/IMU-diagram.png)
