@@ -6,7 +6,7 @@
 <h2 id="Top">Low cost open source inertial motion capture system</h2>
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/MOTIONER.jpg)
 
-MOTIONER is a low cost inertial motion capture system developed for Reactor for Awareness in Motion (RAM) project at Yamaguchi Center for Arts in Media (YCAM). Using MOTIONER, you can capture, record and playback body movements, as well as send the data via OSC messages over a network. MOTIONER is designed to work with RAM Dance Toolkit using openFrameworks. It will also work with any creative coding environments that provides OSC. 
+MOTIONER is a low cost inertial motion capture system developed for the Reactor for Awareness in Motion (RAM) project at the Yamaguchi Center for Arts in Media (YCAM). Using MOTIONER, you can capture, record and playback body movements, as well as send the data via OSC messages over a network to a creative coding environment. MOTIONER is designed to work with RAM Dance Toolkit (openFrameworks). It will also work with any creative coding environments that provides OSC support. 
 
 The MOTIONER system is light-weight, low-stress, and provides low latency. Because it's a wearable inertial system, the sensors can be attached either inside or on the outside of clothing.
 
@@ -41,7 +41,7 @@ MOTIONER Arduino sketch and mbed code by YCAM InterLab and Yoshito Onishi are li
 
 ### Hardware
 
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">MOTIONER hardware related documents (Schematics, Eagle files, Solder Stencil Mask, Drawing of MOTIONER base, MOTIONER pcb board, vacuum case and strap)</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://interlab.ycam.jp/projects/ram" property="cc:attributionName" rel="cc:attributionURL">YCAM InterLab, Yoshito Onishi</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">MOTIONER hardware related documents (Schematics, Eagle files, Solder Stencil Mask, Drawing of MOTIONER base, MOTIONER PCB board, Vacuum case and strap)</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://interlab.ycam.jp/projects/ram" property="cc:attributionName" rel="cc:attributionURL">YCAM InterLab, Yoshito Onishi</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
 
 --
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">This Document</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://interlab.ycam.jp/projects/ram" property="cc:attributionName" rel="cc:attributionURL">YCAM InterLab, Yoshito Onishi</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
