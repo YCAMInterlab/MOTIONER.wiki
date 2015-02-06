@@ -84,7 +84,7 @@
 
 3. Wait 8~10 seconds. If you have setup everything correctly, one Skeleton will be available in the 3D viewer of the MOTIONER application. If not, make sure your Wi-Fi settings and XBee Wi-Fi settings are correct. Also make sure that the mbed program was uploaded correctly.
 
-4. Click the skeleton in the app, then stand **upright** and **face north** and press `CALIBRATE` button at right side in MOTIONER app (you might need an extra person to help you do this. **If your pose is wrong or you don't face north, you won't get good motion capture results.**
+4. Click the skeleton in the app, then stand **upright** and **face north** and press `CALIBRATE` button at right side in MOTIONER app (you might need an extra person to help you do this.) **If your pose is wrong or you don't face north, you won't get good motion capture results.**
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/mot0.png)
 
@@ -239,7 +239,7 @@ An example OSC message might look like the following.
 
 - Click a skeleton's bounding box in the 3D viewer.
 
-### To selsct a joint###
+### To select a joint###
 
 - Click a joint of a skeleton in the 3D viewer.
 
