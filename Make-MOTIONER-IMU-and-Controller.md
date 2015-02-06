@@ -42,8 +42,11 @@
     4. Press the "Process Job" button.
     
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle3.png)
-    5. FusionPCB needs the following files, so put them into one folder and archive them as .zip: `*.GTL` `*.GBL` `*.GTS` `*.GBS` `*.GTO` `*.GBO` `*.TXT`
+
+    5. FusionPCB needs the following files, so put them into one folder and archive them into a .zip file: `*.GTL` `*.GBL` `*.GTS` `*.GBS` `*.GTO` `*.GBO` `*.TXT`
+
     6. Go to the [FusionPCB site](http://www.seeedstudio.com/depot/fusion-pcb-service-p-835.html) and click "Choose File". Then attach the zip file from the previous step.
+
     7. Set PCB Thickness to 0.8 mm, the PCB Dimension is 5x5 cm, and Quantity to at least 20.
     
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/fusion0.png)
@@ -87,7 +90,7 @@
   5. Remove unused solder paste with the squeegee, oriented vertically.
       * Don't apply too much pressure with the squeegee because it can remove almost all the solder paste and soldering will fail.
 2. Place all the parts precisely on their pins.
-    * Place all capacitors, resistors, LEDs, resonators, crystals and ICs with referring Eagle PCB file.
+    * Place all capacitors, resistors, LEDs, resonators, crystals and ICs on the PCB while referring Eagle PCB file.
     * It's good to place smaller parts first. For example, 0.1uF capacitors.
     * Don't forget that LEDs and ICs have polarity and a specific direction that they must face.
     * After putting parts on the pattern, press them softly to fix them in place.
@@ -114,7 +117,7 @@
         
     5. After a few seconds, the solder paste will begin melting.
     6. When all solder paste has melted, wait 30 more seconds and then turn the hot plate off.
-    7. Either wait until the hot plate cools down to remove it, or wait at least 30 seconds and be very careful not to burn yourself or anything else.
+    7. Either wait until the hot plate cools down to remove it, or wait at least 30 seconds while being very careful not to burn yourself or anything else.
 4. Check to make sure there are no solder bridges connecting pins that shouldn't be connected.
     * Using a tester is the easiest way to find bridges.
      
@@ -195,7 +198,6 @@
 1. Upload Arduino/IMUDebug/IMUDebug.ino on your MOTIONERIMU.
 2. Open Serial Monitor in Arduino software.
 3. If you can see "calibration loaded from default values" at the bottom, your MOTIONERIMU is correctly working as an IMU. 
-4. Then go to Calibrate section.
 
 <h2 id="wiki-Calibrate">Calibrate</h2>
 
@@ -298,22 +300,24 @@ Now your MOTIONERIMU is ready.
 \* If you are Mac user, you can setup your XBee Wi-Fi using Serial terminal software (e.g. [CoolTerm.app](http://freeware.the-meiers.org/)).
 
 1. Make XBee Wi-Fi Explorer USB
-    * XBee Wi-Fi spends a lot of power on start up. So a normal USB bus can't supply enough power. We should add up to 470uF capacitor between VCC and GND pins for [Sparkfun XBee Explorer USB](https://www.sparkfun.com/products/8687)
+    * XBee Wi-Fi spends a lot of power on start up. So a normal USB bus can't supply enough power. You should add up to 470uF capacitor between VCC and GND pins for [Sparkfun XBee Explorer USB](https://www.sparkfun.com/products/8687)
 
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/xbee_explorer.png)
 
 
-2. Download the latest X-CTU from Digi International web site. Support > Diagnostics, Utilities and MIBs > X-CTU(from list) > Select this product > XCTU ver x.x.x.x installer.
+2. Download the latest X-CTU from [Digi International](http://www.digi.com/support/kbase/kbaseresultdetl?id=2125) web site. 
+    * Support > Diagnostics, Utilities and MIBs > X-CTU(from list) > Select this product > XCTU ver x.x.x.x installer.
 3. Connect our XBee Wi-Fi Explorer USB in Windows. The FTDI USB serial driver should automatically install.
 4. After installing the driver, launch X-CTU.
-5. Make sure to select the correct com port in PC Settings tab. We can see our USB serial com port number with DeviceManager.
+5. Make sure to select the correct com port in PC Settings tab. You can see our USB serial com port number with DeviceManager.
 6. Set the baudrate to 9600 and Press Test/Query.
 7. If modem connection is successful, then select ModemConfiguration tab.
 8. Press Read button and open MOTIONERXBeeWiFi.profile
 9. If you need to, set your own modem IP address (Default is 192.168.20.5).
 10. Press Write button.
     * If this fails, check com port and baudrate in PC settings tab.
-    * After write the settings once, set the baudrate to 115200.
+    * After writing the settings once, set the baudrate to 115200.
+
 [Back to top](#index)
 
 <h2 id="wiki-Prepare-cables">Prepare cables</h2>
