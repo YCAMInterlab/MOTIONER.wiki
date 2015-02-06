@@ -140,7 +140,7 @@
 <td></td>
 </tr>
 <tr>
-<td>Candle</td>
+<td>Lighter</td>
 <td>1</td>
 </tr>
 </table>
