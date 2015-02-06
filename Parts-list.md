@@ -136,7 +136,7 @@ Countersink bit for a drill press | 1 |To make countersunk hole|
 
 (*3) Needle and thread also work.
 
-(*4) Milling machine(like roland MDX series) also works.
+(*4) Milling machine (like a Roland MDX series) also works.
 
 
 --
