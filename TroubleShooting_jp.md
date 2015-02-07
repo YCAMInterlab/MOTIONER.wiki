@@ -8,7 +8,7 @@
 
 |エラー内容|考えられる原因|対応１|対応２|
 |---|---|---|---|
-|いずれかのMOTIONERIMUが光らない|・MOTIONERIMUコネクタの故障 <br> ・ケーブルがMOTIONERIMUから抜けかけている<br>・ケーブルがMOTIONERcontrollerから抜けかけている<br>・ケーブルの断線<br>・MOTIONERIMUの故障<br>・MOTIONERcontrollerの故<br>|該当するMOTIONERIMUとMOTIONERcontrollerが繋がる部分のケーブルの抜き差し|該当するMOTIONER IMUの交換|
+|いずれかのMOTIONERIMUが光らない|・MOTIONERIMUコネクタの故障<br>・ケーブルがMOTIONERIMUから抜けかけている<br>・ケーブルがMOTIONERcontrollerから抜けかけている<br>・ケーブルの断線<br>・MOTIONERIMUの故障<br>・MOTIONERcontrollerの故<br>|該当するMOTIONERIMUとMOTIONERcontrollerが繋がる部分のケーブルの抜き差し|該当するMOTIONER IMUの交換|
 |複数のMOTIONERIMUが光らない|・ケーブルがMOTIONERcontrollerから抜けかけている<br>・MOTIONERcontrollerの故障|該当する複数のMOTIONERIMUとMOTIONERcontrollerが繋がる部分のケーブルの抜き差し|-|
 
 *日本国外で購入する場合の参考です。これらのパーツではテストしていませんが、同じか互換性のある物です。
