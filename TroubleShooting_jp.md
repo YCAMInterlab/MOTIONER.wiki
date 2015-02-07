@@ -26,7 +26,11 @@
 |ボーンが前屈できない|・腰、背中、胸のいずれかのMOTIONERIMUのケーブルが抜けかけている<br>・腰、背中、胸のいずれかのMOTIONERIMUが不調|該当のMOTIONERIMUをチェック（ケーブルの抜けかけなど）|該当するMOTIONER IMUを交換|
 
 
-
+### MOTIONER 使用時に発生するトラブル
+|エラー内容                    |考えられる原因                 |対応１                            |対応２                            |
+|----------------------------|-----------------------------|---------------------------------|---------------------------------|
+|モーションデータをレコード出来ない|モーションデータをレコーディングする場合は、dataフォルダ内に「motion」フォルダがないとレコードできない|「motion」フォルダの作成|-|
+|motioner上で２人のデータが交互に表示される|actorの名前が重複している|名前をユニークなidに変更する|-|
 
 --
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">This Document</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://interlab.ycam.jp/projects/ram" property="cc:attributionName" rel="cc:attributionURL">YCAM InterLab, Yoshito Onishi</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
