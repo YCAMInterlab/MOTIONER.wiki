@@ -9,21 +9,21 @@
 |エラー内容                    |考えられる原因                 |対応１                            |対応２                            |
 |----------------------------|-----------------------------|---------------------------------|---------------------------------|
 |MOTIONER IMUが光らない|・MOTIONER IMUのコネクタの故障<br>・ケーブルがMOTIONER IMUから抜けかけている<br>・ケーブルの断線<br>・MOTIONER IMUの故障|ケーブルの交換|該当するMOTIONER IMUの交換|
-|ケーブルで繋がった複数のMOTIONER IMUが光らない|・ケーブルがMOTIONERcontrollerから抜けかけている<br>・MOTIONER controllerと繋がっているケーブルの断線<br>・MOTIONER controllerと繋がっているMOTIONER IMUの故障<br>・MOTIONER controllerのコネクタ部分の故障|MOTIONER IMUとMOTIONER controllerが繋がる部分のケーブルの抜き差し|・ケーブルの交換<br>・MOTIONER controllerと繋がるMOTIONER IMUの交換|
+|ケーブルで繋がった複数のMOTIONER IMUが光らない|・ケーブルがMOTIONER controllerから抜けかけている<br>・MOTIONER controllerと繋がっているケーブルの断線<br>・MOTIONER controllerと繋がっているMOTIONER IMUの故障<br>・MOTIONER controllerのコネクタ部分の故障|MOTIONER IMUとMOTIONER controllerが繋がる部分のケーブルの抜き差し|・ケーブルの交換<br>・MOTIONER controllerと繋がるMOTIONER IMUの交換|
 |全身のMOTIONERIMUが光らない|・バッテリー切れ<br>・MOTIONER controllerの電源コネクタの故障|バッテリーの交換|MOTIONER controllerの交換|
 
 
 ### キャリブレーション時に発生するトラブル
 |エラー内容                    |考えられる原因                 |対応１                            |対応２                            |
 |----------------------------|-----------------------------|---------------------------------|---------------------------------|
-|いずれかのMOTIONERIMUが光ってはいるがデータが来ない|MOTIONERIMUのリセットの失敗|コントローラーの電源の入り切り|該当MOTIONERIMUとMOTIONERcontrollerが繋がる部分のケーブルの抜き差し|
-|MOTIONERIMU用アプリケーションの画面でボーンの動きが途切れ途切れになる|バッテリー切れ|バッテリーの交換|-|
-|ボーンの一部が勝手にバタバタと高速で動いている|特定のMOTIONERIMUの設定ノード番号が被っている|MOTIONERIMUのノード番号確認(Arduinoのシリアルモニタ)書込み直し|MOTIONERIMUの交換|
-|電源を何度入れ直しても特定のノードが動かない|バッテリーの接触が悪い可能性が高い|バッテリーの交換|-|
-|動いてないのにボーンの一部が回転する|・fix positionにチェックが入ってる<br>・特定のノードのMOTIONERIMUが故障している|fix positionのチェックを外す|特定のノードのMOTIONERIMUを交換する|
-|動いていないのに特定のノードのみ勝手に動く|・そのノードのMOTIONERIMUに繋がるケーブルの確認<br>そのノードのセンサーの故障|特定のノードのMOTIONER IMUを交換する|-|
-|動きがねじれている|・場所の地場が悪く方位センサが正しく働いていない<br>・ケーブルが背中のMOTIONERIMUから抜けかけている<br>・背中のMOTIONERIMUが故障している|場所を変えてキャリブレーションを行う|背中のMOTIONERIMUを確認する|
-|ボーンが前屈できない|・腰、背中、胸のいずれかのMOTIONERIMUのケーブルが抜けかけている<br>・腰、背中、胸のいずれかのMOTIONERIMUが不調|該当のMOTIONERIMUをチェック（ケーブルの抜けかけなど）|該当のMOTIONERIMUを交換|
+|MOTIONERIMUが光ってはいるが一部のパーツ（腕、足など)のデータがアプリケーションに読み込まれない|MOTIONER IMUの起動時リセットの失敗|MOTIONER controllerの電源の入り切り|該当するMOTIONER IMUとMOTIONER controllerが繋がる部分のケーブルの抜き差し|
+|アプリケーション画面でボーンの動きが途切れ途切れになる|バッテリー切れ|バッテリーの交換|-|
+|アプリケーション画面で一部のパーツが勝手に高速で動いている|いずれかのMOTIONER IMUの設定ノード番号が被っている|・MOTIONER IMUのノード番号確認(Arduinoのシリアルモニタ)<br>・MOTIONER IMUへのノード番号 書込み直し|該当するMOTIONER IMUの交換|
+|電源を何度入れ直しても特定のパーツが動かない|・バッテリーの接触が悪い<br>・MOTIONER IMUの故障|バッテリーの交換|該当するMOTIONER IMUの交換|
+|動いてないのに一部のパーツがゆっくり回転する|・fix positionにチェックが入ってる<br>・MOTIONER IMUの故障|fix positionのチェックを外す|該当するMOTIONER IMUの交換|
+|動いていないのに特定のパーツが勝手に動く|・ケーブルがMOTIONER IMUから抜けかけている<br>・該当するMOTIONER IMUの故障|ケーブルの交換|該当するMOTIONER IMUの交換|
+|動きがねじれている|・キャリブレーションした場所の地場が悪く方位センサが正しく働いていない<br>・ケーブルが「背中のMOTIONER IMU」から抜けかけている<br>・「背中のMOTIONERIMU」が故障している|場所を変えてキャリブレーションを行う|・「背中のMOTIONER IMU」の確認<br>・ケーブルの交換|
+|ボーンが前屈できない|・腰、背中、胸のいずれかのMOTIONERIMUのケーブルが抜けかけている<br>・腰、背中、胸のいずれかのMOTIONERIMUが不調|該当のMOTIONERIMUをチェック（ケーブルの抜けかけなど）|該当するMOTIONER IMUを交換|
 
 
 
