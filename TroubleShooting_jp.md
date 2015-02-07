@@ -4,13 +4,13 @@
 
 #トラブルシューティング リスト
 
-### 電源をONにした時に発生するトラブル
+### MOTIONER 起動時（電源をONにした時）に発生するトラブル
 
 |エラー内容                    |考えられる原因                 |対応１                            |対応２                            |
 |----------------------------|-----------------------------|---------------------------------|---------------------------------|
-|いずれかのMOTIONERIMUが光らない|・MOTIONERIMUコネクタの故障<br>・ケーブルがMOTIONERIMUから抜けかけている<br>・ケーブルがMOTIONERcontrollerから抜けかけている<br>・ケーブルの断線<br>・MOTIONERIMUの故障<br>・MOTIONERcontrollerの故障<br>|該当するMOTIONERIMUとMOTIONERcontrollerが繋がる部分のケーブルの抜き差し|該当するMOTIONER IMUの交換|
-|複数のMOTIONERIMUが光らない|・ケーブルがMOTIONERcontrollerから抜けかけている<br>・MOTIONERcontrollerの故障|該当する複数のMOTIONERIMUとMOTIONERcontrollerが繋がる部分のケーブルの抜き差し|-|
-|全身のMOTIONERIMUが光らない|・バッテリー切れ<br>・MOTIONERcontroller電池コネクタの損傷|バッテリーの抜き差し|バッテリーの交換|
+|MOTIONER IMUが光らない|・MOTIONER IMUのコネクタの故障<br>・ケーブルがMOTIONER IMUから抜けかけている<br>・ケーブルの断線<br>・MOTIONER IMUの故障|ケーブルの交換|該当するMOTIONER IMUの交換|
+|ケーブルで繋がった複数のMOTIONER IMUが光らない|・ケーブルがMOTIONERcontrollerから抜けかけている<br>・MOTIONER controllerと繋がっているケーブルの断線<br>・MOTIONER controllerと繋がっているMOTIONER IMUの故障<br>・MOTIONER controllerのコネクタ部分の故障|MOTIONER IMUとMOTIONER controllerが繋がる部分のケーブルの抜き差し|・ケーブルの交換<br>・MOTIONER controllerと繋がるMOTIONER IMUの交換|
+|全身のMOTIONERIMUが光らない|・バッテリー切れ<br>・MOTIONER controllerの電源コネクタの故障|バッテリーの交換|MOTIONER controllerの交換|
 
 
 ### キャリブレーション時に発生するトラブル
