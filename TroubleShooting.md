@@ -1,7 +1,7 @@
 |[Overview](./Overview)|[System](System)|[Make circuit](./Make-MOTIONER-IMU-and-Controller)|[Make case+strap](./Make-case-and-strap)|[Wear](./wear-MOTIONER)|[Use](./Use-MOTIONER)|[Buying list](./Parts-list)|[Downloads](./Downloads)|[RAMproject](http://interlab.ycam.jp/en/projects/ram)|
 |---------|---------|---------|---------|---------|---------|---------|---------|---------|
 
-|[Troubleshooting](./TroubleShooting_jp)|[RAM project](http://interlab.ycam.jp/projects/ram)|
+|[Troubleshooting](./TroubleShooting)|[RAM project](http://interlab.ycam.jp/projects/ram)|
 |------------|------------|
 
 #Troubleshooting List
