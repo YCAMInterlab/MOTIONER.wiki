@@ -33,7 +33,7 @@ For more details, please see [Make IMU and Controller](https://github.com/YCAMIn
 
 ### other releases
 
-older releases of MOTIONER application & source codes are stored at [other releases]().
+you can find older releases of MOTIONER application & source codes stored at [other releases]().
 
 <h2 id="Licenses">Licenses</h2>
 
