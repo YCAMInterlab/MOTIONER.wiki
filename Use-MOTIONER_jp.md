@@ -82,20 +82,19 @@
 
 1.MOTIONERデバイス(IMUとController)の電源を入れてください.(Controllerに**7Vカら12V**の間の電圧でバッテリーもしくはACアダプタから正しく電源が供給されているか確認してください)。
 
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/ss0.png)
+
 2.MOTIONERアプリケーションを立ち上げます。
 
 - [こちら](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads_jp)からダウンロードしてください。
 
-![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/ss0.png)
-
-3.全てのセットアップが正しく出来ていた場合、デバイスに電源を投入してから約8~10秒後に、アプリケーション内の3Dビューにスケルトンが表示されます。
-接続時はまだキャリブレーションされていない状態なので、下記画像の様に崩れたスケルトンが表示されます。
-
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/calibaration0.png)
 
-4.スケルトンが表示されたら、そのスケルトンをマウスでクリックします。スーツの装着者は **まっすぐ北を向き、両手を降ろして直立** した状態で待機します。ウインドウ右端の方にあるパネルから`Calibration`ボタンをクリックします。 **装着者が正しいポージングを取っていなかった場合、装着者の動きと画面内のスケルトンの動きが上手く対応しません** 。確実に北を向いて直立しているか確かめてください。
+3.全てのセットアップが正しく出来ていた場合、デバイスに電源を投入してから約8~10秒後に、アプリケーション内の3Dビューにスケルトンが表示されます。接続時はまだキャリブレーションされていない状態なので、上記画像の様に崩れたスケルトンが表示されます。
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/calibaration1.png)
+
+4.スケルトンが表示されたら、そのスケルトンをマウスでクリックします。スーツの装着者は **まっすぐ北を向き、両手を降ろして直立** した状態で待機します。ウインドウ右端の方にあるパネルから`Calibration`ボタンをクリックします。 **装着者が正しいポージングを取っていなかった場合、装着者の動きと画面内のスケルトンの動きが上手く対応しません** 。確実に北を向いて直立しているか確かめてください。
 
 5.もし正しく動作しないMOTIONER IMUがあった場合、そのIMUの直前のケーブルを抜き差ししてみてください。
 
@@ -103,19 +102,17 @@
 
 <h2 id="Connect-to-other-applications">他のアプリケーションや環境に接続する</h2>
 
-### RAM Dance Toolkit
+## MOTIONERアプリケーションの設定
 
-1.MOTIONERアプリケーションでOSCの設定をします。
-
-  1. `Host` RAM Dance Toolkitで使用するMacやWindowsのIPアドレスです。
-  2. `port` RAM Dance Toolkitの`ramInitialize()`メソッドの引数と同じ値にしてください。
-  
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/mot1.png)
+
+1. `Host` RAM Dance Toolkitで使用するMacやWindowsのIPアドレスです。
+2. `port` RAM Dance Toolkitの`ramInitialize()`メソッドの引数と同じ値にしてください。
+
+### RAM Dance Toolkit
     
-2.RAM Dance Toolkitの設定
-    1. `ramInitialize()`の引数の値をMOTIONERアプリケーションのOSC OUT設定のポート番号と同じにしてください。
-  
-3.アクターを描画します。
+1. `ramInitialize()`の引数の値をMOTIONERアプリケーションのOSC OUT設定のポート番号と同じにしてください。
+2. アクターを描画します。
 
 
 ### openFrameworks
