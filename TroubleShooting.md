@@ -18,8 +18,8 @@
 |There is no light throughout entire MOTIONERIMU system|・The battery is dead<br>・The MOTIONER controller's power connection has failed|Replace the battery|Replace the MOTIONER controller|
 
 
-### キャリブレーション時に発生するトラブル
-|エラー内容                    |考えられる原因                 |対応１                            |対応２                            |
+### Calibration
+|Error Message                    |Possible Reasons                 |Solution 1                            |Solution 2                            |
 |----------------------------|-----------------------------|---------------------------------|---------------------------------|
 |MOTIONERIMUが光ってはいるが一部のパーツ（腕、足など)のデータがアプリケーションに読み込まれない|MOTIONER IMUの起動時リセットの失敗|MOTIONER controllerの電源の入り切り|該当するMOTIONER IMUとMOTIONER controllerが繋がる部分のケーブルの抜き差し|
 |アプリケーション画面でボーンの動きが途切れ途切れになる|バッテリー切れ|バッテリーの交換|-|
@@ -31,11 +31,11 @@
 |ボーンが前屈できない|・腰、背中、胸のいずれかのMOTIONERIMUのケーブルが抜けかけている<br>・腰、背中、胸のいずれかのMOTIONERIMUが不調|該当のMOTIONERIMUをチェック（ケーブルの抜けかけなど）|該当するMOTIONER IMUを交換|
 
 
-### MOTIONER 使用時に発生するトラブル
-|エラー内容                    |考えられる原因                 |対応１                            |
+### General MOTIONER Use
+|Error Message                    |Possible Reasons                |Solution 1                     |
 |----------------------------|-----------------------------|---------------------------------|
-|モーションデータをレコード出来ない|モーションデータをレコーディングする場合は、dataフォルダ内に「motion」フォルダがないとレコードできない|「motion」フォルダの作成|
-|motioner上で２人のデータが交互に表示される|actorの名前が重複している|名前をユニークなidに変更する|
+|Cannot record motion data|If you are trying to record data, make sure there is a folder called "motion" in your data folder|Create a "motion" folder in your data folder|
+|The motioner display is alternating between two actors' motion data|There are duplicate actor names|Change one of the names so that all actor's have unique IDs|
 
 --
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">This Document</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://interlab.ycam.jp/projects/ram" property="cc:attributionName" rel="cc:attributionURL">YCAM InterLab, Yoshito Onishi</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
