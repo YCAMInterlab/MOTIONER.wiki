@@ -7,13 +7,13 @@
 |[トラブルシューティング](./TroubleShooting_jp)|[RAM project](http://interlab.ycam.jp/projects/ram)|
 |------------|------------|
 
-#トラブルシューティング リスト
+#Troubleshooting List
 
 ### MOTIONER 起動時（電源をONにした時）に発生するトラブル
 
-|エラー内容                    |考えられる原因                 |対応１                            |対応２                            |
+|Error Message                    |Possible Reasons                 |Solution 1                            |Solution 2                            |
 |----------------------------|-----------------------------|---------------------------------|---------------------------------|
-|MOTIONER IMUが光らない|・MOTIONER IMUのコネクタの故障<br>・ケーブルがMOTIONER IMUから抜けかけている<br>・ケーブルの断線<br>・MOTIONER IMUの故障|ケーブルの交換|該当するMOTIONER IMUの交換|
+|MOTIONER IMU doesn't light up|・MOTIONER IMU connection failed<br>・MOTIONER IMU cable is missing<br>・MOTIONER IMU cable is disconnected<br>・MOTIONER IMU is broken|Replace the cable|Replace the broken MOTIONER IMU|
 |ケーブルで繋がった複数のMOTIONER IMUが光らない|・ケーブルがMOTIONER controllerから抜けかけている<br>・MOTIONER controllerと繋がっているケーブルの断線<br>・MOTIONER controllerと繋がっているMOTIONER IMUの故障<br>・MOTIONER controllerのコネクタ部分の故障|MOTIONER IMUとMOTIONER controllerが繋がる部分のケーブルの抜き差し|・ケーブルの交換<br>・MOTIONER controllerと繋がるMOTIONER IMUの交換|
 |全身のMOTIONERIMUが光らない|・バッテリー切れ<br>・MOTIONER controllerの電源コネクタの故障|バッテリーの交換|MOTIONER controllerの交換|
 
