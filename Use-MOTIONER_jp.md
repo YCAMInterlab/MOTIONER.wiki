@@ -256,16 +256,16 @@
 
 ###スケルトンの選択方法###
 
-- 画面上のスケルトンをマウスでクリックします。選択対象のスケルトンは青枠で表示されます。選択されたスケルトンは名前が赤色で表示されます。それ以外のスケルトンの名前は黒で表示されます。
-
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/select_skeleton0.png)
+
+- 画面上のスケルトンをマウスでクリックします。選択対象のスケルトンは青枠で表示されます。選択されたスケルトンは名前が赤色で表示されます。それ以外のスケルトンの名前は黒で表示されます。
 
 
 ### 関節(ジョイント)の選択方法###
 
-- 画面内のスケルトン上の関節をクリックします。選択対象の関節には赤枠が表示されます。選択された関節は赤く点滅します。
-
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/edit0.png)
+
+- 画面内のスケルトン上の関節をクリックします。選択対象の関節には赤枠が表示されます。選択された関節は赤く点滅します。
 
 ###基本設定###
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/inspector0.png)
@@ -289,18 +289,17 @@
 ###関節設定####
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui6.png)
 
-1. ジョイントを選択します。
-
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/edit0.png)
 
-2. 骨の長さを入力します。スーツの装着者の身体を計測して正しい値を入力してください。単位はセンチメートルです。
+1.ジョイントを選択します。
 
-![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/edit1.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/edit1.png)
 
-- `Enable Joint`: オフにすると選択したジョイントを使用（キャプチャ）しないようにします。使わないMotionerIMUがある場合はこちらのスイッチをオフにしてください。（例:手首、足首の動きはキャプチャする必要がないのでMotionerIMUを装着していない等。）
+2.骨の長さを入力します。スーツの装着者の身体を計測して正しい値を入力してください。単位はセンチメートルです。
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/joint_error1.png)
 
+- `Enable Joint`: オフにすると選択したジョイントを使用（キャプチャ）しないようにします。使わないMotionerIMUがある場合はこちらのスイッチをオフにしてください。（例:手首、足首の動きはキャプチャする必要がないのでMotionerIMUを装着していない等。）
 
 ###絶対位置設定###
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui7.png)
@@ -309,14 +308,14 @@
 
 ###色の設定###
 
-スケルトンの表示色を変更出来ます。複数のスケルトンが表示されている時に各スケルトンの識別を容易にするためなどに利用してください。
-
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/color0.png)
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/color1.png)
 
+スケルトンの表示色を変更出来ます。複数のスケルトンが表示されている時に各スケルトンの識別を容易にするためなどに利用してください。
 
 ###その他の設定###
+
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui8.png)
 
 - `Delete`: 選択中のスケルトンを削除します。設定ファイルも破棄されるので、必要な場合は先に保存してください。レコーディングデータのスケルトンも削除できます。
@@ -327,21 +326,19 @@
 
 ####関節（ジョイント）のエラー####
 
-スケルトンの設定で有効になっている関節がMotionerIMUのデータを受け取っていない場合、赤く点滅します。
-
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/joint_error0.png)
 
-MotionerIMUが正しく接続されているか、IMU、ケーブル等の物理的破損がないか、MotionerIMUに書き込まれているNode IDが正しいか等を選択してください。Motioner IMUを装着していない不要な関節な場合はその関節を選択して`Enable Joint`をオフにしてください。
+スケルトンの設定で有効になっている関節がMotionerIMUのデータを受け取っていない場合、赤く点滅します。
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/joint_error1.png)
 
+MotionerIMUが正しく接続されているか、IMU、ケーブル等の物理的破損がないか、MotionerIMUに書き込まれているNode IDが正しいか等を選択してください。Motioner IMUを装着していない不要な関節な場合はその関節を選択して`Enable Joint`をオフにしてください。
 
 ####MOTIONERスーツのエラー####
 
-スーツと正しく接続されていない場合、すべての関節が赤く点滅します。
-
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/skeleton_error0.png)
 
+スーツと正しく接続されていない場合、すべての関節が赤く点滅します。
 バッテリーが切れていないか、MOTIONER Controllerが破損していないか等を確認してください。
 
 [トップに戻る](#index)
