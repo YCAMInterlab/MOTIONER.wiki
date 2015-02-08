@@ -18,11 +18,11 @@
 ### Calibration
 |Error Message                    |Possible Reasons                 |Solution 1                            |Solution 2                            |
 |----------------------------|-----------------------------|---------------------------------|---------------------------------|
-|MOTIONERIMUが光ってはいるが一部のパーツ（腕、足など)のデータがアプリケーションに読み込まれない|MOTIONER IMUの起動時リセットの失敗|MOTIONER controllerの電源の入り切り|該当するMOTIONER IMUとMOTIONER controllerが繋がる部分のケーブルの抜き差し|
-|アプリケーション画面でボーンの動きが途切れ途切れになる|バッテリー切れ|バッテリーの交換|-|
-|アプリケーション画面で一部のパーツが勝手に高速で動いている|いずれかのMOTIONER IMUの設定ノード番号が被っている|・MOTIONER IMUのノード番号確認(Arduinoのシリアルモニタ)<br>・MOTIONER IMUへのノード番号 書込み直し|該当するMOTIONER IMUの交換|
-|電源を何度入れ直しても特定のパーツが動かない|・バッテリーの接触が悪い<br>・MOTIONER IMUの故障|バッテリーの交換|該当するMOTIONER IMUの交換|
-|動いてないのに一部のパーツがゆっくり回転する|・fix positionにチェックが入ってる<br>・MOTIONER IMUの故障|fix positionのチェックを外す|該当するMOTIONER IMUの交換|
+|Some of the MOTIONERIMUs are lighting up, but data is not being sent to the MONITOR application|MOTIONER IMU's power reset has failed|Turn the MOTIONER controller on and off|Disconnect and reconnect the cables connecting the MOTIONER IMU to the MOTIONER Controller|
+|Motion data coming into the application looks choppy|The battery power is low|Replace the battery|-|
+|Some of the joins are moving arbritrarily fast on the application screen|The setting of the node numbers didn't work correctly|・Check the MONITOR IMU node number (via the Arduino Serial port)<br>・Fix how the node numbre is written for the MONITOR IMU|Replace the MOTIONER IMU|
+|電源を何度入れ直しても特定のパーツが動かない|・The battery is low<br>・The MOTIONER IMU has failed|Replace the battery|Replace the MOTIONER IMU|
+|Some parts are either moving slowly or not moving at all|・The position is fixed<br>・TheMOTIONER IMU has failed|該当するMOTIONER IMUの交換|
 |動いていないのに特定のパーツが勝手に動く|・ケーブルがMOTIONER IMUから抜けかけている<br>・該当するMOTIONER IMUの故障|ケーブルの交換|該当するMOTIONER IMUの交換|
 |動きがねじれている|・キャリブレーションした場所の地場が悪く方位センサが正しく働いていない<br>・ケーブルが「背中のMOTIONER IMU」から抜けかけている<br>・「背中のMOTIONERIMU」が故障している|場所を変えてキャリブレーションを行う|・「背中のMOTIONER IMU」の確認<br>・ケーブルの交換|
 |ボーンが前屈できない|・腰、背中、胸のいずれかのMOTIONERIMUのケーブルが抜けかけている<br>・腰、背中、胸のいずれかのMOTIONERIMUが不調|該当のMOTIONERIMUをチェック（ケーブルの抜けかけなど）|該当するMOTIONER IMUを交換|
