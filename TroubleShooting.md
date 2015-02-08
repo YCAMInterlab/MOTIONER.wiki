@@ -22,10 +22,10 @@
 |Motion data coming into the application looks choppy|The battery power is low|Replace the battery|-|
 |Some of the joins are moving arbritrarily fast on the application screen|The setting of the node numbers didn't work correctly|・Check the MONITOR IMU node number (via the Arduino Serial port)<br>・Fix how the node numbre is written for the MONITOR IMU|Replace the MOTIONER IMU|
 |電源を何度入れ直しても特定のパーツが動かない|・The battery is low<br>・The MOTIONER IMU has failed|Replace the battery|Replace the MOTIONER IMU|
-|Some parts are either moving slowly or not moving at all|・The position is fixed<br>・TheMOTIONER IMU has failed|該当するMOTIONER IMUの交換|
-|動いていないのに特定のパーツが勝手に動く|・ケーブルがMOTIONER IMUから抜けかけている<br>・該当するMOTIONER IMUの故障|ケーブルの交換|該当するMOTIONER IMUの交換|
-|動きがねじれている|・キャリブレーションした場所の地場が悪く方位センサが正しく働いていない<br>・ケーブルが「背中のMOTIONER IMU」から抜けかけている<br>・「背中のMOTIONERIMU」が故障している|場所を変えてキャリブレーションを行う|・「背中のMOTIONER IMU」の確認<br>・ケーブルの交換|
-|ボーンが前屈できない|・腰、背中、胸のいずれかのMOTIONERIMUのケーブルが抜けかけている<br>・腰、背中、胸のいずれかのMOTIONERIMUが不調|該当のMOTIONERIMUをチェック（ケーブルの抜けかけなど）|該当するMOTIONER IMUを交換|
+|Some parts are either moving slowly or not moving at all|・The position is fixed<br>・TheMOTIONER IMU has failed|Uncheck the position so it is not fixed|Replace the MOTIONER IMU|
+|Some parts move freely without any motion from the user|・A cable connecting a MONITOR IMU to the MONITOR Controller is missing or broken<br>・The MOTIONER IMU has failed|Replace the cable|Replace the MOTIONER IMUの|
+|The movement looks twisted|・The calibration with the orientation sensor wasn't very good or is not working correctly<br>・The cable for the  MOTIONER IMU used on the back is missing or broken<br>・The MOTIONER IMU for the back has failed|Redo the calibration in a different location|・Make sure the cable for the MOTIONER IMU for the back is connected and is working. Replace if necessary|
+|A bone is unable to bend forward|・The waist, back or chest is missing a MOTIONER IMU connection <br>・The waist, back or chest MOTIONER IMU connection is bad|Check the appropriate MOTIONER IMU for a bad or missing cable|Replace the appropriate MOITONER IMU|
 
 
 ### General MOTIONER Use
