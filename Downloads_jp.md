@@ -39,6 +39,10 @@ MOTIONERアプリケーションでレコーディングしたベーシックな
 [ダウンロード](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_full_source_package.zip)
 
 
+### 過去のリリース
+
+過去のリリースは[other releases](/other-releases)に保存されています。
+
 
 <h2 id="Licenses">ライセンス</h2>
 
