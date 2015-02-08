@@ -239,10 +239,11 @@
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui4.png)
 
 - `1`: 3D表示の切り替え。3D表示をオフにする事によってGPUのリソースを節約する事が出来ます。
+- `2`: 環境設定を保存します。
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/simple0.png)
 
-- `2`: 環境設定を保存します。
+3D表示をオフにした状態。
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/ui_option0.png)
 
@@ -274,21 +275,14 @@
 
 - `Enter Name`: スケルトン(アクター)の名前です。任意の値を入力してください。
 - `Calibration`: キャリブレーションを実行します。 **まっすぐ北を向き、両手を降ろして直立した姿勢** の状態で実行する必要があります。
-- Left button: スケルトンの設定を読み込みます。
--  Middle button: スケルトンの設定を保存します。
--  Middle button: スケルトンの設定を別名で保存します。
 - `OSC Out`: 選択中のスケルトンのOSC送信のオンオフを切り替えます。
 
 ####スケルトンの設定保存####
 1. 左のアイコン:既存のスケルトンの設定を読み込みます。
 
-![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/load_xml1.png)
-
 2. 中央のアイコン:スケルトンの現在の設定を開かれているファイルに上書きします。
 
 3. 右のアイコン:スケルトンの現在の設定を新規ファイルに書き出します。
-
-![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/save_xml0.png)
 
 新しくスケルトンのデータを受け取った際は`xml/skeleton/default.xml`で初期化されます。
 既に個別の設定ファイルがある場合はそのファイルを開き、まだ無い場合はスケルトン（スーツ着用者）の名前、表示色、スーツ着用者の関節の長さ、使用しないジョイントなどを設定し、新規ファイルとして保存してください。
