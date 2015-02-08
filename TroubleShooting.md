@@ -9,13 +9,13 @@
 
 #Troubleshooting List
 
-### MOTIONER 起動時（電源をONにした時）に発生するトラブル
+### Issues with Starting MOTIONER （after you power it on)
 
 |Error Message                    |Possible Reasons                 |Solution 1                            |Solution 2                            |
 |----------------------------|-----------------------------|---------------------------------|---------------------------------|
 |MOTIONER IMU doesn't light up|・MOTIONER IMU connection failed<br>・MOTIONER IMU cable is missing<br>・MOTIONER IMU cable is disconnected<br>・MOTIONER IMU is broken|Replace the cable|Replace the broken MOTIONER IMU|
-|ケーブルで繋がった複数のMOTIONER IMUが光らない|・ケーブルがMOTIONER controllerから抜けかけている<br>・MOTIONER controllerと繋がっているケーブルの断線<br>・MOTIONER controllerと繋がっているMOTIONER IMUの故障<br>・MOTIONER controllerのコネクタ部分の故障|MOTIONER IMUとMOTIONER controllerが繋がる部分のケーブルの抜き差し|・ケーブルの交換<br>・MOTIONER controllerと繋がるMOTIONER IMUの交換|
-|全身のMOTIONERIMUが光らない|・バッテリー切れ<br>・MOTIONER controllerの電源コネクタの故障|バッテリーの交換|MOTIONER controllerの交換|
+|Multiple MOTIONER IMUs won't light up when connected|・A connection to the MOTIONER Controller is missing<br>・A MOTIONER controller cable is disconnected<br>・A MOTIONER IMU that is connected to the MOTIONER controller has failed<br>・There is a connection failure witin the MOTIONER controller|Carefully inspect the connections between the MONITOR IMUs and the MONITOR Controller |・Replace the cables<br>・Replace the connections between the MONITOR IMU and Monitor Controller|
+|There is no light throughout entire MOTIONERIMU system|・The battery is dead<br>・The MOTIONER controller's power connection has failed|Replace the battery|Replace the MOTIONER controller|
 
 
 ### キャリブレーション時に発生するトラブル
