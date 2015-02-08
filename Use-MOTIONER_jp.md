@@ -102,7 +102,7 @@
 
 <h2 id="Connect-to-other-applications">他のアプリケーションや環境に接続する</h2>
 
-## MOTIONERアプリケーションの設定
+### MOTIONERアプリケーションの設定
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/mot1.png)
 
