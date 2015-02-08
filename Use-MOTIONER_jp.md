@@ -106,8 +106,8 @@
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/mot1.png)
 
-1. `Host` RAM Dance Toolkitで使用するMacやWindowsのIPアドレスです。
-2. `port` RAM Dance Toolkitの`ramInitialize()`メソッドの引数と同じ値にしてください。
+1. `Host` RAM Dance ToolkitなどのMOTIONERのOSCデータを受信するMacやWindowsのIPアドレスです。
+2. `port` RAM Dance ToolkitなどのMOTIONERのOSCデータを受信するMacやWindowsのポート番号です。
 
 ### RAM Dance Toolkit
     
