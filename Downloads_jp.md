@@ -12,8 +12,7 @@
 
 詳しくは[こちら](https://github.com/YCAMInterlab/MOTIONER/wiki/Use-MOTIONER_jp)を参照してください。 
 
-* [MacOSX](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_app_osx.zip) (10.6+)
-
+* [MOTIONER 1.1.0 for OSX](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER-app_osx_v1_1_0.zip) (10.7+), updated on 8 Feb 2015
 * [Windows](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_app_windows.zip) (7)
 
 ### モーションデータ(.mot)
