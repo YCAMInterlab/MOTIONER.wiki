@@ -334,9 +334,24 @@
 
 <h2 id="wiki-Upload-mbed-program">mbedのプログラムをアップロードする</h2>
 
-1. mbedをコンピュータに接続します。`mbed/MOTIONERController_LPC1768.bin`をフラッシュメモリとして認識されたmbedに
-2. ドラッグアンドドロップします。
+1. mbedをコンピュータに接続します。`mbed/MOTIONERController_LPC1768.bin`と`mbed/settings.txt`をフラッシュメモリとして認識されたmbedにドラッグアンドドロップします。
 2. mbedのリセットボタンを押します。
+
+###Controllerの設定のカスタマイズ###
+
+`mbed/settings.txt`を編集することでControllerが接続するネットワーク、ControllerのIPアドレスなどを変更出来ます。変更が完了したら再度mbedにドラッグアンドドロップしてください。
+
+- Line 1: MotionerNet > Controllerを接続するコンピュータで作成するSSIDです。
+- Line 2: 192
+- Line 3: 168
+- Line 4: 2
+- Line 5: 1 > Line 2 ~4はControllerを接続するコンピュータのIPアドレスです。(例では192.168.2.1)
+- Line 6: 192
+- Line 7: 168
+- Line 8: 2
+- Line 9: 103 > Line 6 ~9はControllerのIPアドレスです。**２代目以降のControllerではLine 9の数字を104や105など、Line 4、0、255以外の異なる値に変更する必要があります。（例:192.168.2.104）**
+
+
 
 [トップに戻る](#index)
 

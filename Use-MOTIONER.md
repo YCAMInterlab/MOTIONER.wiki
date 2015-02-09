@@ -76,17 +76,21 @@
 
 <h2 id="Start-using-MOTIONER">Start using MOTIONER</h2>
 
-1. Turn on your MOTIONER device. (Make sure it is supplied with **at least 7V and under 12V** from a battery or an AC/DC adapter).
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/ss0.png)
 
-2.Launch the MOTIONER application.
+1. Turn on your MOTIONER device. (Make sure it is supplied with **at least 7V and under 12V** from a battery or an AC/DC adapter). **Never move your body as possible as you can while turning on power for Controller(8 ~ 10 seconds) otherwise Motiner IMU fail to launch.**
 
-- Download from [here](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads).
+2. Launch the MOTIONER application.
 
-3. Wait 8~10 seconds. If you have setup everything correctly, one Skeleton will be available in the 3D viewer of the MOTIONER application. If not, make sure your Wi-Fi settings and XBee Wi-Fi settings are correct. Also make sure that the mbed program was uploaded correctly.
+	- Download from [here](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads).
 
-4. Click the skeleton in the app, then stand **upright** and **face north** and press `CALIBRATE` button at right side in MOTIONER app (you might need an extra person to help you do this.) **If your pose is wrong or you don't face north, you won't get good motion capture results.**
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/calibaration0.png)
+
+3. Wait 8~10 seconds. If you have setup everything correctly, one Skeleton will be available in the 3D viewer of the MOTIONER application. If not, make sure your Wi-Fi settings and XBee Wi-Fi settings are correct. Also make sure that the mbed program was uploaded correctly. After connected to Controller, we can see ruined Skeleton as showed above because it isn't calibrated yet.
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/mot0.png)
+
+4. Click the skeleton in the app, then stand **upright** and **face north** and press `CALIBRATE` button at right side in MOTIONER app (you might need an extra person to help you do this.) **If your pose is wrong or you don't face north, you won't get good motion capture results.**
 
 5. If one of MOTIONER IMUs doesn't work, try unplugging and replugging the IMU cable.
 
@@ -94,18 +98,21 @@
 
 <h2 id="Connect-to-other-applications">Connecting MOTIONER to other applications</h2>
 
-### RAMDanceToolkit
 
-1. Setup OSC OUT for MOTIONER application
+### Setting MOTIONER app
 
-  1. `HOST` is the Mac or PC IP address which is running RAM Dance Toolkit
-  2. `PORT` is same value with int argument for ramInitialize(int);. This is 10000 by default.
-  
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/mot1.png)
-    
-2. Setup RAMDanceToolkit by calling `ramInitialize()` in your app's `setup()` method.  The argument for ramInitialize() is the same value which typed into `OSC OUT|PORT` in the  MOTIONER application. Again, this is 10000 by default.
+
+1. Setup OSC destination
+	1. `HOST` is the Mac or PC IP address which is running RAM Dance Toolkit or any other application to use MOTIONER
+	2. is the UPD port number which is opened by RAM Dance Toolkit or any other application to use MOTIONER
+
+
+### RAMDanceToolkit
+      
+1. Setup RAMDanceToolkit by calling `ramInitialize()` in your app's `setup()` method.  The argument for ramInitialize() is the same value which typed into `OSC OUT|PORT` in the  MOTIONER application. Again, this is 10000 by default.
   
-3. Try to draw an actor with the RAMDanceToolkit. More information about how to use the RAMDanceToolkit can be found on its [wiki](https://github.com/YCAMInterlab/RAMDanceToolkit/wiki/Overview).
+2. Try to draw an actor with the RAMDanceToolkit. More information about how to use the RAMDanceToolkit can be found on its [wiki](https://github.com/YCAMInterlab/RAMDanceToolkit/wiki/Overview).
 
 
 ### openFrameworks
@@ -213,6 +220,12 @@ An example OSC message might look like the following.
 
 - `PORT`: Incoming port for UDP socket which is using MOTIONER Controller. Normally we don't need to change this value.
 
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/ui_skeleton0.png)
+
+- `Orientation-Y`: Rotate all skeletons。Use this setting to join actual north direction and screen center direction.
+- `Auto Reset`: To set this value, automatically rest skeleton's position if the skeleton get out from this range.If the value is `0` , do nothing.
+- `Fix Position`: Fix all skeleton's position to center.
+
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui2.png)
 
 - `1`: Start recording.
@@ -231,44 +244,94 @@ An example OSC message might look like the following.
 - `1`: Toggle 3D Viewer. If we turn off 3D view, we can save some GPU resources.
 - `2`: Save preferences.
 
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/simple0.png)
+
+Exaple for turn off 3D rendering.
+
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/ui_option0.png)
+
+- `Lowpass`: Apply lowpass filter to skeleton.
+- `Move Lights`: Move lights automatically. Turn on this button if you feel difficult to recognize Skeleton's form.
+
 [Back to top](#index)
 
 <h2 id="Skeleton-settings">Skeleton settings</h2>
 
 ###To select a skeleton###
 
-- Click a skeleton's bounding box in the 3D viewer.
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/select_skeleton0.png)
+
+- Click a skeleton's bounding box in the 3D viewer. Target skelton(mouse over) is enclosed by blue rect. The name for selected skeleton is displayed by red color and other names are displayed by black.
 
 ### To select a joint###
 
-- Click a joint of a skeleton in the 3D viewer.
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/edit0.png)
+
+- Click a joint of a skeleton in the 3D viewer. Target joint(mouse over) is enclosed by red circle. Selected joint flush by red color.
 
 ###Skeleton general settings###
-![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui5.png)
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/inspector0.png)
 
 - `ENTER NAME`: Type in a name for the skeleton.
 - `CALIBRATE`: Calibrate current skeleton. NOTE: **The actor should face north and stand still when clicking the CALIBRATE button.**
+
+####スケルトンの設定保存####
 - Left button: Load a skeleton's settings.
 -  Middle button: Save current skeleton's settings.
 -  Right button: Save current skeleton's settings with another file name.
 
+When we received new skeleton data, the skeleton is inited by `xml/skeleton/default.xml`.
+If you have any existing skeleton setting, open it. If no, edit skeleton's name, color, joint length(body size) and unuse joints and save the setting into new file. Calibation data also save into a setting file, so if you saved your setting aftter calibrate your skeleton, you need not to re-calibrate it while take your MOTIONER suit off.
+
 ###Joint settings####
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui6.png)
 
-1. Select a skeleton's joint.
-2. Measures joint length of a actor and bone length. The unit is in centimeters.
-- `DISABLE JOINT`: Stop capturing motion data for a selected joint.
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/edit0.png)
+
+1.Select a skeleton's joint.
+
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/edit1.png)
+
+2.Measures joint length of a actor and bone3.  length. The unit is in centimeters.
+
+- `Enable joint`: If turn off this button, stop capturing motion data for a selected joint. Turn off this button if you don't need Motioner IMU for some joints. (e.g. You don't need to capture both your wrists and you haven't worn Motiner IMU for your wrists, then turn off this button.)
 
 ###Global position settings###
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui7.png)
 
-- `RESET`: Move current skeleton's position to the slider's position.
+- `RESET`: Move current skeleton's position to the slider's position. Use this function if your skeleton moved outside of screen.
+
+###色の設定###
+
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/color0.png)
+
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/color1.png)
+
+You can cnahge skeleton's color. Use this function for easy to recognize more than two skeletons.
 
 ###Additional settings###
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui8.png)
 
-- `OSC OUT`: Toggle current skeleton's OSC output.
-- `DELETE`: Remove current skeleton.
+- `DELETE`: Remove current skeleton. If you need your skeleton's setting, sava it before press this button because it also will be disposed. You can also delete recorded skeleton data.
+
+###各種エラー###
+
+####Joint Error####
+
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/joint_error0.png)
+
+A joint which is enabled by setttings but has no responce will flush by red color.
+
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/joint_error1.png)
+
+Check whether your Motioner IMU is connected correctly, isn't damaged IMU or cables or is ritten correct Node ID into IMU. If you haven't worn IMU bacause you don't need it, select the joint and turn off `Enable Joint` button.
+
+####Controller error####
+
+![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/skeleton_error0.png)
+
+If you lost responce from Motioner Cnotroller, all joints flush by red color. Make sure you have enough battery power or no damage on Controller.
+
 
 [Back to top](#index)
 
