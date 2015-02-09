@@ -80,7 +80,7 @@
 
 <h2 id="Start-using-MOTIONER">MOTIONERを使う</h2>
 
-1.MOTIONERデバイス(IMUとController)の電源を入れてください.(Controllerに**7Vカら12V**の間の電圧でバッテリーもしくはACアダプタから正しく電源が供給されているか確認してください)。
+1.MOTIONERデバイス(IMUとController)の電源を入れてください.(Controllerに**7Vカら12V**の間の電圧でバッテリーもしくはACアダプタから正しく電源が供給されているか確認してください)。**電源を入れるときに体を動かしていると動かしていた場所のMotioner IMUが起動しないため、電源を入れるときは出来るだけ体を動かさないように注意してください。**
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/ss0.png)
 
@@ -90,7 +90,7 @@
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/calibaration0.png)
 
-3.全てのセットアップが正しく出来ていた場合、デバイスに電源を投入してから約8~10秒後に、アプリケーション内の3Dビューにスケルトンが表示されます。接続時はまだキャリブレーションされていない状態なので、上記画像の様に崩れたスケルトンが表示されます。
+3.全てのセットアップが正しく出来ていた場合、デバイスに電源を投入してから約8~10秒後に、アプリケーション内の3Dビューにスケルトンが表示されます。表示されない場合はコンピュータのWiFの設定、MOTIONER ConttollerとXBee-WiFiの設定が正しいか、確認してください。また、接続直後はキャリブレーションされていない状態なので、上記画像の様に崩れたスケルトンが表示されます。
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/calibaration1.png)
 
