@@ -78,7 +78,7 @@
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/ss0.png)
 
-1. Turn on your MOTIONER device. (Make sure it is supplied with **at least 7V and under 12V** from a battery or an AC/DC adapter). **Never move your body as possible as you can while turning on power for Controller(8 ~ 10 seconds) otherwise Motiner IMU fail to launch.**
+1. Turn on your MOTIONER device. (Make sure it is supplied with **at least 7V and under 12V** from a battery or an AC/DC adapter). **Never move your body when turing on the power for the Controller. Wait at least 8-10 seconds until the Controller has fully started, otherwise the Monitor IMUs will fail to launch**
 
 2. Launch the MOTIONER application.
 
@@ -86,7 +86,7 @@
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/calibaration0.png)
 
-3. Wait 8~10 seconds. If you have setup everything correctly, one Skeleton will be available in the 3D viewer of the MOTIONER application. If not, make sure your Wi-Fi settings and XBee Wi-Fi settings are correct. Also make sure that the mbed program was uploaded correctly. After connected to Controller, we can see ruined Skeleton as showed above because it isn't calibrated yet.
+3. Wait 8~10 seconds. If you have setup everything correctly, one Skeleton will be available in the 3D viewer of the MOTIONER application. If not, make sure your Wi-Fi settings and XBee Wi-Fi settings are correct. Also make sure that the mbed program was uploaded correctly. After connected to Controller, we can see unfixed Skeleton as showed above because it isn't calibrated yet.
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/mot0.png)
 
