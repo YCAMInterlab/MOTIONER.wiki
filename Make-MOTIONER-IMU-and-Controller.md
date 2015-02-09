@@ -300,13 +300,13 @@ We can change the network SSID and IP address for connecting to the MOTIONER Con
 - Line 2: 192
 - Line 3: 168
 - Line 4: 2
-- Line 5: 1 > Line 2 ~ 4 combine to make the IP used by the MOTIONER application to connect to the Contoller.(e.g. 192.168.2.1)
+- Line 5: 1 > Line 2 ~ 4 combine to make the IP used by the MOTIONER application to connect to the Contoller. (e.g. 192.168.2.1)
 - Line 6: 192
 - Line 7: 168
 - Line 8: 2
 - Line 9: 103 > Line 6 ~9 combine to make the IP address for controller. 
 
-**You need to change line 9 to any unique number except 0, 1 and 255 for connecting a subsequent controller.（e.g. 192.168.2.104**
+**You need to change line 9 to any unique number except 0, 1 and 255 for connecting a subsequent controller.（e.g. 192.168.2.104) **
 
 [Back to top](#index)
 
