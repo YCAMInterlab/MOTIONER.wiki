@@ -292,19 +292,21 @@ Now your MOTIONERIMU is ready.
 1. Plug mbed to your Mac/PC and drag and drop `mbed/MOTIONERController_LPC1768.bin` and `mbed/settings.txt` to your mbed, which you should be able to see as a moutable drive on your computer.
 2. Press reset button on mbed.
 
-###Customize controller settings###
+### Customize controller settings
 
-To edit `mbed/settings.txt`, we can change the network SSID and IP address for connecting Controller and Controller's IP address. After edit this file, drag and drop it into your mbed.
+We can change the network SSID and IP address for connecting to the MOTIONER Controller by editing the `mbed/settings.txt` file.  After editing this file, drag and drop it into your mbed folder.
 
-- Line 1: MotionerNet > SSID created by PC/Mac to connect Contoller.
+- Line 1: MotionerNet > SSID created by PC/Mac to connect to Contoller.
 - Line 2: 192
 - Line 3: 168
 - Line 4: 2
-- Line 5: 1 > Line 2 ~ 4 are IP for MOTIONER application to connect Contoller.(e.g. 192.168.2.1)
+- Line 5: 1 > Line 2 ~ 4 combine to make the IP used by the MOTIONER application to connect to the Contoller.(e.g. 192.168.2.1)
 - Line 6: 192
 - Line 7: 168
 - Line 8: 2
-- Line 9: 103 > Line 6 ~9 are IP addres for controller. **Need to change line 9 to unique number except 0, 1 and 255 to connect second and subsequent controller.（e.g. 192.168.2.104）**
+- Line 9: 103 > Line 6 ~9 combine to make the IP address for controller. 
+
+**You need to change line 9 to any unique number except 0, 1 and 255 for connecting a subsequent controller.（e.g. 192.168.2.104**
 
 [Back to top](#index)
 
