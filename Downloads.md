@@ -9,6 +9,8 @@ For more details, please see page [Use](https://github.com/YCAMInterlab/MOTIONER
 
 * [Windows](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_app_windows.zip) (7)
 
+Windows needs [Visual C++ Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=30679). If Visual studio 2012 is not installed your windows, please select your language and download x86 version & install it.
+
 ### Motion Data (.mot)
 
 Basic motion data samples recorded by MOTIONER application.
