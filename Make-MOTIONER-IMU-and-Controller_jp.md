@@ -12,14 +12,14 @@
 <h3 id="wiki-index">目次</h3>
 
 * [基板、パーツを注文する](#wiki-Order)
-* [はんだステンシルマスクを作成する](#Solder-Stencil-mask)
-* [実装](#Build)
-* [Arduinoのスケッチをアップロードする](#Upload-Arduino-sketch)
-* [キャリブレーションする](#Calibrate)
-* [MOTIONER IMUファームウェアをアップロードする](#FormwareUpload)
-* [mbedのプログラムをアップロードする](#Upload-mbed-program)
-* [XBee Wi-Fiをセットアップする](#Setup-XBee-Wi-Fi)
-* [ケーブルを作成する](#Prepare-cables)
+* [はんだステンシルマスクを作成する](#wiki-Solder-Stencil-mask)
+* [実装](#wiki-Build)
+* [Arduinoのスケッチをアップロードする](#wiki-Upload-Arduino-sketch)
+* [キャリブレーションする](#wiki-Calibrate)
+* [MOTIONER IMUファームウェアをアップロードする](#wiki-FormwareUpload)
+* [mbedのプログラムをアップロードする](#wiki-Upload-mbed-program)
+* [XBee Wi-Fiをセットアップする](#wiki-Setup-XBee-Wi-Fi)
+* [ケーブルを作成する](#wiki-Prepare-cables)
 
 <!-- * [Connect all devices](#Connect-all-devices) -->
 
