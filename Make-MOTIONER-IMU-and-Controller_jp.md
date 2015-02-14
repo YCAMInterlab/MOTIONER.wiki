@@ -26,11 +26,12 @@
 <h2 id="wiki-Order">基板、パーツを注文する</h2>
 
 1. パーツを注文します。詳しくは[パーツリスト](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list)を参照してください。
-	* ホットプレートを用いてのリフロー作業は慣れるまで少し難しい為、各パーツとも多めに購入する事をお勧めします。
+	* 基盤の実装注文を行う場合も、自作する場合も、各パーツとも多めに購入する事をお勧めします。
 
 2. MOTIONERのEagleファイルをダウンロードし、お使いのPCBサービスで基板を注文してください。
 
-* 下記は[FusionPCB](http://www.seeedstudio.com/depot/fusion-pcb-service-p-835.html)サービスの場合の一例です。
+<!--* 下記は[FusionPCB](http://www.seeedstudio.com/depot/fusion-pcb-service-p-835.html)サービスの場合の一例です。-->
+* [FusionPCB](http://www.seeedstudio.com/depot/fusion-pcb-service-p-835.html)を利用する場合
     1. [seeedstudio.com](http://www.seeedstudio.com/)のサイトから[Eagleデザーンルール](http://www.seeedstudio.com/depot/datasheet/Fusion-eagle.zip)をダウンロードします。
     2. `MOTIONERIMU.brd`をEagleで開きます。
     
@@ -56,7 +57,18 @@
     11. `Add to Cart`をクリックし、全ての注文を確定してください。
     12. 多くの場合は2週間程度で基板が到着します。
 
-[トップに戻る](#index)
+* [P板.com](http://www.p-ban.com/)を利用する場合
+    * 基盤製造注文
+        1. P板.comのページに行き、1-Click 見積もりボタンを押します。
+        2. 以下の画像のように、記入欄に記入します。（製造枚数、リピート製造枚数、レジスト色は任意に設定してください）
+        3. コースを選んで注文手続きに進んでください。
+    * 実装注文
+        1. P板.comのページに行き、1-Click 見積もりボタンを押します。
+        2. 基盤製造注文の記入に加えて、以下の画像のように記入してください。（実装枚数は任意に設定してください）
+        3. コースを選んで注文手続きに進んでください。
+        4. 注文手続きの際、製造ファイル登録の箇所でファイルを選択をクリックして、◯◯をアップロードしてください。
+        5. 実装ファイル登録の箇所で、「部品リスト」では◯◯を、「実装図」では◯◯を、メタルマスク用ガーバーデータでは◯◯をアップロードしてください。
+[トップに戻る](#wiki-index)
 
 <h2 id="wiki-Solder-Stencil-mask">はんだステンシルマスクを作成する</h2>
 
@@ -129,7 +141,7 @@
         ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pcb/solder0.jpg)
 
 
-[トップに戻る](#index)
+[トップに戻る](#wiki-index)
 
 <h2 id="wiki-Upload-Arduino-sketch">Arduinoのスケッチをアップロードする</h2>
 
@@ -268,7 +280,7 @@
         1. 画面上に現れる赤い四角形が、MOTIONER IMUの動きに合わせて動いていたら成功です。
         2. 赤い四角形が全く動かない場合は、キャリブレーションを始めからやり直してください。
 
-[トップに戻る](#index)
+[トップに戻る](#wiki-index)
 
 <h2 id="wiki-FormwareUpload">MOTIONERIMUファームウェアをアップロードする</h2>
 <!--### MOTIONERIMUファームウェアをアップロードします。-->
@@ -304,7 +316,7 @@
 
 これでMOTIONER IMUを使う準備ができました。
 
-[トップに戻る](#index)
+[トップに戻る](#wiki-index)
 
 <!--<h2 id="wiki-Calibrate">キャリブレーションする</h2>-->
 <!---->
@@ -353,7 +365,7 @@
 
 
 
-[トップに戻る](#index)
+[トップに戻る](#wiki-index)
 
 <h2 id="wiki-Setup-XBee-Wi-Fi">XBee Wi-Fiをセットアップする</h2>
 
@@ -377,7 +389,7 @@
     * もし失敗したらcom portとbaudrateをPC settingsタブから確認します。
     * MOTIONER IMUのデフォルトのbaudrateは115200のため、一度書き込み終をした後はbaudrateから115200を選択する必要があります。
 
-[トップに戻る](#index)
+[トップに戻る](#wiki-index)
 
 <h2 id="wiki-Prepare-cables">ケーブルを作成する</h2>
 [パーツリスト](https://github.com/YCAMInterlab/MOTIONER/wiki/Parts-list)にケーブルの本数と長さが記載されています。
@@ -393,7 +405,7 @@
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/cable.png)
 
 
-[トップに戻る](#index)
+[トップに戻る](#wiki-index)
 
 --
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">This Document</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://interlab.ycam.jp/projects/ram" property="cc:attributionName" rel="cc:attributionURL">YCAM InterLab, Yoshito Onishi</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
