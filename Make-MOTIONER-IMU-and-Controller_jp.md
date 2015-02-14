@@ -65,11 +65,11 @@
             ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pban0.png)
         3. コースを選んで注文手続きに進んでください。
 
-            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pban1.png)
-
     * 実装注文
         1. P板.comのページに行き、1-Click 見積もりボタンを押します。
         2. 基盤製造注文の記入に加えて、以下の画像のように記入してください。（実装枚数は任意に設定してください）
+
+            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pban1.png)
         3. コースを選んで注文手続きに進んでください。
         4. 注文手続きの際、製造ファイル登録の箇所でファイルを選択をクリックして、◯◯をアップロードしてください。
         5. 実装ファイル登録の箇所で、「部品リスト」では◯◯を、「実装図」では◯◯を、メタルマスク用ガーバーデータでは◯◯をアップロードしてください。
