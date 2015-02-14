@@ -11,7 +11,7 @@
 
 <h3 id="wiki-index">目次</h3>
 
-* [基板、パーツを注文する](#Order)
+* [基板、パーツを注文する](#wiki-Order)
 * [はんだステンシルマスクを作成する](#Solder-Stencil-mask)
 * [実装](#Build)
 * [Arduinoのスケッチをアップロードする](#Upload-Arduino-sketch)
