@@ -62,7 +62,7 @@
         1. P板.comのページに行き、1-Click 見積もりボタンを押します。
         2. 以下の画像のように、記入欄に記入します。（製造枚数、リピート製造枚数、レジスト色は任意に設定してください）
             
-            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pban0.png)
+            ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/eagle2.png)
         3. コースを選んで注文手続きに進んでください。
 
             ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pban1.png)
