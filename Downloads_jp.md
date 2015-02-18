@@ -12,8 +12,10 @@
 
 詳しくは[こちら](https://github.com/YCAMInterlab/MOTIONER/wiki/Use-MOTIONER_jp)を参照してください。 
 
-* [MOTIONER 1.1.01 for OSX](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER-app_osx_v1_1_01.zip) (10.7+), updated on 9 Feb 2015
-* [Windows](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_app_windows.zip) (7)
+* [MOTIONER 1.1.01 for OSX](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER-app_osx_v1_1_01.zip)
+ (10.7+, 5MB, updated on 9 Feb 2015)
+* [MOTIONER 1.1.01 for Windows](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER-app_win_v1_1_01.zip)
+(Windows 7+, 19.1MB, updated on 18 Feb 2015)
 
 Windowsバージョンをご使用になる場合で、Visual Studio 2012がインストールされていない場合は、[Visual C++ 再頒布可能パッケージ](https://www.microsoft.com/ja-JP/download/details.aspx?id=30679)をインストールする必要があります。言語を選択し、x86バージョンのものをインストールしてください。
 
@@ -38,7 +40,8 @@ MOTIONERアプリケーションでレコーディングしたベーシックな
 
 ### フルソースコードパッケージ
 
-[ダウンロード](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_full_source_package.zip)
+[MOTIONER_v1_1_0.zip](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER_full_source_package.zip)
+(Mac OS 10.7+, Windows7+, OF0.7.4+, 107.1MB)
 
 
 ### 過去のリリース
