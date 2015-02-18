@@ -46,7 +46,7 @@ MOTIONERアプリケーションでレコーディングしたベーシックな
 
 ### 過去のリリース
 
-過去のリリースは[other releases](/other-releases)に保存されています。
+過去のリリースは[other releases](other releases)に保存されています。
 
 
 <h2 id="Licenses">ライセンス</h2>
