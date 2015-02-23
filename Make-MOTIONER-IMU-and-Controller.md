@@ -61,6 +61,20 @@
     11. Click "Add to Cart" to place the order.
     12. It normally takes about 2 weeks for the PCBs to arrive.
 
+* You can also use [P板.com](http://www.p-ban.com/)
+    * Ordering foundational material
+        1. Go to [P板.com](http://www.p-ban.com/) and click on the 1-Click button.
+        2. As shown in the following image, fill the text fields accordingly
+		 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pban0.png) 
+        3. Proceed to check out 
+	4. When checking out, when you are asked about the production file registration, please upload the `MOTIONERIM U_pban.zip`
+    * Ordering implementation material
+        1. Go to [P板.com](http://www.p-ban.com/) and click on the 1-Click button.
+        2. As shown in the following image, fill the text fields accordingly
+		![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pban1.png)         
+        3. Proceed to check out 
+        4. When checking out, when you are asked about the implementation file, use MOTIONERIMU_pban_Implementation / partslist.xls for the "parts list". Use the MOTIONERIMU_pban_Implementation / MOTIONER + IMU_face layout.pdf for "Implementation Figure". Finally, please upload the MOTIONERIMU_pban_Implementation / fabricationData.zip in the Gerber data for the metal mask.
+
 [Back to top](#index)
 
 <h2 id="wiki-Solder-Stencil-mask">Solder Stencil mask</h2>
