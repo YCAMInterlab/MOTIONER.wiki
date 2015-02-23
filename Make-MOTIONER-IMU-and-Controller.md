@@ -234,7 +234,7 @@
 	3. When you have finished rotating, switch the position of the MOTIONER IMU and clips and repeat for 3 different locations.
 	![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate3.png)
 	4. Rotate IMU 
-        5. Our goal is to make the biggest sphere. This sketch is based on [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial). See link also.
+	5. Our goal is to make the biggest sphere. This sketch is based on [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial). See link also.
         6. If you got enough points, press ENTER/RETURN then calibrated data will be written to the MOTIONERIMU's internal EEPROM.
         7. You can reset calibration by pressing the 'r' key anytime.
     4. Open Processing/AcceCalibration/AcceCalibration.pde
