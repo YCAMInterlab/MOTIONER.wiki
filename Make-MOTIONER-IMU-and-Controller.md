@@ -208,14 +208,14 @@
     1. First create the base
         1. Prepare the [360 degree rotation stepper motor](http://akizukidenshi.com/catalog/g/gM-01969/), [Grip](http://www.askul.co.jp/p/8484484/), and MDF(3mm thick)
         2. Make a hole in the MDF as shown below
-		![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+		![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate0.png)
         3. Stick the MDF and the clip together
-		![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+		![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate1.png)
         4. Secure the MOTIONER IMU to the base
     2. Next prepare the Arduino
         1. Prepare the Arduino Uno, [Button Switch](http://akizukidenshi.com/catalog/g/gP-02561/), Jumper Wire, [12kΩ Resistor](http://akizukidenshi.com/catalog/g/gR-25123/) and [Breadboard](http://akizukidenshi.com/catalog/g/gP-05294/)
         2. Connect the servo motor and Arduino Uno to the breadboard as shown below
-               ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/isp0.png)
+               ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate2.png)
         3. Open the MOTIONER/Arduino/calibration folder and open calibrationServo.ino
         4. Connect the Arduino Uno to the computer.
         5. Choose Tools > Board > "Arduino Uno".
@@ -230,10 +230,13 @@
     3. Open Processing/MagnCalibration/MagnCalibration.pde
         0. Set `SERIAL_PORT_NUM` in the sketch to the correct one.
         1. Run the sketch.
-        2. Rotate IMU 
-            * Our goal is to make the biggest sphere. This sketch is based on [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial). See link also.
-        3. If you got enough points, press ENTER/RETURN then calibrated data will be written to the MOTIONERIMU's internal EEPROM.
-        4. You can reset calibration by pressing the 'r' key anytime.
+        2. If you are using the pedestal for calibration, you can secure the MOTIONER IMU like in the following image. You can rotate the MOTIONER IMU by pressing the switch to move it 1 and 1/2 revolutions.  
+	3. When you have finished rotating, switch the position of the MOTIONER IMU and clips and repeat for 3 different locations.
+	![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate3.png)
+	4. Rotate IMU 
+        5. Our goal is to make the biggest sphere. This sketch is based on [RazorAHRS Extended magnetometer calibration](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs/wiki/Tutorial). See link also.
+        6. If you got enough points, press ENTER/RETURN then calibrated data will be written to the MOTIONERIMU's internal EEPROM.
+        7. You can reset calibration by pressing the 'r' key anytime.
     4. Open Processing/AcceCalibration/AcceCalibration.pde
         0. Set `SERIAL_PORT_NUM` in the sketch to correct one.
         1. Run the sketch.
