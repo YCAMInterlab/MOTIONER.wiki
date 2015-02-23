@@ -67,7 +67,7 @@
         2. As shown in the following image, fill the text fields accordingly
 		 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/pban0.png) 
         3. Proceed to check out 
-	4. When checking out, when you are asked about the production file registration, please upload the `MOTIONERIM U_pban.zip`
+        4. When checking out, when you are asked about the production file registration, please upload the `MOTIONERIM U_pban.zip`
     * Ordering implementation material
         1. Go to [P板.com](http://www.p-ban.com/) and click on the 1-Click button.
         2. As shown in the following image, fill the text fields accordingly
