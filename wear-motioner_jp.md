@@ -53,7 +53,7 @@ MOTIONERとベルトを繋ぐ。
 <td>ベルト</td><td>背中90cm---上腕ジョイント左17cm左右---胸右45cm左右</td>
 </tr>
 <tr>
-<td>ケーブル</td><td> [L-COLLAR]—40cm—[R-COLLAR]—30cm—[CHEST]—70cm---[</td>
+<td>ケーブル</td><td> [L-COLLAR]---40cm---[R-COLLAR]---30cm---[CHEST]---70cm---[</td>
 </tr>
 </table>
 <td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/s-5.jpg"></td>
@@ -77,11 +77,11 @@ MOTIONERとベルトを繋ぐ。
 <table border>
 <tr>
 <td>ベルト</td>
-<td>上腕左32cm--前腕左32cm---前腕左32cm---手左21cm</td>
+<td>上腕左32cm---前腕左32cm---前腕左32cm---手左21cm</td>
 </tr>
 <tr>
 <td>ケーブル</td>
-<td>[L-WRIST]—40cm—[L-ELBOW]—30cm—[L-SHOULDER]—70cm---[</td>
+<td>[L-WRIST]---40cm---[L-ELBOW]---30cm---[L-SHOULDER]---70cm---[</td>
 </tr>
 <tr>
 <td>ベルト</td>
@@ -89,7 +89,7 @@ MOTIONERとベルトを繋ぐ。
 </tr>
 <tr>
 <td>ケーブル</td>
-<td>[R-WRIST]—40cm—[R-ELBOW]—30cm—[R-SHOULDER]—70cm---[</td>
+<td>[R-WRIST]---40cm---[R-ELBOW]---30cm---[R-SHOULDER]---70cm---[</td>
 </tr>
 </table>
 <td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/s-2.jpg"></td>
@@ -103,7 +103,7 @@ MOTIONERとベルトを繋ぐ。
 </tr>
 <tr>
 <td>ケーブル</td>
-<td>[L-ANKLE]—60cm—[L-ANKLE]—20cm—[L-HIP]—60cm---[</td>
+<td>[L-ANKLE]---60cm---[L-ANKLE]---20cm---[L-HIP]---60cm---[</td>
 </tr>
 <tr>
 <td>ベルト</td>
@@ -111,7 +111,7 @@ MOTIONERとベルトを繋ぐ。
 </tr>
 <tr>
 <td>ケーブル</td>
-<td>ケーブル[R-ANKLE]—60cm—[R-KNEE]—20cm—[R-HIP]—60cm---[</td>
+<td>ケーブル[R-ANKLE]---60cm---[R-KNEE]---20cm---[R-HIP]---60cm---[</td>
 </tr>
 </table>
 <td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/s-3.jpg"></td>
