@@ -45,7 +45,6 @@ MOTIONERとベルトを繋ぐ。
 </tr>
 </table>
 <td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/1-1.jpg"></td>
-<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/s-4.jpg"></td>
 
 ###背部
 <table border>
