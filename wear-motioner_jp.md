@@ -19,9 +19,23 @@
 
 <h2 id="wiki-Make-preparation">
 1. 準備</h2>
--
+
 MOTIONERとベルトを繋ぐ。
 体の部位ごとにケーブルを繋ぐ。
+<table border>
+<tr>
+<td>(25)</td><td>25mm幅ベルクロループ</td>
+</tr>
+<tr>
+<td>(50)</td><td>50mm幅ベルクロループ</td>
+</tr>
+<tr>
+<td>取付フック</td><td>取付hook用25mm幅ベルクロフック</td>
+</tr>
+<tr>
+<td>]---XXcm---[</td><td>ケーブルの長さ</td>
+</tr>
+</table>
 
 ###腰部
 <table border>
@@ -50,7 +64,7 @@ MOTIONERとベルトを繋ぐ。
 <table border>
 <tr>
 <td>ベルト</td>
-<td>(25)80cm-[NECK] / 取付hock12cm-[ABDOMEN] / 取付hock12cm-[HIP]</td>
+<td>(25)80cm-[NECK] / 取付hook12cm-[ABDOMEN] / 取付hook12cm-[HIP]</td>
 </tr>
 <tr>
 <td>ケーブル</td>
@@ -86,7 +100,7 @@ MOTIONERとベルトを繋ぐ。
 <table border>
 <tr>
 <td>ベルト</td>
-<td>(25)29cm-[L-ANKLE]-取り付けhock / (25)90cm-[L-ANKLE] / (25)45cm-[L-HIP]</td>
+<td>(25)29cm-[L-ANKLE]-取り付けhook / (25)90cm-[L-ANKLE] / (25)45cm-[L-HIP]</td>
 </tr>
 <tr>
 <td>ケーブル</td>
@@ -94,7 +108,7 @@ MOTIONERとベルトを繋ぐ。
 </tr>
 <tr>
 <td>ベルト</td>
-<td>ベルト(25)29cm-[R-ANKLE]-取り付けhock / (25)90cm-[R-ANKLE] / (25)45cm-[R-HIP]</td>
+<td>ベルト(25)29cm-[R-ANKLE]-取り付けhook / (25)90cm-[R-ANKLE] / (25)45cm-[R-HIP]</td>
 </tr>
 <tr>
 <td>ケーブル</td>
