@@ -23,7 +23,7 @@
 
 ###下記図のとおりに各IMUとコントローラーをケーブルで接続してください。###
 
-![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/CAN-bus-diagram.png)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/wear-motioner/0-1.jpg)
 
 ###体の部位とMOTIONERアプリケーション内やOSCメッセージでの関節名との対応は下記の通りです。###
 
