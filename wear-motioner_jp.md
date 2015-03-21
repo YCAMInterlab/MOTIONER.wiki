@@ -56,9 +56,8 @@ MOTIONERとベルトを繋ぐ。
 <td>ケーブル</td><td> [L-COLLAR]—40cm—[R-COLLAR]—30cm—[CHEST]—70cm---[</td>
 </tr>
 </table>
-
-<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/s-1.jpg"></td>
-<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/head.jpg"></td>
+<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/s-5.jpg"></td>
+<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/torso.jpg"></td>
 
 ###頭部
 <table border>
@@ -71,8 +70,8 @@ MOTIONERとベルトを繋ぐ。
 <td>[NECK]---60cm---[ABDOMEN]—50cm---[HIP]---50cm---[</td>
 </tr>
 </table>
-<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/s-5.jpg"></td>
-<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/torso.jpg"></td>
+<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/s-1.jpg"></td>
+<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/head.jpg"></td>
 
 ###上肢(手腕)左右
 <table border>
