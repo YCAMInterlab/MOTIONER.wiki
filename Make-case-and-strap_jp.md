@@ -162,31 +162,11 @@
 * ストレッチマジックテープ（ループ）幅25mmのカット数
 <table border>
 <tr>
-<td>90cm</td>
-<td>1</td>
-</tr>
-<tr>
-<td>80cm</td>
-<td>1</td>
-</tr>
-<tr>
-<td>45cm</td>
-<td>2</td>
-</tr>
-<tr>
 <td>32cm</td>
-<td>2</td>
-</tr>
-<tr>
-<td>30cm</td>
 <td>4</td>
 </tr>
 <tr>
 <td>29cm</td>
-<td>4</td>
-</tr>
-<tr>
-<td>24cm</td>
 <td>2</td>
 </tr>
 <tr>
@@ -195,19 +175,19 @@
 </tr>
 <tr>
 <td>17cm</td>
-<td>4</td>
+<td>2</td>
+</tr>
+<tr>
+<td>12cm</td>
+<td>2</td>
 </tr>
 </table>
 
 * ストレッチマジックテープ（ループ）幅50mmのカット数
 <table border>
 <tr>
-<td>105cm</td>
-<td>1</td>
-</tr>
-<tr>
-<td>80cm</td>
-<td>1</td>
+<td>90cm</td>
+<td>2</td>
 </tr>
 <tr>
 <td>60cm</td>
@@ -219,20 +199,23 @@
 <table border>
 <tr>
 <td>12cm</td>
-<td>6</td>
+<td>4</td>
+</tr>
+<tr>
+<td>10cm</td>
+<td>2</td>
 </tr>
 <tr>
 <td>5cm</td>
-<td>8</td>
+<td>7</td>
 </tr>
 <tr>
 <td>3cm</td>
-<td>45</td>
+<td>30</td>
 </tr>
 </table>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
-
 <h2 id="wiki-Make-sew">2,縫う</h2>
 1,各パーツの長さに合わせてマジックテープ（フック／ループ）を切ります。<br/>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro2.jpg"><br/>
@@ -244,16 +227,55 @@
 マジックテープ（フック）の角を切って丸みを作ります。<br/>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/sewing.png"><br/>
 <img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro1.jpg"><br/>
-4,胸のパーツはVサインの角度くらいで重ねて縫います。<br/>
-<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/Vsign.jpg"><br/>
-5,太もも、胸、腰の片方のフックをループの端に重なるように縫いつけます。<br/>
-6,完成したストラップに名前を書いておくと、取り付ける際に便利です。<br/>
+4,太もも、胸、腰の片方のフックをループの端に重なるように縫いつけます。<br/>
+5,完成したストラップに名前を書いておくと、取り付ける際に便利です。<br/>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
-<h2 id="wiki-Make-overallview">3,全体図</h2>
-注）IMUの名前は、動きを取得する身体の部位の名前であるため、ストラップをつける実際の部位の名前とは異なります。<br /><br />
-<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03chart.jpg"><br />
-<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03.jpg"><br />
+
+
+-
+<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/hok.jpg"></td>
+フック表記
+<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/Velcrolink.jpg"></td>
+リング表記
+
+###25mm幅ストレッチマジックテープ（ループ）
+頭80cmcm
+上腕ジョイント右17cm
+上腕ジョイント左17cm
+上腕右32cm
+上腕左32cm
+前腕右32cm
+前腕左32cm
+手右21cm
+手左21cm
+足右29cm
+足左29cm
+<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-1.jpg"></td>
+
+###50mm幅ストレッチマジックテープ（ループ）
+大腿ベルト左60cm
+大腿ベルト右60cm
+<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-4.jpg"></td>
+
+###25mm幅マジックテープ（フック）
+取り付け(hock)12cm
+<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-3.jpg"></td>
+
+##25mm幅ストレッチマジックテープ（ループ）異型
+胸右45cm
+胸左45cm
+大腿用ジョイント右45cm
+大腿用ジョイント左45cm
+<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-2.jpg"></td>
+
+###50mm幅ストレッチマジックテープ（ループ）異型
+腰90cm
+<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-6.jpg"></td>
+
+###50mm+25mm幅ストレッチマジックテープ（ループ）異型
+背中90cm-24cm
+<td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-5.jpg"></td>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
