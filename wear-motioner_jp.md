@@ -106,7 +106,7 @@ MOTIONERとベルトを繋ぐ。
 </tr>
 <tr>
 <td>ベルト</td>
-<td>ベルト(25)29cm-[R-ANKLE]-取り付けhook / (25)90cm-[R-ANKLE] / (25)45cm-[R-HIP]</td>
+<td>(25)29cm-[R-ANKLE]-取り付けhook / (25)90cm-[R-ANKLE] / (25)45cm-[R-HIP]</td>
 </tr>
 <tr>
 <td>ケーブル</td>
