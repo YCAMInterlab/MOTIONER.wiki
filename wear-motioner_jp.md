@@ -98,7 +98,7 @@ MOTIONERとベルトを繋ぐ。
 <table border>
 <tr>
 <td>ベルト</td>
-<td>(25)下肢ジョイント29cm-[L-ANKLE]-(取り付けhook) / (25)90cm-[L-ANKLE] / (25)45cm-[L-HIP]</td>
+<td>(25)大腿用ジョイント29cm-[L-ANKLE]-(取り付けhook) / (25)90cm-[L-ANKLE] / (25)45cm-[L-HIP]</td>
 </tr>
 <tr>
 <td>ケーブル</td>
@@ -106,7 +106,7 @@ MOTIONERとベルトを繋ぐ。
 </tr>
 <tr>
 <td>ベルト</td>
-<td>(25)下肢ジョイント29cm-[R-ANKLE]-(取り付けhook) / (25)90cm-[R-ANKLE] / (25)45cm-[R-HIP]</td>
+<td>(25)大腿用ジョイント29cm-[R-ANKLE]-(取り付けhook) / (25)90cm-[R-ANKLE] / (25)45cm-[R-HIP]</td>
 </tr>
 <tr>
 <td>ケーブル</td>
