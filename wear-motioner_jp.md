@@ -30,7 +30,7 @@ MOTIONERとベルトを繋ぐ。
 <td>(50)</td><td>50mm幅ベルクロループ</td>
 </tr>
 <tr>
-<td>取付フック</td><td>取付hook用25mm幅ベルクロフック</td>
+<td>(取付フック)</td><td>取付hook用25mm幅ベルクロフック</td>
 </tr>
 <tr>
 <td>]---XXcm---[</td><td>ケーブルの長さ</td>
@@ -49,7 +49,7 @@ MOTIONERとベルトを繋ぐ。
 ###背部
 <table border>
 <tr>
-<td>ベルト</td><td>背中90cm---上腕ジョイント左17cm左右---胸右45cm左右</td>
+<td>ベルト</td><td>(50)背中90cm---(25)上腕ジョイント左17cm左右---(25)胸45cm左右</td>
 </tr>
 <tr>
 <td>ケーブル</td><td> [L-COLLAR]---40cm---[R-COLLAR]---30cm---[CHEST]---70cm---[</td>
@@ -62,7 +62,7 @@ MOTIONERとベルトを繋ぐ。
 <table border>
 <tr>
 <td>ベルト</td>
-<td>(25)80cm-[NECK] / 取付hook12cm-[ABDOMEN] / 取付hook12cm-[HIP]</td>
+<td>(25)80cm-[NECK] / (取付hook)12cm-[ABDOMEN] / (取付hook)12cm-[HIP]</td>
 </tr>
 <tr>
 <td>ケーブル</td>
@@ -76,7 +76,7 @@ MOTIONERとベルトを繋ぐ。
 <table border>
 <tr>
 <td>ベルト</td>
-<td>上腕左32cm---前腕左32cm---前腕左32cm---手左21cm</td>
+<td>(25)上腕左32cm---(25)前腕左32cm---(25)前腕左32cm---(25)手左21cm</td>
 </tr>
 <tr>
 <td>ケーブル</td>
@@ -84,7 +84,7 @@ MOTIONERとベルトを繋ぐ。
 </tr>
 <tr>
 <td>ベルト</td>
-<td>上腕右32cm--前腕右32cm---前腕右32cm---手右21cm</td>
+<td>(25)上腕右32cm--(25)前腕右32cm---(25)前腕右32cm---(25)手右21cm</td>
 </tr>
 <tr>
 <td>ケーブル</td>
@@ -98,7 +98,7 @@ MOTIONERとベルトを繋ぐ。
 <table border>
 <tr>
 <td>ベルト</td>
-<td>(25)29cm-[L-ANKLE]-取り付けhook / (25)90cm-[L-ANKLE] / (25)45cm-[L-HIP]</td>
+<td>(25)29cm-[L-ANKLE]-(取り付けhook) / (25)90cm-[L-ANKLE] / (25)45cm-[L-HIP]</td>
 </tr>
 <tr>
 <td>ケーブル</td>
@@ -106,7 +106,7 @@ MOTIONERとベルトを繋ぐ。
 </tr>
 <tr>
 <td>ベルト</td>
-<td>(25)29cm-[R-ANKLE]-取り付けhook / (25)90cm-[R-ANKLE] / (25)45cm-[R-HIP]</td>
+<td>(25)29cm-[R-ANKLE]-(取り付けhook) / (25)90cm-[R-ANKLE] / (25)45cm-[R-HIP]</td>
 </tr>
 <tr>
 <td>ケーブル</td>
