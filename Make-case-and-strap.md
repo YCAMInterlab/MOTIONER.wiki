@@ -112,71 +112,53 @@
 
 <h2 id="wiki-Make-straptop">How to make the straps for MOTIONER</h2>
 
-* [1. Things to prepare](#Make-sprepare)
-* [2. Velcro measurements](#Make-tapecut)
-* [3. Sewing](#Make-sew)
-* [4. Overall view](#Make-overallview)
 
-<h2 id="wiki-Make-sprepare">1. Things to prepare</h2>
+-
+<h2 id = "wiki-Make-straptop"> # MOTIONER strap of how to make </h2>
+
+<h3 id = "wiki-index"> Table of Contents </h3>
+
+* [0, shall be prepared] (# Make-sprepare)
+* [1, length of Velcro necessary] (# Make-tapecut)
+* [2, sew] (# Make-sew)
+
+<h2 id ="wiki-Make-sprepare">0,shall be prepared </h2>
 <table border="0">
 <tr>
-<td>Elastic Velcro (loop) 25mm</td>
-<td>10m</td>
+<td> stretch Velcro (loop) width 25mm </td>
+<td> 10m </td>
 </tr>
 <tr>
-<td>Elastic Velcro (loop) 50mm</td>
-<td>10m</td>
+<td> stretch Velcro (loop) width 50mm </td>
+<td> 10m </td>
 </tr>
 <tr>
-<td>Velcro (hook) 25mm</td>
-<td>10m</td>
+<td> Velcro (hook) width 25mm </td>
+<td> 10m </td>
 </tr>
 <tr>
-<td>Sewing needle or sewing machine</td>
-<td>1</td>
+<td> sewing needle or sewing machine </td>
+<td> 1 </td>
 </tr>
 <tr>
-<td>String</td>
-<td></td>
+<td> thread </td>
+<td> </td>
 </tr>
 <tr>
-<td>Lighter</td>
-<td>1</td>
+<td> candles </td>
+<td> 1 </td>
 </tr>
 </table>
-
-[Back to make the strap top](#Make-straptop) | [Back to top](#index)
-
-<h2 id="wiki-Make-tapecut">2. Velcro measurements</h2>
+<h2 id="wiki-Make-sprepare">2. Velcro measurements</h2>
 Note: Velcros length depends on the size of the body. Please use this list as a reference.
 * Elastic Velcro (loop) 25mm
 <table border>
 <tr>
-<td>90cm</td>
-<td>1</td>
-</tr>
-<tr>
-<td>80cm</td>
-<td>1</td>
-</tr>
-<tr>
-<td>45cm</td>
-<td>2</td>
-</tr>
-<tr>
 <td>32cm</td>
-<td>2</td>
-</tr>
-<tr>
-<td>30cm</td>
 <td>4</td>
 </tr>
 <tr>
 <td>29cm</td>
-<td>4</td>
-</tr>
-<tr>
-<td>24cm</td>
 <td>2</td>
 </tr>
 <tr>
@@ -185,19 +167,20 @@ Note: Velcros length depends on the size of the body. Please use this list as a 
 </tr>
 <tr>
 <td>17cm</td>
-<td>4</td>
+<td>2</td>
+</tr>
+<tr>
+<td>12cm</td>
+<td>2</td>
 </tr>
 </table>
+
 
 * Elastic Velcro (loop) 50mm
 <table border>
 <tr>
-<td>105cm</td>
-<td>1</td>
-</tr>
-<tr>
-<td>80cm</td>
-<td>1</td>
+<td>90cm</td>
+<td>2</td>
 </tr>
 <tr>
 <td>60cm</td>
@@ -209,43 +192,83 @@ Note: Velcros length depends on the size of the body. Please use this list as a 
 <table border>
 <tr>
 <td>12cm</td>
-<td>6</td>
+<td>4</td>
+</tr>
+<tr>
+<td>10cm</td>
+<td>2</td>
 </tr>
 <tr>
 <td>5cm</td>
-<td>8</td>
+<td>7</td>
 </tr>
 <tr>
 <td>3cm</td>
-<td>45</td>
+<td>30</td>
 </tr>
 </table>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
-<h2 id="wiki-Make-sew">3. Sewing</h2>
+<h2 id="wiki-Make-sew">2,Sew</h2>
 1. Trim the Velcro (hook and loop) down to the size that fit the each part.<br/>
-<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro2.jpg"><br/>
+<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro2.jpg"><br>
 
 2. Burn the edge of the cut Velcro to prevent it from fraying.<br/>
-<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro3.jpg"><br/>
+<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro3.jpg"><br>
 
-3. Position the edge of the hook (around 5mm) to the edge of the loop (around 5mm) and sew them. **Using a sewing machine will be faster.**  <br/>
-<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/sewing.png"><br/>
-<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro1.jpg"><br/>
-4. Sew the Velcro for the chest part into a v-shape<br/>
-<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/Vsign.jpg"><br/>
-5. The hooks for the thigh, chest and waist should be sewed in the edge of each loop.<br/>
-6. It is a good tip to write down the name of the body parts where each strap will be placed. <br/>
+3. Position the edge of the hook (around 5mm) to the edge of the loop (around 5mm) and sew them. **Using a sewing machine will be faster.**  <br>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/sewing.png"><br>
+<img src="https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/velcro1.jpg"><br>
 
-[Back to make the strap top](#Make-straptop) | [Back to top](#index)
-<h2 id="wiki-Make-overallview">4. Overall view</h2>
-Note: Names of IMUs are different from names of body parts where the straps are attached.<br/>
-
-<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03chart.jpg"><br/>
-<img src="http://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-suit03.jpg"><br/>
+4. Thighs, chest, waist  sew a hook at the end of the loop.<br>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
 
+-
+<td> <img src = "https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/hok.jpg"> </td>
+Hook notation
+<td> <img src = "https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/Velcrolink.jpg"> </td>
+Ring notation
+
+### 25mm width stretch Velcro (loop)
+Head 80cmcm
+Upper arm joint right 17cm
+Upper arm joint left 17cm
+Upper arm right 32cm
+Upper arm left 32cm
+Forearm right 32cm
+Forearm left 32cm
+Hand right 21cm
+Tehidari 21cm
+Foot right 29cm
+Foot left 29cm
+<td> <img src = "https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-1.jpg"> </td>
+
+### 50mm width stretch Velcro (loop)
+Thigh belt left 60cm
+Thigh belt right 60cm
+<td> <img src = "https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-4.jpg"> </td>
+
+### 25mm width Velcro (hook)
+Mounting (hock) 12cm
+<td> <img src = "https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-3.jpg"> </td>
+
+## 25mm width stretch Velcro (loop) atypical
+Chest right 45cm
+Munehidari 45cm
+Joint right 45cm for thigh
+Joint left 45cm for thigh
+<Td> <img src = "https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-2.jpg"> </td>
+
+### 50mm width stretch Velcro (loop) atypical
+Waist 90cm
+<td> <img src = "https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-6.jpg"> </td>
+
+### 50mm + 25mm width stretch Velcro (loop) atypical
+Back 90cm-24cm
+<td> <img src = "https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-5.jpg"> </td>
+
+[Back to make the strap top] (# Make-straptop) | [Back to top] (#index)
 --
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">This Document</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://interlab.ycam.jp/projects/ram" property="cc:attributionName" rel="cc:attributionURL">YCAM InterLab, Yoshito Onishi</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
