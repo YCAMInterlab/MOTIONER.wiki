@@ -240,41 +240,41 @@
 リング表記
 
 ###25mm幅ストレッチマジックテープ（ループ）
-頭80cmcm
-上腕ジョイント右17cm
-上腕ジョイント左17cm
-上腕右32cm
-上腕左32cm
-前腕右32cm
-前腕左32cm
-手右21cm
-手左21cm
-足右29cm
-足左29cm
+頭80cm<br>
+上腕ジョイント右17cm<br>
+上腕ジョイント左17cm<br>
+上腕右32cm<br>
+上腕左32cm<br>
+前腕右32cm<br>
+前腕左32cm<br>
+手右21cm<br>
+手左21cm<br>
+足右29cm<br>
+足左29cm<br>
 <td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-1.jpg"></td>
 
 ###50mm幅ストレッチマジックテープ（ループ）
-大腿ベルト左60cm
-大腿ベルト右60cm
+大腿ベルト左60cm<br>
+大腿ベルト右60cm<br>
 <td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-4.jpg"></td>
 
 ###25mm幅マジックテープ（フック）
-取り付け(hock)12cm
+取り付け(hock)12cm<br>
 <td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-3.jpg"></td>
 
 ##25mm幅ストレッチマジックテープ（ループ）異型
-胸右45cm
-胸左45cm
-大腿用ジョイント右45cm
-大腿用ジョイント左45cm
+胸右45cm<br>
+胸左45cm<br>
+大腿用ジョイント右45cm<br>
+大腿用ジョイント左45cm<br>
 <td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-2.jpg"></td>
 
 ###50mm幅ストレッチマジックテープ（ループ）異型
-腰90cm
+腰90cm<br>
 <td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-6.jpg"></td>
 
 ###50mm+25mm幅ストレッチマジックテープ（ループ）異型
-背中90cm-24cm
+背中90cm-24cm<br>
 <td><img src="https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-5.jpg"></td>
 
 [Back to make the strap top](#Make-straptop) | [Back to top](#index)
