@@ -15,7 +15,7 @@
 * [2-3 上肢(手腕)左右](#Make-alm)
 * [2-4 頭腰](#Make-head)
 * [2-5 下肢左右](#Make-foot)
-* [2-6 下肢左右](#Make-cable)
+* [2-6 ケーブル](#Make-cable)
 
 <h2 id="wiki-Make-preparation">
 1. 準備</h2>
