@@ -25,7 +25,7 @@
 |Some parts are  moving slowly when you're not moving|・The position is fixed<br>・The MOTIONER IMU has failed|Uncheck the fixed position setting so it is not fixed|Replace the MOTIONER IMU|
 |Some parts move freely without any motion from the user|・A cable connecting a MONITOR IMU to the MONITOR Controller is missing or broken<br>・The MOTIONER IMU has failed|Replace the cable|Replace the MOTIONER IMU|
 |The movement looks twisted|・The calibration with the gyroscope orientation sensor wasn't very good or is not working correctly<br>・The cable for the  MOTIONER IMU used on the back is missing or broken<br>・The MOTIONER IMU for the back has failed|Redo the calibration in a different location|・Make sure the cable for the MOTIONER IMU for the back is connected and is working. Replace if necessary|
-|A bone is unable to bend forward|・The waist, back or chest is missing a MOTIONER IMU connection <br>・The waist, back or chest MOTIONER IMU connection is bad|Check the appropriate MOTIONER IMU for a bad or missing cable|Replace the appropriate MOITONER IMU|
+|A bone is unable to bend forward|・The waist, back or chest is missing a MOTIONER IMU connection <br>・The waist, back or chest MOTIONER IMU connection is bad|Check the appropriate MOTIONER IMU for a bad or missing cable|Replace the appropriate MOTIONER IMU|
 
 
 ### General MOTIONER Use
