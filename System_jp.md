@@ -11,7 +11,7 @@
 MOTIONERシステムは全身の動きをキャプチャするために、18個の 慣性計測装置(IMU)と、ひとつのコントローラーデバイス、それらを身体に装着するためのストラップと、MacOSXとWindowsで動作するアプリケーションで構成されています。
 
 ### IMU
-![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/IMU.JPG)
+![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Home/IMU.jpg)
 
 
 ### Controller
