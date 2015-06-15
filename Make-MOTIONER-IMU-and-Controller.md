@@ -158,7 +158,7 @@
 
 1. Download and install [Arduino software](http://arduino.cc/en/Main/Software). See [Getting Started with  Arduino](http://arduino.cc/en/Guide/HomePage) for more details.
 2. Warning: You will need to install the FTDI driver software if you are using a PC environment. If you PC is unable to recognize the port when you connect your Arduino to your PC via a USB cable, please download and install the driver from the [FTDI website](http://www.ftdichip.com/FTDrivers.htm).  
-3. Download [MOTIONER Arduino sketch]().
+3. Download [MOTIONER Arduino sketch](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads/MOTIONER_Arduino_sketches.zip).
 4. Copy folders inside of MOTIONER/Arduino/Libraries/ to under the your_Arduino_sketch_folder/Libraries/ folder.
 
 ### Burn bootloader to ATMega328P AU
@@ -230,11 +230,13 @@
         1. Prepare the Arduino Uno, [Button Switch](http://akizukidenshi.com/catalog/g/gP-02561/), Jumper Wire, [12kΩ Resistor](http://akizukidenshi.com/catalog/g/gR-25123/) and [Breadboard](http://akizukidenshi.com/catalog/g/gP-05294/)
         2. Connect the servo motor and Arduino Uno to the breadboard as shown below
                ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate2.png)
-        3. Open the MOTIONER/Arduino/calibration folder and open calibrationServo.ino
-        4. Connect the Arduino Uno to the computer.
-        5. Choose Tools > Board > "Arduino Uno".
-        6. Select the correct serial port from Tools > Board.
-        7. Select File > Upload to upload the sketch
+        
+        4. Download [MOTIONER_calibration_sketches.](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads/MOTIONER_calibration_sketches.zip)
+        3. Open the MOTIONER_calibration_sketches/calibrationServo folder and open calibrationServo.ino
+        5. Connect the Arduino Uno to the computer.
+        6. Choose Tools > Board > "Arduino Uno".
+        7. Select the correct serial port from Tools > Board.
+        8. Select File > Upload to upload the sketch
         
         ※ If you decide to not create the base, you can perform the calibration by rotating the MOTIONER by hand
 
