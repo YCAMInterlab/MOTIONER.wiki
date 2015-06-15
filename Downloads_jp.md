@@ -31,6 +31,7 @@ MOTIONERアプリケーションでレコーディングしたベーシックな
 * [XBee Wi-Fi settings](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_XBeeWiFi_settings.pro) (MOTIONER controller用)
 * [mbed binary](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MotionerController_LPC1768.bin) (MOTIONER controller用)
 * [Arduino sketch](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_Arduino_sketches.zip) (MOTIONER IMUのテストとキャリブレーション、ファームウェアの書き込み用)
+* [MOTIONER calibration sketches](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_Arduino_sketches.zip)
 * [Processing sketch](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_v051_Processing_sketches.zip) (MOTIONER IMUのキャリブレーションとヴィジュアライズ用)
 * [Schematics(pdf)](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_v051_schematics_PDF.zip)
 * [Eagle files](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_v051_Eagle.zip) (PCB基板注文用)
