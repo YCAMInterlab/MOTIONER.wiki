@@ -155,7 +155,7 @@
 
 1. [Arduinoソフトウェア](http://arduino.cc/en/Main/Software)をインストールします。 詳しくは[Getting Started with  Arduino](http://arduino.cc/en/Guide/HomePage)を参照してください。
 2. ◎お使いのPCの環境によってはFTDIドライバというソフトをインストールする必要があります。ArduinoをPCとUSBケーブルで接続した場合にPCがポートを認識できない場合は[FTDI社ウェブサイト](http://www.ftdichip.com/FTDrivers.htm)からドライバを入手してインストールしてください。
-3. MOTIONER Arduinoスケッチをダウンロードします。
+3. [MOTIONER Arduinoスケッチ](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads/MOTIONER_Arduino_sketches.zip)をダウンロードします。
 4. `MOTIONER/Arduino/Libraries`フォルダをArduinoの`/Libraries`フォルダにコピーします。
 
 ### ATMega328P AUにブートローダーを書き込む
