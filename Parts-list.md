@@ -24,7 +24,7 @@ If you have any suggestions or recommendations on better parts or ways to build 
 |Resistors            |120Ω / ERJS03J121V           |0603(1608) |18          |R9                 |[RS-online](http://jp.rs-online.com/web/p/surface-mount-fixed-resistors/5204594/)||
 |Resistors            |1kΩ / ERJS03J102V            |0603(1608) |36          |R1,4               |[RS-online](http://jp.rs-online.com/web/p/surface-mount-fixed-resistors/5204847/)||
 |Resistors            |4.7kΩ / ERJS03J472V          |0603(1608) |36          |R2,3               |[RS-online](http://jp.rs-online.com/web/p/surface-mount-fixed-resistors/5205014/)||
-|Resistors            |10kΩ / ERJS03J103V           |0603(1608) |72          |R5-9               |[RS-online](http://jp.rs-online.com/web/p/surface-mount-fixed-resistors/5205115/)||
+|Resistors            |10kΩ / ERJS03J103V           |0603(1608) |72          |R5-8               |[RS-online](http://jp.rs-online.com/web/p/surface-mount-fixed-resistors/5205115/)||
 |Capacitors           |15pF / GRM1882C1H150JA01D    |0603(1608) |36          |C20,21             |[RS-online](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0140666/)||
 |Capacitors           |2.2nF / GRM1882C1H222JA01D   |0603(1608) |18          |C9                 |[RS-online](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0140925/)||
 |Capacitors           |10nF / GRM188B11H103KA01D    |0603(1608) |18          |C10                |[RS-online](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0146658/)||
