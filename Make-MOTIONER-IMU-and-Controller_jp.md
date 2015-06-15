@@ -155,7 +155,7 @@
 
 1. [Arduinoソフトウェア](http://arduino.cc/en/Main/Software)をインストールします。 詳しくは[Getting Started with  Arduino](http://arduino.cc/en/Guide/HomePage)を参照してください。
 2. ◎お使いのPCの環境によってはFTDIドライバというソフトをインストールする必要があります。ArduinoをPCとUSBケーブルで接続した場合にPCがポートを認識できない場合は[FTDI社ウェブサイト](http://www.ftdichip.com/FTDrivers.htm)からドライバを入手してインストールしてください。
-3. [MOTIONER Arduinoスケッチ](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads/MOTIONER_Arduino_sketches.zip)をダウンロードします。
+3. [MOTIONER Arduinoスケッチ](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_Arduino_sketches.zip)をダウンロードします。
 4. `MOTIONER/Arduino/Libraries`フォルダをArduinoの`/Libraries`フォルダにコピーします。
 
 ### ATMega328P AUにブートローダーを書き込む
@@ -246,7 +246,7 @@
 
             ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate2.png)
         
-        2. [MOTIONER_calibration_sketch_drawings](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_Arduino_sketches.zip) をダウンロードします。
+        2. [MOTIONER_calibration_sketch_drawings](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_calibration_sketches.zip) をダウンロードします。
         3. `MOTIONER_calibration_sketch_drawings/Arduino/Libraries`フォルダをArduinoの`/Libraries`フォルダにコピーします。
         4. `MOTIONER_calibration_sketch_drawings/Arduino/calibrationServo`フォルダを開けて、`calibrationServo.ino`を開きます。
         5. Arduino Unoをコンピュータに接続します。

@@ -158,7 +158,7 @@
 
 1. Download and install [Arduino software](http://arduino.cc/en/Main/Software). See [Getting Started with  Arduino](http://arduino.cc/en/Guide/HomePage) for more details.
 2. Warning: You will need to install the FTDI driver software if you are using a PC environment. If you PC is unable to recognize the port when you connect your Arduino to your PC via a USB cable, please download and install the driver from the [FTDI website](http://www.ftdichip.com/FTDrivers.htm).  
-3. Download [MOTIONER Arduino sketch](https://github.com/YCAMInterlab/MOTIONER/wiki/Downloads/MOTIONER_Arduino_sketches.zip).
+3. Download [MOTIONER Arduino sketch](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_Arduino_sketches.zip).
 4. Copy folders inside of MOTIONER/Arduino/Libraries/ to under the your_Arduino_sketch_folder/Libraries/ folder.
 
 ### Burn bootloader to ATMega328P AU
@@ -231,7 +231,7 @@
         2. Connect the servo motor and Arduino Uno to the breadboard as shown below
                ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate2.png)
         
-        4. Download [MOTIONER_calibration_sketches.](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_Arduino_sketches.zip)
+        4. Download [MOTIONER_calibration_sketches.](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_calibration_sketches.zip)
         3. Open the MOTIONER_calibration_sketches/calibrationServo folder and open calibrationServo.ino
         5. Connect the Arduino Uno to the computer.
         6. Choose Tools > Board > "Arduino Uno".
