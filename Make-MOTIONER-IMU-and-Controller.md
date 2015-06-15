@@ -231,7 +231,7 @@
         2. Connect the servo motor and Arduino Uno to the breadboard as shown below
                ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate2.png)
         
-        4. Download [MOTIONER_calibration_sketches.](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_Arduino_sketches.zip)
+        4. Download [MOTIONER_calibration_sketches.](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_Arduino_sketches.zip)
         3. Open the MOTIONER_calibration_sketches/calibrationServo folder and open calibrationServo.ino
         5. Connect the Arduino Uno to the computer.
         6. Choose Tools > Board > "Arduino Uno".

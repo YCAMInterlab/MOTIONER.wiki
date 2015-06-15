@@ -246,7 +246,7 @@
 
             ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/Calibrate2.png)
         
-        2. [MOTIONER_calibration_sketch_drawings](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_Arduino_sketches.zip) をダウンロードします。
+        2. [MOTIONER_calibration_sketch_drawings](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_Arduino_sketches.zip) をダウンロードします。
         3. `MOTIONER_calibration_sketch_drawings/Arduino/Libraries`フォルダをArduinoの`/Libraries`フォルダにコピーします。
         4. `MOTIONER_calibration_sketch_drawings/Arduino/calibrationServo`フォルダを開けて、`calibrationServo.ino`を開きます。
         5. Arduino Unoをコンピュータに接続します。
