@@ -25,11 +25,11 @@
 |抵抗            |120Ω / ERJS03J121V           |0603(1608) |18          |R9                 |[RSオンライン](http://jp.rs-online.com/web/p/surface-mount-fixed-resistors/5204594/)||
 |抵抗            |1kΩ / ERJS03J102V            |0603(1608) |36          |R1,4               |[RSオンライン](http://jp.rs-online.com/web/p/surface-mount-fixed-resistors/5204847/)||
 |抵抗            |4.7kΩ / ERJS03J472V          |0603(1608) |36          |R2,3               |[RSオンライン](http://jp.rs-online.com/web/p/surface-mount-fixed-resistors/5205014/)||
-|抵抗            |10kΩ / ERJS03J103V           |0603(1608) |72          |R5-9               |[RSオンライン](http://jp.rs-online.com/web/p/surface-mount-fixed-resistors/5205115/)||
+|抵抗            |10kΩ / ERJS03J103V           |0603(1608) |72          |R5-8               |[RSオンライン](http://jp.rs-online.com/web/p/surface-mount-fixed-resistors/5205115/)||
 |コンデンサ           |15pF / GRM1882C1H150JA01D    |0603(1608) |36          |C20,21             |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0140666/)||
 |コンデンサ           |2.2nF / GRM1882C1H222JA01D   |0603(1608) |18          |C9                 |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0140925/)||
 |コンデンサ           |10nF / GRM188B11H103KA01D    |0603(1608) |18          |C10                |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0146658/)||
-|コンデンサ           |0.1uF / GRM188B31H104KA92D   |0603(1608) |198         |C3,6-9,11,14-19    |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/7482557/)||
+|コンデンサ           |0.1uF / GRM188B31H104KA92D   |0603(1608) |198         |C3,6-8,11,14-19    |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/7482557/)||
 |コンデンサ           |0.22uF / GRM188B11C224KA01D  |0603(1608) |18          |C5                 |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0141108/)||
 |コンデンサ           |4.7uF / GRM188B31A475KE15D   |0603(1608) |54          |C1,2,4             |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/7482430/)||
 |コンデンサ           |10uF / TMK316BJ106KL-T       |1206(3216) |36          |C12,13             |[RSオンライン](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/6406814/)||
