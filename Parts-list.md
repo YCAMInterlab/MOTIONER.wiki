@@ -28,7 +28,7 @@ If you have any suggestions or recommendations on better parts or ways to build 
 |Capacitors           |15pF / GRM1882C1H150JA01D    |0603(1608) |36          |C20,21             |[RS-online](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0140666/)||
 |Capacitors           |2.2nF / GRM1882C1H222JA01D   |0603(1608) |18          |C9                 |[RS-online](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0140925/)||
 |Capacitors           |10nF / GRM188B11H103KA01D    |0603(1608) |18          |C10                |[RS-online](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0146658/)||
-|Capacitors           |0.1uF / GRM188B31H104KA92D   |0603(1608) |198         |C3,6-9,11,14-19    |[RS-online](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/7482557/)||
+|Capacitors           |0.1uF / GRM188B31H104KA92D   |0603(1608) |198         |C3,6-8,11,14-19    |[RS-online](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/7482557/)||
 |Capacitors           |0.22uF / GRM188B11C224KA01D  |0603(1608) |18          |C5                 |[RS-online](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/0141108/)||
 |Capacitors           |4.7uF / GRM188B31A475KE15D   |0603(1608) |54          |C1,2,4             |[RS-online](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/7482430/)||
 |Capacitors           |10uF / TMK316BJ106KL-T       |1206(3216) |36          |C12,13             |[RS-online](http://jp.rs-online.com/web/p/ceramic-multilayer-capacitors/6406814/)||
