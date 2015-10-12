@@ -12,7 +12,7 @@
 * [Start using MOTIONER](#Start-using-MOTIONER)
 * [Connect to other applications](#Connect-to-other-applications)
 * [OSC format](#OSC-format)
-* [Preferances](#Preferances)
+* [Preferences](#Preferences)
 * [Skeleton settings](#Skeleton-settings)
 
 <h2 id="wiki-Connect-all-devices">Connect all devices</h2>
