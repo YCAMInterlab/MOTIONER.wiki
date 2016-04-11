@@ -5,10 +5,10 @@
 
 ### Application
 For more details, please see page [Use](https://github.com/YCAMInterlab/MOTIONER/wiki/Use-MOTIONER).
-* [MOTIONER 1.1.01 for OSX](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER-app_osx_v1_1_01.zip) 
+* [MOTIONER 1.1.01 for OSX](http://data.ycam.jp/interlab/motioner/other_releases/MOTIONER-app_osx_v1_1_01.zip) 
 (10.7+, 5MB, updated on 9 Feb 2015)
 
-* [MOTIONER 1.1.01 for Windows](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER-app_win_v1_1_01.zip) 
+* [MOTIONER 1.1.01 for Windows](http://data.ycam.jp/interlab/motioner/other_releases/MOTIONER-app_win_v1_1_01.zip) 
 (Windows 7+, 5.5MB, updated on 18 Feb 2015)
 
 Windows needs [Visual C++ Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=30679). If Visual studio 2012 is not installed your windows, please select your language and download x86 version & install it.
@@ -17,7 +17,7 @@ Windows needs [Visual C++ Redistributable](https://www.microsoft.com/en-US/downl
 
 Basic motion data samples recorded by MOTIONER application.
 
-[Download Motion Data](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER_MOT_SAMPLE_FILES.zip)
+[Download Motion Data](http://data.ycam.jp/interlab/motioner/MOTIONER_MOT_SAMPLE_FILES.zip)
 
 ### Hardware
 For more details, please see [Make IMU and Controller](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-MOTIONER-IMU-and-Controller)
@@ -33,7 +33,7 @@ For more details, please see [Make IMU and Controller](https://github.com/YCAMIn
 
 ### Full source code package
 
-[MOTIONER_v1_1_0.zip](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_full_source_package.zip)
+[MOTIONER_v1_1_0.zip](http://data.ycam.jp/interlab/motioner/other_releases/MOTIONER_full_source_package.zip)
 (Mac OS 10.7+, Windows7+, 19.1MB)
 
 
