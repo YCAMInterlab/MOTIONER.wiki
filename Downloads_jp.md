@@ -12,9 +12,9 @@
 
 詳しくは[こちら](https://github.com/YCAMInterlab/MOTIONER/wiki/Use-MOTIONER_jp)を参照してください。 
 
-* [MOTIONER 1.1.01 for OSX](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER-app_osx_v1_1_01.zip)
+* [MOTIONER 1.1.01 for OSX](http://data.ycam.jp/interlab/motioner/other_releases/MOTIONER-app_osx_v1_1_01.zip)
  (10.7+, 5MB, updated on 9 Feb 2015)
-* [MOTIONER 1.1.01 for Windows](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER-app_win_v1_1_01.zip)
+* [MOTIONER 1.1.01 for Windows](http://data.ycam.jp/interlab/motioner/other_releases/MOTIONER-app_win_v1_1_01.zip)
 (Windows 7+, 5.5MB, updated on 18 Feb 2015)
 
 Windowsバージョンをご使用になる場合で、Visual Studio 2012がインストールされていない場合は、[Visual C++ 再頒布可能パッケージ](https://www.microsoft.com/ja-JP/download/details.aspx?id=30679)をインストールする必要があります。言語を選択し、x86バージョンのものをインストールしてください。
@@ -23,7 +23,7 @@ Windowsバージョンをご使用になる場合で、Visual Studio 2012がイ�
 
 MOTIONERアプリケーションでレコーディングしたベーシックな動きのデータです。
 
-[ダウンロード](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER_MOT_SAMPLE_FILES.zip)
+[ダウンロード](http://data.ycam.jp/interlab/motioner/MOTIONER_MOT_SAMPLE_FILES.zip)
 
 ### ハードウェア
 詳しくは[こちら](https://github.com/YCAMInterlab/MOTIONER/wiki/Make-MOTIONER-IMU-and-Controller_jp)を参照してください。
@@ -37,13 +37,13 @@ MOTIONERアプリケーションでレコーディングしたベーシックな
 * [Eagle files](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_v051_Eagle.zip) (PCB基板注文用)
 * [Solder stencil mask](https://github.com/YCAMInterlab/MOTIONER/wiki/downloads/MOTIONER_v051_IMU_solder_stencil.zip) (MOTIONER IMUの作成用)
 * [drawing of MOTIONER base](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make_Case/MOTIONER-Base.pdf) (MOTIONERケースのベース図面)
-* [Ordering foundational material](https://github.com/YCAMInterlab/MOTIONER/downloads/MOTIONERIMU_pban.zip)（P板.comへの基盤製造注文用データ）
-* [Ordering implementation material](https://github.com/YCAMInterlab/MOTIONER/downloads/MOTIONERIMU_pban_Implementation.zip)（P板.comへの実装注文用データ）
+* [Ordering foundational material](http://data.ycam.jp/interlab/motioner/MOTIONERIMU_pban.zip)（P板.comへの基盤製造注文用データ）
+* [Ordering implementation material](http://data.ycam.jp/interlab/motioner/MOTIONERIMU_pban_Implementation.zip)（P板.comへの実装注文用データ）
 
 
 ### フルソースコードパッケージ
 
-[MOTIONER_v1_1_0.zip](http://interlab.ycam.jp/wp-content/uploads/2015/02/MOTIONER_full_source_package.zip)
+[MOTIONER_v1_1_0.zip](http://data.ycam.jp/interlab/motioner/other_releases/MOTIONER_full_source_package.zip)
 (Mac OS 10.7+, Windows7+, 19.1MB)
 
 
