@@ -89,7 +89,7 @@ I connectthe cableto each part ofthe body.
 <td> <img src = "https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/s-2.jpg"> </td>
 <td> <img src = "https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/arm.jpg"> </td>
 
-###Leg Left and Right
+### Leg Left and Right
 <table border>
 <tr>
 <td> belt </td>
@@ -111,7 +111,7 @@ I connectthe cableto each part ofthe body.
 <td> <img src = "https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/s-3.jpg"> </td>
 <td> <img src = "https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/foot.jpg"> </td>
 
-[Backto makethe casetop] (# Make-casetop) | [Backtotop] (# index)
+[Backto makethe casetop](#Make-casetop) | [Backtotop](#index)
 
 <h2 id = "wiki-Make-preparation">
 2. installed </ 2>
