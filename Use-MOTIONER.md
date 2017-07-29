@@ -17,11 +17,11 @@
 
 <h2 id="wiki-Connect-all-devices">Connect all devices</h2>
 
-###Connect all IMUs and controller as described below:###
+### Connect all IMUs and controller as described below
 
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Make-MOTIONER-IMU-and-Controller/CAN-bus-diagram.png)
 
-###Correlation between joint names and body parts in OSC:###
+### Correlation between joint names and body parts in OSC
 
 ![](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/JointNames_osc.png)
 
@@ -257,25 +257,25 @@ Exaple for turn off 3D rendering.
 
 <h2 id="Skeleton-settings">Skeleton settings</h2>
 
-###To select a skeleton###
+### To select a skeleton
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/select_skeleton0.png)
 
 - Click a skeleton's bounding box in the 3D viewer. Target skelton(mouse over) is enclosed by blue rect. The name for selected skeleton is displayed by red color and other names are displayed by black.
 
-### To select a joint###
+### To select a joint
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/edit0.png)
 
 - Click a joint of a skeleton in the 3D viewer. Target joint(mouse over) is enclosed by red circle. Selected joint flush by red color.
 
-###Skeleton general settings###
+### Skeleton general settings
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/inspector0.png)
 
 - `ENTER NAME`: Type in a name for the skeleton.
 - `CALIBRATE`: Calibrate current skeleton. NOTE: **The actor should face north and stand still when clicking the CALIBRATE button.**
 
-####スケルトンの設定保存####
+#### スケルトンの設定保存
 - Left button: Load a skeleton's settings.
 -  Middle button: Save current skeleton's settings.
 -  Right button: Save current skeleton's settings with another file name.
@@ -283,7 +283,7 @@ Exaple for turn off 3D rendering.
 When we received new skeleton data, the skeleton is inited by `xml/skeleton/default.xml`.
 If you have any existing skeleton setting, open it. If no, edit skeleton's name, color, joint length(body size) and unuse joints and save the setting into new file. Calibation data also save into a setting file, so if you saved your setting aftter calibrate your skeleton, you need not to re-calibrate it while take your MOTIONER suit off.
 
-###Joint settings####
+### Joint settings
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui6.png)
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/edit0.png)
@@ -296,12 +296,12 @@ If you have any existing skeleton setting, open it. If no, edit skeleton's name,
 
 - `Enable joint`: If turn off this button, stop capturing motion data for a selected joint. Turn off this button if you don't need Motioner IMU for some joints. (e.g. You don't need to capture both your wrists and you haven't worn Motiner IMU for your wrists, then turn off this button.)
 
-###Global position settings###
+### Global position settings
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui7.png)
 
 - `RESET`: Move current skeleton's position to the slider's position. Use this function if your skeleton moved outside of screen.
 
-###色の設定###
+### 色の設定
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/color0.png)
 
@@ -309,14 +309,14 @@ If you have any existing skeleton setting, open it. If no, edit skeleton's name,
 
 You can cnahge skeleton's color. Use this function for easy to recognize more than two skeletons.
 
-###Additional settings###
+### Additional settings
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/gui8.png)
 
 - `DELETE`: Remove current skeleton. If you need your skeleton's setting, sava it before press this button because it also will be disposed. You can also delete recorded skeleton data.
 
-###各種エラー###
+### 各種エラー
 
-####Joint Error####
+#### Joint Error
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/joint_error0.png)
 
@@ -326,7 +326,7 @@ A joint which is enabled by setttings but has no responce will flush by red colo
 
 Check whether your Motioner IMU is connected correctly, isn't damaged IMU or cables or is ritten correct Node ID into IMU. If you haven't worn IMU bacause you don't need it, select the joint and turn off `Enable Joint` button.
 
-####Controller error####
+#### Controller error
 
 ![img](https://github.com/YCAMInterlab/MOTIONER/wiki/res/Use-MOTIONER/skeleton_error0.png)
 
