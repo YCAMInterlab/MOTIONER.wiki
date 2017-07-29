@@ -2,6 +2,7 @@
 |---------|---------|---------|---------|---------|---------|---------|---------|---------|
 
 <h3 id="wiki-index">Table of Contents</h3>
+
 * [How to make the of MOTIONER IMU by Vacuum forming](#Make-casetop)
 * [How to make the strap for MOTIONER](#Make-straptop)
 
@@ -118,9 +119,9 @@
 
 <h3 id = "wiki-index"> Table of Contents </h3>
 
-* [0, shall be prepared] (# Make-sprepare)
-* [1, length of Velcro necessary] (# Make-tapecut)
-* [2, sew] (# Make-sew)
+* [0, shall be prepared] (#Make-sprepare)
+* [1, length of Velcro necessary] (#Make-tapecut)
+* [2, sew] (#Make-sew)
 
 <h2 id ="wiki-Make-sprepare">0,shall be prepared </h2>
 <table border="0">
@@ -269,6 +270,6 @@ Waist 90cm
 Back 90cm-24cm
 <td> <img src = "https://raw.githubusercontent.com/wiki/YCAMInterlab/MOTIONER/res/wear-motioner/b-5.jpg"> </td>
 
-[Back to make the strap top] (# Make-straptop) | [Back to top] (#index)
+[Back to make the strap top](#Make-straptop) | [Back to top](#index)
 --
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">This Document</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://interlab.ycam.jp/projects/ram" property="cc:attributionName" rel="cc:attributionURL">YCAM InterLab, Yoshito Onishi</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
