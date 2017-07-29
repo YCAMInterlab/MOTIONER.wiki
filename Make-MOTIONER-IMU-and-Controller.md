@@ -4,7 +4,7 @@
 [TroubleShooting](./Troubleshooting)|[RAM project](http://interlab.ycam.jp/en/projects/ram)|
 |---------|---------|
 
-#Making the IMU and Controller
+# Making the IMU and Controller
 
 
 <h3 id="wiki-index">Table of Contents</h3>
