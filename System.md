@@ -2,7 +2,7 @@
 |---------|---------|---------|---------|---------|---------|---------|---------|---------|
 
 
-#System
+# System
 The MOTIONER system includes 18 inertial measurement units (IMUs), one controller, a set of attachment straps, and the MOTIONER application on Mac or Windows.
 
 ### IMU
